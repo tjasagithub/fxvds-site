@@ -225,7 +225,8 @@
     "privacy": "Datenschutz",
     "terms": "AGB",
     "cookies": "Cookies",
-    "imprint": "Impressum"
+    "imprint": "Impressum",
+    "cancel": "Verträge hier kündigen"
   },
   "legal": {
     "title": "Rechtliches",
@@ -341,7 +342,7 @@
         {
           "h": "6. Preise und Zahlung",
           "p": [
-            "Es gelten die beim Bestellen angezeigten Preise. Es handelt sich um Endpreise: Gemäß § 19 UStG wird keine Umsatzsteuer berechnet (Kleinunternehmerregelung). Die Entgelte werden monatlich im Voraus über Stripe mit der von Ihnen gewählten Zahlungsart eingezogen.",
+            "Es gelten die beim Bestellen angezeigten Preise; es handelt sich um Endpreise. Die Entgelte werden monatlich im Voraus über Stripe mit der von Ihnen gewählten Zahlungsart eingezogen.",
             "Ihr Preis erhöht sich nicht, solange Ihr Abo ohne Unterbrechung läuft.",
             "Schlägt eine Zahlung fehl, können wir Ihren Server pausieren, bis der offene Betrag bezahlt ist. Ihre Daten bleiben während der Pause auf dem Server."
           ]
@@ -349,7 +350,7 @@
         {
           "h": "7. Laufzeit, Kündigung, Paketwechsel",
           "p": [
-            "Das Abo läuft monatlich. Sie können jederzeit zum Ende des laufenden Abrechnungsmonats kündigen, in Ihrem Kundenportal oder per E-Mail an info@fxvds.com. Für den Rest eines angefangenen Monats gibt es keine Erstattung.",
+            "Das Abo läuft monatlich. Sie können jederzeit zum Ende des laufenden Abrechnungsmonats kündigen: über die Schaltfläche „Verträge hier kündigen“ auf unserer Website, in Ihrem Kundenportal oder per E-Mail an info@fxvds.com. Für den Rest eines angefangenen Monats gibt es keine Erstattung.",
             "Ein Wechsel auf ein größeres Paket ist jederzeit möglich; schreiben Sie uns. Ein Wechsel auf ein kleineres Paket ist auf Anfrage möglich.",
             "Das Recht beider Seiten zur fristlosen Kündigung aus wichtigem Grund bleibt unberührt."
           ]
@@ -496,5 +497,26 @@
         }
       ]
     }
+  },
+  "cancel": {
+    "title": "Vertrag kündigen",
+    "intro": "Mit diesem Formular kündigen Sie Ihr FXVDS-Abo. Sie erhalten sofort eine Bestätigung per E-Mail. Sie können auch in Ihrem Kundenportal kündigen.",
+    "name": "Vor- und Nachname",
+    "email": "E-Mail-Adresse, mit der Sie bestellt haben",
+    "contract": "Welcher Server bzw. welches Abo? (z. B. FXVDS 4 · London)",
+    "kind": "Art der Kündigung",
+    "ordinary": "Ordentliche Kündigung (zum Ende des Abrechnungsmonats)",
+    "extraordinary": "Außerordentliche Kündigung aus wichtigem Grund",
+    "reason": "Kündigungsgrund (nur bei außerordentlicher Kündigung)",
+    "date": "Kündigen zum",
+    "dateHint": "Leer lassen = zum nächstmöglichen Zeitpunkt",
+    "submit": "Jetzt kündigen",
+    "sending": "Wird gesendet …",
+    "doneTitle": "Ihre Kündigung ist eingegangen",
+    "doneText": "Eingegangen am {time}. Eine Bestätigung haben wir an {email} gesendet. Bitte bewahren Sie diese Seite oder die E-Mail für Ihre Unterlagen auf.",
+    "error": "Etwas ist schiefgelaufen. Bitte schreiben Sie an info@fxvds.com – eine Kündigung per E-Mail ist ebenso gültig.",
+    "required": "Bitte Name, E-Mail und Server angeben.",
+    "earliest": "nächstmöglicher Zeitpunkt",
+    "received": "Eingegangen"
   }
 }

@@ -14,6 +14,7 @@ export default function Footer({ d, lang }: { d: Dictionary['footer']; lang: Loc
             <a href={l('terms')} className="text-[#424245]">{d.terms}</a>
             <a href={l('cookies')} className="text-[#424245]">{d.cookies}</a>
             <a href={l('imprint')} className="text-[#424245]">{d.imprint}</a>
+            <a href={`/${lang}/cancel`} className="font-semibold text-[#424245]">{d.cancel}</a>
           </span>
         </div>
       </div>
