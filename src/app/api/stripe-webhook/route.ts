@@ -6,17 +6,19 @@
  * Temporary: when the control panel (panel.fxvds.com) is online it sends its own
  * emails. Then switch this endpoint off in Stripe so a client never gets two emails.
  *
+ *  (2. goes by email to ORDER_NOTIFY_EMAIL, plus Telegram if a bot is set up)
+ *
  * Netlify environment variables (set in Netlify, never in the code):
  *   STRIPE_SECRET_KEY       restricted key (Checkout Sessions read, Products read,
  *                           Promotion codes read, Subscriptions write)
  *   STRIPE_WEBHOOK_SECRET   signing secret of this endpoint (whsec_...)
  *   ZOHO_SMTP_PASSWORD      Zoho app password for info@fxvds.com
  *   ZOHO_SMTP_USER          optional, default info@fxvds.com
- *   ZOHO_SMTP_HOST          optional, default smtp.zoho.eu
+ *   ZOHO_SMTP_HOST          optional, default smtppro.zoho.eu (port 465, SSL)
  *   BILLING_PORTAL_URL      Stripe customer portal login link
  *   TELEGRAM_BOT_TOKEN      optional
  *   TELEGRAM_CHAT_ID        optional
- *   ORDER_NOTIFY_EMAIL      optional, default info@fxvds.com
+ *   ORDER_NOTIFY_EMAIL      who gets the order note, comma-separated (default info@fxvds.com)
  */
 import Stripe from 'stripe';
 import { firstNameOf, readItems, renderOrderEmail, renderOrderText, renderOwnerNote, windowsName, type Order } from '@/lib/order';
