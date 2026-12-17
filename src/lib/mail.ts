@@ -6,7 +6,7 @@ export async function sendMail(opts: { to: string; subject: string; html?: strin
   const pass = process.env.ZOHO_SMTP_PASSWORD;
   if (!pass) throw new Error('ZOHO_SMTP_PASSWORD is not set');
   const transport = nodemailer.createTransport({
-    host: process.env.ZOHO_SMTP_HOST || 'smtppro.zoho.eu',
+    host: process.env.ZOHO_SMTP_HOST || 'smtp.zoho.eu',
     port: 465,
     secure: true,
     auth: { user, pass },

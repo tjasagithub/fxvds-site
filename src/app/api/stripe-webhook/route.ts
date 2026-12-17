@@ -14,7 +14,7 @@
  *   STRIPE_WEBHOOK_SECRET   signing secret of this endpoint (whsec_...)
  *   ZOHO_SMTP_PASSWORD      Zoho app password for info@fxvds.com
  *   ZOHO_SMTP_USER          optional, default info@fxvds.com
- *   ZOHO_SMTP_HOST          optional, default smtppro.zoho.eu (port 465, SSL)
+ *   ZOHO_SMTP_HOST          optional, default smtp.zoho.eu (port 465, SSL; Zoho Mail Free plan)
  *   BILLING_PORTAL_URL      Stripe customer portal login link
  *   TELEGRAM_BOT_TOKEN      optional
  *   TELEGRAM_CHAT_ID        optional
