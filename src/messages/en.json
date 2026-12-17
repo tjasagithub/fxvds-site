@@ -1,472 +1,500 @@
-
 {
   "metadata": {
-    "title": "FXVDS: Power Trade",
-    "description": "High-performance Virtual Dedicated Servers for professional traders."
+    "title": "FXVDS – Dedicated Windows servers for Forex traders",
+    "description": "Virtual dedicated servers for MT4 and MT5 with 100% reserved vCPU and RAM. Germany, New York and London. From €30 a month, 7 days free."
   },
-  "header": {
-    "nav": {
-      "home": "Home",
-      "pricing": "Plans & Pricing",
-      "whyUs": "Why Choose Us",
-      "faq": "FAQ",
-      "contact": "Contact",
-      "openMenu": "Open menu"
-    },
-    "cta": {
-      "startTrial": "Start free"
-    }
-  },
-  "campaign": {
-    "dismiss": "Dismiss",
-    "banner": {
-      "blackFriday": "🔥 BLACK FRIDAY at FXVDS — Lock in your price for life. Ends Sunday 29 Nov, 23:59.",
-      "cyberMonday": "⚡ CYBER MONDAY at FXVDS — Last chance to lock in your price for life. Ends tonight, 23:59."
-    }
+  "nav": {
+    "plans": "Plans",
+    "copy": "Copy trading",
+    "security": "Security",
+    "faq": "FAQ",
+    "support": "Support",
+    "cta": "Start free trial",
+    "skip": "Skip to content"
   },
   "hero": {
-    "campaign": {
-      "blackFriday": "Black Friday weekend — subscribe now, keep your price forever.",
-      "cyberMonday": "Cyber Monday — last day to lock in your price for life."
-    },
-    "promo": {
-      "title": "Limited Availability",
-      "subtitle": "Due to server capacity constraints, we onboard a limited number of new clients at a time.",
-      "note": "New capacity is released in batches.",
-      "earlyBirdTitle": "Last servers at current pricing"
-    },
-    "title": "Trade without limits.<br />Power that’s yours.",
-    "subtitle": "Experience unmatched speed, reliability, and stability with virtual dedicated servers built for traders who demand the best.",
-    "cta": {
-      "startTrial": "Start free",
-      "viewPlans": "Learn more"
-    },
-    "highlights": {
-      "trial": {
-        "title": "Managing multiple accounts?",
-        "subtitle": "When others rely on you, infrastructure stability matters."
-      },
-      "performance": {
-        "title": "Guaranteed Performance",
-        "subtitle": "Dedicated CPU & RAM — never shared with other users."
-      },
-      "connection": {
-        "title": "Private Connection",
-        "subtitle": "EU-based infrastructure & GDPR compliance."
-      }
-    }
+    "eyebrow": "Virtual dedicated servers for Forex traders",
+    "title1": "Full power.",
+    "title2": "All yours.",
+    "lead": "Every core and every gigabyte is reserved for you.",
+    "sub": "From €30 a month. 7 days free.",
+    "cta": "Start free trial",
+    "plans": "See plans ›",
+    "chipTop": "DEDICATED",
+    "chipName": "FXVDS 8",
+    "chipSub": "100% dedicated · 3.6 GHz",
+    "chipLink": "See FXVDS 8 ›"
   },
-  "securityHighlight": {
-    "headline": "Worried about getting hacked?",
-    "subtext": "FXVDS is the first Forex hosting platform to introduce encrypted connections."
-  },
-  "pricing": {
-    "title": "Choose Your Power",
-    "subtitle": "Simple, transparent pricing. No hidden fees. Upgrade or downgrade anytime.",
-    "subtitle2": "All plans include a 7-day free trial. Cancel anytime.",
-    "perMonth": "month",
-    "regularPriceLabel": "Regular price",
-    "campaignBadge": "🔒 Lifetime price lock",
-    "cta": "Start free",
-    "contactCta": "Contact Us",
-    "cryptoPayments": "Cryptocurrency payments are available on request. Please {link}contact us to arrange payment.</a>",
-    "customSetup": "<strong>Need more power or a custom setup? {link}send us a message.</a></strong>",
-    "serverLocations": {
-      "title": "Server Locations & Pricing",
-      "body": "Choose your preferred server location directly when configuring your plan. Germany is our default location with the most competitive pricing. USA (New York) and UK (London) are available with a location surcharge."
-    },
-    "earlyAccess": {
-      "title": "Early Access Pricing",
-      "antonNelOffer": "Using Anton Nel Mirror Trading Manager? {link}Drop us a message</a> — you might be eligible for a discount.",
-      "body": "Limited spots available — start your 7-day free trial today.",
-      "bannerTitle": "Last servers at current pricing"
-    },
-    "earlyBirdExplainer": {
-      "changingTitle": "Why prices are changing",
-      "changingBody": "Server hardware has doubled in price over the past year — some components have tripled, driven largely by AI demand on component supply. These servers were bought at the old cost, so we can still offer them at the current rate. Once this batch is full, new plans are priced at the standard rate.",
-      "lockTitle": "Lock in the current price",
-      "lockBody1": "Subscribe while these servers are still available and your rate stays the same for as long as your subscription runs.",
-      "howTitle": "How it works",
-      "howBody1": "After you subscribe you'll get a confirmation email the same day. Just reply with the date you'd like your free trial to start, and we'll set it up for you.",
-      "howBody2": "Subscribe while these servers are still available and the current price stays with you for as long as your subscription runs."
-    },
-    "small": {
-      "features": [
-        { "text": "2-core CPU", "highlighted": true },
-        { "text": "4 GB RAM", "highlighted": true },
-        { "text": "3.6 GHz per core", "highlighted": false },
-        { "text": "60 GB NVMe SSD", "highlighted": false },
-        { "text": "1 Gbit/s", "highlighted": false }
-      ]
-    },
-    "medium": {
-      "features": [
-        { "text": "4-core CPU", "highlighted": true },
-        { "text": "8 GB RAM", "highlighted": true },
-        { "text": "3.6 GHz per core", "highlighted": false },
-        { "text": "60 GB NVMe SSD", "highlighted": false },
-        { "text": "1 Gbit/s", "highlighted": false }
-      ]
-    },
-    "large": {
-      "features": [
-        { "text": "8-core CPU", "highlighted": true },
-        { "text": "16 GB RAM", "highlighted": true },
-        { "text": "3.6 GHz per core", "highlighted": false },
-        { "text": "60 GB NVMe SSD", "highlighted": false },
-        { "text": "1 Gbit/s", "highlighted": false }
-      ]
-    },
-    "extraLarge": {
-      "features": [
-        { "text": "16-core CPU", "highlighted": true },
-        { "text": "32 GB RAM", "highlighted": true },
-        { "text": "3.6 GHz per core", "highlighted": false },
-        { "text": "60 GB NVMe SSD", "highlighted": false },
-        { "text": "1 Gbit/s", "highlighted": false }
-      ]
-    },
-    "checkout": {
-      "title": "Finalize Your Plan",
-      "close": "Close",
-      "plan": "Plan",
-      "perMonth": "month",
-      "serverLocation": {
-        "title": "Choose Server Location",
-        "germany": "Germany",
-        "usa": "USA (New York)",
-        "uk": "UK (London)",
-        "surcharge": "+€{price}/month",
-        "included": "Included",
-        "helper": "Servers are hosted in Germany by default. USA and UK locations carry a surcharge due to higher datacenter costs."
-      },
-      "accessType": {
-        "title": "Choose Your Access Type",
-        "recommended": "Recommended",
-        "vpn": {
-          "title": "Secure Encrypted Access (VPN)",
-          "description": "Your connection is protected by an encrypted tunnel. Best for traders who prioritize security.",
-          "spec": "Protected remote access (VPN)"
-        },
-        "rdp": {
-          "title": "Direct Access (RDP)",
-          "description": "Connect directly to your server via Remote Desktop. Quick and simple setup, no extra software needed.",
-          "note": "This option does not include the additional encryption layer that VPN provides.",
-          "spec": "Direct remote access (RDP)",
-          "surcharge": "+€{price}/month"
-        }
-      },
-      "plans": {
-        "small": "Small",
-        "medium": "Medium",
-        "large": "Large",
-        "extralarge": "Extra Large"
-      },
-      "specs": {
-        "storage": "Storage",
-        "network": "Network",
-        "os": "Operating System",
-        "security": "Access & Security"
-      },
-      "addOns": {
-        "title": "Optional add-ons",
-        "backups": {
-          "title": "Daily Backups",
-          "price": "+€{price}/month"
-        },
-        "fixedIpVpn": {
-          "title": "Fixed IP address",
-          "description": "Included with VPN access"
-        },
-        "dedicatedIpRdp": {
-          "title": "Dedicated IP",
-          "description": "Included with Direct Access"
-        }
-      },
-      "summary": {
-        "accessType": {
-          "label": "Access type",
-          "vpn": "VPN (included)",
-          "rdp": "RDP (included)"
-        },
-        "plan": "Plan",
-        "backups": "Backups",
-        "ip": "Dedicated IP",
-        "setupFee": "Setup fee",
-        "dueToday": "Due today",
-        "firstMonth": "After 7-day trial",
-        "recurring": "Recurring total"
-      },
-      "cta": "Start free",
-      "secureNote": "You’ll complete your subscription securely on Stripe.",
-      "notConfiguredError": "Checkout temporarily unavailable. Please <a href=\"/en#contact\" class=\"underline\">contact us</a>."
-    }
-  },
-  "includedFeatures": {
-    "subtitle": "Every plan is packed with enterprise-grade features to guarantee performance and peace of mind.",
-    "features": {
-      "os": "Windows Server 2025 OS",
-      "access": "Protected remote access",
-      "ip": "Fixed IP address",
-      "autostart": "MT4 / MT5 auto-startup tools",
-      "compatibility": "Any broker, any Expert Advisor",
-      "location": "Server location: Germany, USA (New York) and UK (London)"
-    }
-  },
-  "whyFxvds": {
-    "title": "Why Choose FXVDS?",
-    "subtitle": "We’re not just another hosting provider. We’re traders who built the platform we always wanted.",
+  "dedicated": {
+    "eyebrow": "Tired of a slow VPS?",
+    "title": "No neighbours. No slowdowns.",
+    "text": "Many VPS providers quietly oversell their servers. Your FXVDS is dedicated to you alone. Nobody else uses its vCPU or RAM.",
     "stats": [
-      { "icon": "Users", "text": "Optimised for High-Volume Copy Trading" },
-      { "icon": "Server", "text": "Enterprise-Grade Hardware" },
-      { "icon": "CheckCircle", "text": "99.99% Uptime SLA" }
-    ],
-    "features": [
-      { "icon": "Zap", "title": "Built for Speed", "description": "Our infrastructure is optimized and uses high-frequency CPUs for ultra-fast strategy calculations." },
-      { "icon": "ShieldCheck", "title": "Unmatched Reliability", "description": "We use enterprise-grade hardware to ensure your trading is never interrupted." },
-      { "icon": "Trophy", "title": "Expertise You Can Trust", "description": "Founded by traders, for traders. We understand your needs." },
-      { "icon": "LockKeyhole", "title": "Secure VPN Tunnel Connection", "description": "Each VDS is isolated on its own encrypted network." },
-      { "icon": "Terminal", "title": "Optimized for All Trading Platforms", "description": "MT4, MT5, cTrader, and more. Ready for any setup." },
-      { "icon": "Rocket", "title": "Blazing-Fast Trade Execution", "description": "NVMe SSD delivers 5–10× the speed of traditional SATA SSDs." }
-    ]
-  },
-  "vdsVsVps": {
-    "title": "VDS vs VPS: The Difference Professional Traders Care About",
-    "intro": "While VPS (Virtual Private Server) solutions are common, they share computing power with other users, which can lead to performance fluctuations. A VDS (Virtual Dedicated Server) gives you dedicated computing power, ensuring consistent stability and predictable performance — the professional choice for serious traders.",
-    "infographic": {
-      "vpsTitle": "VPS",
-      "vpsSubtitle": "(Virtual Private Server)",
-      "vpsPower": "Computer Power (Fluctuating)",
-      "vpsPoints": [
-        "CPU & RAM shared with other users",
-        "Performance can fluctuate under load",
-        "Suitable for light or non-critical workloads"
-      ],
-      "vdsTitle": "VDS",
-      "vdsSubtitle": "(Virtual Dedicated Server)",
-      "vdsPower": "Computer Power (Stable)",
-      "vdsPoints": [
-        "Dedicated CPU cores & RAM",
-        "No resource sharing, no overselling",
-        "Built for professional trading & automation"
-      ]
-    }
-  },
-  "aiRecommender": {
-    "title": "Not Sure Which Plan Is Right?",
-    "subtitle": "Let our AI assistant recommend the perfect VDS plan based on your trading style.",
-    "form": {
-      "title": "Tell us about your needs",
-      "description": "The more details you provide, the better the recommendation.",
-      "activity": {
-        "label": "Trading Patterns",
-        "placeholder": "e.g. High-frequency scalping on EUR/USD, running 5 EAs simultaneously during London and NY sessions, or managing multiple accounts."
+      {
+        "n": "100%",
+        "l": "of your vCPU and RAM, reserved for you"
       },
-      "platform": {
-        "label": "Trading Platforms",
-        "placeholder": "e.g. MetaTrader 5, cTrader, Mirror Trading Manager"
+      {
+        "n": "3.6 GHz",
+        "l": "per dedicated vCPU"
       },
-      "button": "Get Recommendation",
-      "validation": {
-        "activity": "Please describe your trading activity in more detail.",
-        "platform": "Please enter your preferred platform(s)."
+      {
+        "n": "1 Gbit/s",
+        "l": "network on every server"
       }
-    },
-    "result": {
-      "loading": "Analyzing your needs...",
-      "placeholder": "Your recommendation will appear here.",
-      "title": "Our Recommendation:"
-    },
-    "errors": {
-      "notConfigured": "The AI recommender is not configured. Please contact support.",
-      "notAvailableTitle": "Feature Not Available",
-      "failed": "Recommendations are temporarily unavailable. Please compare plans above.",
-      "failedTitle": "AI Recommendation Failed",
-      "failedDescription": "Please try again later or select a plan manually."
-    },
-    "plans": {
-      "small": "Small Plan",
-      "medium": "Medium Plan",
-      "large": "Large Plan",
-      "extralarge": "Extra Large Plan"
-    },
-    "humanFallback": {
-      "title": "Want to talk to a human?",
-      "subtitle": "Just {link}drop us a message</a> and we’ll help you choose the right setup."
-    }
-  },
-  "getStarted": {
-    "title": "Get Started in 3 Simple Steps",
-    "subtitle": "Launch your professional trading environment with FXVDS — simple, guided, and built for reliability.",
-    "steps": [
-      { "title": "Choose Your Plan", "description": "Select the VDS plan that best fits your trading needs." },
-      { "title": "We Prepare Everything", "description": "We build and configure your server, and send your secure login details by email within 24–72 hours." },
-      { "title": "Start Trading", "description": "Connect to your VDS through a secure connection, install your trading platforms, and trade with confidence — 24/7." }
     ]
   },
-  "cta": {
-    "title": "Ready to Elevate Your Trading?",
-    "subtitle": "Experience the difference of a professional trading environment. Start your free trial today and trade with confidence.",
-    "startTrial": "Start free",
-    "comparePlans": "Compare Plans"
+  "features": {
+    "copyEyebrow": "Copy trading",
+    "copyTitle": "Built for copy trading.",
+    "copyText": "Mirror Trading Manager and other trade copiers get reserved CPU. Every copied trade goes out right away.",
+    "cards": [
+      {
+        "t": "Back on after every restart.",
+        "d": "All your MT4 and MT5 terminals start again by themselves, without you logging in."
+      },
+      {
+        "t": "Germany. New York. London.",
+        "d": "Choose the location closest to your broker."
+      },
+      {
+        "t": "Upgrade anytime.",
+        "d": "Start small. Move to a bigger plan when you need more power."
+      },
+      {
+        "t": "Your price never goes up.",
+        "d": "The price you start with stays, as long as you are subscribed."
+      }
+    ]
+  },
+  "plans": {
+    "title": "Which server is right for you?",
+    "sub": "Not sure which size? Try any plan free for 7 days.",
+    "locationLabel": "Location",
+    "locations": {
+      "germany": "Germany",
+      "new_york": "New York",
+      "london": "London"
+    },
+    "locationNote": "incl. +€10 for {location}",
+    "flagship": "Flagship",
+    "perMonth": "/mo.",
+    "vcpu": "vCPU",
+    "dedicated": "dedicated · 3.6 GHz",
+    "ram": "RAM",
+    "nvme": "NVMe",
+    "cta": "Start free trial",
+    "includedTitle": "Included with every server",
+    "included": [
+      "100% reserved vCPU and RAM",
+      "Encrypted VPN access",
+      "Firewall in front of every server",
+      "Fixed IP address",
+      "Windows Server 2022 or 2025 with MT4/MT5 auto-start",
+      "7 days free, cancel anytime"
+    ],
+    "customTitle": "Custom.",
+    "customText": "Need more than 16 vCPU or 32 GB, more storage or another Windows version? We build it for you.",
+    "customLink": "Ask for a price ›",
+    "customSubject": "Custom server",
+    "pilotEyebrow": "Limited places",
+    "pilotTitle": "Become a test pilot.",
+    "pilotText": "Get a new server free for 3 months, in any size. In return, you tell us about any issue and answer a short survey at the end.",
+    "pilotNote": "After 3 months the plan continues at its normal price, unless you cancel.",
+    "pilotLink": "Apply as a test pilot ›",
+    "pilotSubject": "Test pilot",
+    "addons": "Add at checkout: Direct RDP with dedicated IP +€10 · Daily backups +€10 · Extra storage +€10 per 100 GB (up to +200 GB) · Crypto payments on request",
+    "cheaper": "Found dedicated resources cheaper?",
+    "cheaperLink": "Write to us for an offer ›",
+    "cheaperSubject": "Price offer"
+  },
+  "steps": {
+    "title": "Up and running in three steps.",
+    "items": [
+      {
+        "n": "1",
+        "t": "Pick a plan.",
+        "d": "Choose a plan and a location, and start your 7 days free."
+      },
+      {
+        "n": "2",
+        "t": "We build it.",
+        "d": "Ready within 48 hours. We set up and secure every server individually. Tell us anything you need installed."
+      },
+      {
+        "n": "3",
+        "t": "You trade.",
+        "d": "Connect through your VPN, install MT4 or MT5 and start your EAs."
+      }
+    ]
+  },
+  "compare": {
+    "title1": "Dedicated power.",
+    "title2": "At a fraction of the price.",
+    "sub": "The power of a dedicated server, without its price.",
+    "rows": {
+      "cpu": "CPU",
+      "busy": "During market news",
+      "trial": "Free trial",
+      "price": "Price per month"
+    },
+    "us": {
+      "name": "FXVDS",
+      "sub": "Dedicated server for forex",
+      "cpu": "100% yours",
+      "busy": "No slowdown",
+      "trial": "7 days free",
+      "price": "from €30"
+    },
+    "other": {
+      "name": "Other forex hosts",
+      "sub": "Dedicated server",
+      "cpu": "100% yours",
+      "busy": "No slowdown",
+      "trial": "Rarely offered",
+      "price": "from ~$145"
+    },
+    "whyBold": "Why we cost less:",
+    "why": "you don't pay for a whole machine you don't use. You get exactly the vCPU and RAM you need, reserved for you alone.",
+    "source": "Typical monthly prices of dedicated servers at forex hosting providers, December 2026."
+  },
+  "security": {
+    "title": "Secure from the first login.",
+    "sub": "Only you can reach your server.",
+    "text": "Your server is hidden from the internet. You connect through your own encrypted VPN, so attackers never even see your Windows login. Prefer direct Remote Desktop? It is available for +€10.",
+    "items": [
+      {
+        "t": "Encrypted access",
+        "d": "You connect through an encrypted VPN tunnel."
+      },
+      {
+        "t": "Hardened Windows",
+        "d": "Your own username, brute-force blocking, Administrator switched off."
+      },
+      {
+        "t": "Protected network",
+        "d": "A firewall in front of every server."
+      }
+    ]
   },
   "faq": {
-    "title": "Frequently Asked Questions",
-    "moreQuestions": "Got more questions? {link}Feel free to reach out.</a>",
-    "questions": [
-      { "question": "What is a Forex VDS?", "answer": "A Forex Virtual Dedicated Server (VDS) is a private server optimized for trading. It runs 24/7, independent of your own computer, providing a stable, high-speed environment to run your trading platforms and automated strategies (Expert Advisors) without interruptions." },
-      { "question": "What’s the difference between a VDS and a VPS?", "answer": "A Virtual Dedicated Server (VDS) provides dedicated resources (CPU, RAM) from a physical server, offering more stable performance than a Virtual Private Server (VPS), which shares resources among multiple users. For trading, VDS is superior as it prevents performance degradation from other users’ activities." },
-      { "question": "VDS and VPS make sense — but what exactly is a VPN, and do I need one?", "answer": "A VPN (Virtual Private Network) is an encrypted security layer that creates a private connection between you and your VDS. It protects your data, trading activity, and server access from external threats — even on unsecured networks." },
-      { "question": "Does a VPN really protect me, even if someone gets my login details?", "answer": "<p>Yes — and this is where secure access really matters. With FXVDS, access to your server is protected by strong authentication and restricted network controls. This significantly reduces the risk of unauthorized access, even if login credentials were exposed.</p>" },
-      { "question": "Can I use FXVDS for automated or 24/7 trading?", "answer": "<p class=\"mb-4\">Absolutely. Our VDS is designed for 24/7 operation, making it ideal for running automated trading strategies, Expert Advisors (EAs), and trading bots without interruption, even when your personal computer is off.</p><p>VDS gives you power,</p><p>VPN gives you privacy,</p><p>and together they give you peace of mind while trading.</p>" },
-      { "question": "Why are FXVDS servers so affordable?", "answer": "<p>FXVDS is designed specifically for Forex trading workloads. By optimizing our infrastructure for trading use-cases and eliminating unnecessary overhead, we can offer fully dedicated CPU and RAM at a lower cost than traditional dedicated Forex servers — without overselling or sharing resources.</p><p>All FXVDS servers are located in Germany, benefiting from robust infrastructure, strong privacy standards, and low-latency connections for European traders.</p>" },
-      { "question": "Does server location matter?", "answer": "<p class=\"mb-4\">Yes — but not as much as many providers claim. Server performance is far more important than just ‘proximity’ to a broker. If a server is underpowered or unstable, trade execution will be slow, regardless of its location. High-frequency CPUs, fast RAM, and stable infrastructure have a far greater impact on execution speed than distance alone.</p><p>That said, FXVDS servers are located in Germany, offering an excellent balance of performance, reliability, and low-latency connections to key European trading infrastructure — at some of the most competitive prices available for dedicated trading servers.</p>" },
-      { "question": "What's the difference between a Fixed IP and a Dedicated IP address?", "answer": "A Fixed IP (also known as a Static IP) is an address that does not change, which is important for brokers who may require a consistent IP for security. All our plans include a Fixed IP. A Dedicated IP is an address used exclusively by you, ensuring it is not shared with any other users. This is available as an optional add-on." },
-      { "question": "Is FXVDS suitable for professional copy trading and trade mirroring software?", "answer": "Yes. FXVDS is highly recommended for users running professional copy trading and trade mirroring solutions, including Anton Nel Mirror Trading Manager software and similar platforms. Dedicated CPU resources, stable performance, and 24/7 uptime ensure reliable trade replication across hundreds of connected follower accounts." },
-      { "question": "Why is a VDS important for mirror trading software?", "answer": "Mirror trading software requires continuous connectivity, low execution delays, and consistent system performance. A dedicated VDS ensures the trading manager remains online at all times and can process trade signals reliably without interruptions caused by local system or internet issues." }
+    "title": "Questions.",
+    "items": [
+      {
+        "q": "VDS or VPS – what is the difference?",
+        "a": "A VPS often shares its CPU with other servers on the same machine. A VDS (virtual dedicated server) has its vCPU and RAM reserved for you alone, like a dedicated server, at a fraction of the price. We never sell the same capacity twice."
+      },
+      {
+        "q": "Which server size do I need?",
+        "a": "It depends on your EAs and how many terminals you run. The easiest way to find out: try a plan free for 7 days. Need more power later? You can upgrade anytime."
+      },
+      {
+        "q": "Which location should I choose?",
+        "a": "The one closest to your broker's trade server. Shorter distance means faster order execution."
+      },
+      {
+        "q": "Which platforms and brokers work?",
+        "a": "MT4 and MT5 with any broker and any Expert Advisor, plus copy trading tools such as Mirror Trading Manager. You choose Windows Server 2022 or 2025 at checkout."
+      },
+      {
+        "q": "How do I connect to my server?",
+        "a": "Start your personal VPN, then open Remote Desktop. It works from Windows, Mac, iPhone and Android. Prefer direct Remote Desktop without VPN? Add a dedicated IP for +€10."
+      },
+      {
+        "q": "What happens after the free trial?",
+        "a": "After 7 days the plan continues monthly at its price, unless you cancel before. You can cancel anytime."
+      },
+      {
+        "q": "Can I test a server for longer?",
+        "a": "Yes. As a test pilot you get a new server free for 3 months, in any size, in return for your feedback. Places are limited, so write to us."
+      },
+      {
+        "q": "What happens if a payment fails?",
+        "a": "Your server is paused until the payment is made."
+      }
     ]
   },
   "contact": {
-    "title": "Get in Touch",
-    "subtitle": "Have questions or need a custom setup? Send us a message — we’re happy to help.",
-    "telegram": "Telegram",
-    "email": "Email",
-    "form": {
-      "title": "Send us a message",
-      "namePlaceholder": "Name",
-      "emailPlaceholder": "Email",
-      "messagePlaceholder": "Message",
-      "button": "Send Message",
-      "validation": {
-        "name": "Name must be at least 2 characters.",
-        "email": "Invalid email address.",
-        "message": "Message must be at least 10 characters.",
-        "error": "Please correct the errors and try again.",
-        "success": "Message sent. We’ll get back to you shortly.",
-        "notConfigured": "Email service is not configured. Please contact support.",
-        "failure": "Message failed to send. Please try again or email info@fxvds.com."
-      }
-    }
+    "title": "Questions? We're here.",
+    "email": "info@fxvds.com ›",
+    "telegram": "Telegram @fxvds_support ›"
   },
   "footer": {
-    "tagline": "High-performance Forex VDS for traders who demand the best.",
-    "company": {
-      "title": "Company",
-      "about": "About",
-      "plans": "Plans & Pricing",
-      "contact": "Contact"
-    },
-    "legal": {
-      "title": "Legal",
-      "privacy": "Privacy Policy",
-      "terms": "Terms of Service",
-      "cookies": "Cookies",
-      "impressum": "Impressum"
-    },
-    "copyright": "All rights reserved.",
-    "legalInfoTitle": "Legal Information",
-    "brandInfo": "FXVDS is a brand operated by T.art UG (haftungsbeschränkt)",
-    "addressTitle": "Registered Address:",
-    "courtTitle": "Register Court",
-    "registerNumberTitle": "Commercial Register Number",
-    "contactTitle": "Contact"
+    "risk": "Risk warning: trading leveraged products carries a high risk of loss. We provide servers and software connections, not trading advice or guaranteed results.",
+    "copyright": "© FXVDS · Berlin, Germany",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookies": "Cookies",
+    "imprint": "Imprint"
   },
   "legal": {
-    "title": "Legal Information",
-    "backToTop": "Back to top",
-    "privacy": {
-      "title": "Privacy Policy",
-      "intro": "This privacy policy has been compiled to better serve those who are concerned with how their ‘Personally Identifiable Information’ (PII) is being used online. PII, as described in US privacy law and information security, is information that can be used on its own or with other information to identify, contact, or locate a single person, or to identify an individual in context. Please read our privacy policy carefully to get a clear understanding of how we collect, use, protect or otherwise handle your Personally Identifiable Information in accordance with our website.",
-      "whatWeCollectTitle": "What personal information do we collect from the people that visit our blog, website or app?",
-      "whatWeCollectText": "When ordering or registering on our site, as appropriate, you may be asked to enter your name, email address, mailing address, credit card information or other details to help you with your experience.",
-      "whenWeCollectTitle": "When do we collect information?",
-      "whenWeCollectText": "We collect information from you when you place an order, subscribe to a newsletter, fill out a form or enter information on our site.",
-      "howWeUseTitle": "How do we use your information?",
-      "howWeUseText": "We may use the information we collect from you when you register, make a purchase, sign up for our newsletter, respond to a survey or marketing communication, surf the website, or use certain other site features in the following ways:",
-      "howWeUseList": [
-        "To personalize your experience and to allow us to deliver the type of content and product offerings in which you are most interested.",
-        "To improve our website in order to better serve you.",
-        "To allow us to better service you in responding to your customer service requests.",
-        "To quickly process your transactions.",
-        "To send periodic emails regarding your order or other products and services.",
-        "To follow up with them after correspondence (live chat, email or phone inquiries)"
-      ],
-      "howWeProtectTitle": "How do we protect your information?",
-      "howWeProtectText": "Our website is scanned on a regular basis for security holes and known vulnerabilities in order to make your visit to our site as safe as possible. We use regular Malware Scanning. Your personal information is contained behind secured networks and is only accessible by a limited number of persons who have special access rights to such systems, and are required to keep the information confidential. In addition, all sensitive/credit information you supply is encrypted via Secure Socket Layer (SSL) technology. We implement a variety of security measures when a user places an order enters, submits, or accesses their information to maintain the safety of your personal information. All transactions are processed through a gateway provider and are not stored or processed on our servers.",
-      "cookiesTitle": "Do we use ‘cookies’?",
-      "cookiesText": "Yes. Cookies are small files that a site or its service provider transfers to your computer’s hard drive through your Web browser (if you allow) that enables the site’s or service provider’s systems to recognize your browser and capture and remember certain information. For instance, we use cookies to help us remember and process the items in your shopping cart. They are also used to help us understand your preferences based on previous or current site activity, which enables us to provide you with improved services. We also use cookies to help us compile aggregate data about site traffic and site interaction so that we can offer better site experiences and tools in the future.",
-      "thirdPartyDisclosureTitle": "Third-party disclosure",
-      "thirdPartyDisclosureText": "We do not sell, trade, or otherwise transfer to outside parties your Personally Identifiable Information.",
-      "thirdPartyLinksTitle": "Third-party links",
-      "thirdPartyLinksText": "We do not include or offer third-party products or services on our website.",
-      "gdprTitle": "GDPR",
-      "gdprText": "If you are a resident of the European Union, you have the right to access the personal information we hold about you, to port it to a new service, and to ask that your personal information be corrected, updated, or erased. If you would like to exercise these rights, please contact us."
+    "title": "Legal information",
+    "updated": "As of December 2026",
+    "backHome": "‹ Back to fxvds.com",
+    "toc": {
+      "imprint": "Imprint",
+      "terms": "Terms",
+      "withdrawal": "Right of withdrawal",
+      "privacy": "Privacy",
+      "cookies": "Cookies"
+    },
+    "germanPrevails": "If the English and German versions differ, the German version applies.",
+    "imprint": {
+      "title": "Imprint",
+      "blocks": [
+        {
+          "p": [
+            "Information pursuant to § 5 DDG"
+          ]
+        },
+        {
+          "p": [
+            "T.art UG (haftungsbeschränkt)",
+            "Obentrautstraße 45",
+            "10963 Berlin, Germany"
+          ],
+          "lines": true
+        },
+        {
+          "h": "Represented by",
+          "p": [
+            "Tjaša Kogovšek, managing director"
+          ]
+        },
+        {
+          "h": "Register",
+          "p": [
+            "Commercial register: Amtsgericht Charlottenburg (Berlin)",
+            "Register number: HRB 262157 B"
+          ],
+          "lines": true
+        },
+        {
+          "h": "Contact",
+          "p": [
+            "Email: info@fxvds.com",
+            "Telegram: @fxvds_support"
+          ],
+          "lines": true
+        },
+        {
+          "h": "Responsible for the content (§ 18 (2) MStV)",
+          "p": [
+            "Tjaša Kogovšek, Obentrautstraße 45, 10963 Berlin, Germany"
+          ]
+        },
+        {
+          "h": "What we do",
+          "p": [
+            "FXVDS is a brand of T.art UG (haftungsbeschränkt). We provide virtual dedicated servers for trading software. We do not provide financial services, investment advice or brokerage."
+          ]
+        },
+        {
+          "h": "Consumer dispute resolution",
+          "p": [
+            "We are neither willing nor obliged to take part in dispute resolution proceedings before a consumer arbitration board."
+          ]
+        },
+        {
+          "h": "Links",
+          "p": [
+            "We are not responsible for the content of external websites we link to. If we learn that a linked page breaks the law, we remove the link."
+          ]
+        }
+      ]
     },
     "terms": {
-      "title": "Terms of Service",
-      "intro": "Welcome to FXVDS. These Terms of Service (\"Terms\") govern your use of our website, products, and services (collectively, the \"Services\"). By accessing or using our Services, you agree to be bound by these Terms.",
-      "serviceDescriptionTitle": "Service Description",
-      "serviceDescriptionText": "FXVDS provides virtual dedicated servers (VDS) and related infrastructure for the purpose of hosting third-party trading software, such as MetaTrader (MT4/MT5). FXVDS does not provide financial services, investment advice, brokerage services, or trading software.",
-      "eligibilityTitle": "Eligibility",
-      "eligibilityText": "You must be at least 18 years old and have the legal capacity to enter into a binding agreement to use our Services.",
-      "accountRegistrationTitle": "Account Registration",
-      "accountRegistrationText": "You agree to provide accurate and complete information when creating an account and to keep your login credentials secure. You are solely responsible for all activities that occur under your account.",
-      "paymentsTitle": "Payments and Billing",
-      "paymentsText": "Payments for our Services are processed via our third-party payment processor, Stripe. By providing a payment method, you authorize us to charge you for the selected subscription plan. Subscriptions automatically renew at the end of each billing cycle unless cancelled by you.",
-      "freeTrialTitle": "Free Trial",
-      "freeTrialText": "If a free trial is offered, it will automatically convert to a paid subscription at the end of the trial period unless you cancel it beforehand. You are responsible for canceling your trial to avoid incurring charges.",
-      "cancellationsTitle": "Cancellations",
-      "cancellationsText": "You may cancel your subscription at any time through your account dashboard. Your Service will remain active until the end of the current billing period. We do not offer refunds or credits for partial months or unused service.",
-      "addOnsTitle": "Dedicated IPs & Add-Ons",
-      "addOnsText": "Optional add-ons, such as Dedicated IPs and Daily Backups, are billed monthly as part of your subscription. Backups are provided on a best-effort basis and only if the add-on has been purchased and is active.",
-      "availabilityTitle": "Service Availability",
-      "availabilityText": "FXVDS aims for maximum uptime but does not guarantee uninterrupted or error-free service. Scheduled maintenance, network issues, or other unforeseen events may cause temporary outages.",
-      "dataBackupsTitle": "Data & Backups",
-      "dataBackupsText": "You are solely responsible for your data. FXVDS does not automatically back up user data unless the Daily Backup add-on is purchased. Even with this add-on, we strongly recommend you maintain your own separate backups.",
-      "liabilityTitle": "Limitation of Liability",
-      "liabilityText": "To the fullest extent permitted by law, FXVDS is not liable for any financial losses, trading losses, data loss, or other direct or consequential damages arising from the use or inability to use our Services. We do not guarantee the performance or reliability of any third-party trading software installed on the VDS.",
-      "serviceChangesTitle": "Changes to the Service",
-      "serviceChangesText": "We reserve the right to modify, suspend, or discontinue our Services at any time, with or without notice. Prices for all Services are subject to change with 30 days notice from us.",
-      "termsChangesTitle": "Changes to Terms",
-      "termsChangesText": "We may update these Terms from time to time. Your continued use of the Services after any changes constitutes your acceptance of the new Terms. It is your responsibility to review these Terms periodically.",
-      "contactTitle": "Contact",
-      "contactText": "For any questions about these Terms, please contact us at {email}."
+      "title": "Terms of service",
+      "blocks": [
+        {
+          "h": "1. Scope",
+          "p": [
+            "These terms apply to all contracts between T.art UG (haftungsbeschränkt), Obentrautstraße 45, 10963 Berlin, operating under the brand FXVDS (\"we\"), and our customers (\"you\") about the servers offered on fxvds.com. They apply to consumers and businesses. Different terms of a customer do not apply."
+          ]
+        },
+        {
+          "h": "2. Our service",
+          "p": [
+            "We provide a virtual dedicated server (VDS) with the vCPU, RAM and storage of the chosen plan, reserved for you alone, at the chosen location (Germany, New York or London). The server runs Windows Server 2022 or 2025, as chosen at checkout. You connect through an encrypted VPN; direct Remote Desktop with a dedicated IP is available as an add-on.",
+            "Optional add-ons (direct RDP with dedicated IP, daily backups, extra storage) are part of your subscription and billed monthly with it.",
+            "We provide infrastructure only. We do not give trading or investment advice and do not guarantee any trading result."
+          ]
+        },
+        {
+          "h": "3. Conclusion of the contract",
+          "p": [
+            "The plans on our website are not yet a binding offer. You place a binding order by completing the checkout on the payment page of our payment provider Stripe. The contract is concluded when we confirm your order, at the latest when we provide your server. Contract languages are English and German. We store the contract details; these terms are always available on our website."
+          ]
+        },
+        {
+          "h": "4. Setup",
+          "p": [
+            "We set up your server individually. It is usually ready within 48 hours after your order. We send your access details by email."
+          ]
+        },
+        {
+          "h": "5. Free trial",
+          "p": [
+            "New customers can test a plan free of charge. The trial lasts at least 7 days; the exact end is shown at checkout. If you do not cancel before the trial ends, the subscription continues as a paid monthly subscription at the price of the chosen plan."
+          ]
+        },
+        {
+          "h": "6. Prices and payment",
+          "p": [
+            "The prices shown at checkout apply. They are final prices: as a small business under § 19 UStG we do not charge VAT. Fees are charged monthly in advance through Stripe with the payment method you choose.",
+            "Your price does not increase for as long as your subscription runs without interruption.",
+            "If a payment fails, we may pause your server until the outstanding amount has been paid. Your data stays on the server during the pause."
+          ]
+        },
+        {
+          "h": "7. Term, cancellation, plan changes",
+          "p": [
+            "The subscription runs month by month. You can cancel at any time with effect at the end of the current billing month, in your customer portal or by email to info@fxvds.com. There is no refund for the rest of a month that has started.",
+            "You can upgrade to a bigger plan at any time; write to us. A move to a smaller plan is possible on request.",
+            "Both sides may terminate for good cause without notice."
+          ]
+        },
+        {
+          "h": "8. Your obligations",
+          "p": [
+            "You use the server only lawfully. In particular you must not send spam, attack other systems, operate illegal content or services, or break the rights of third parties. You keep your access details secret and are responsible for the software you install and its licences.",
+            "If there are concrete signs of misuse or a threat to our systems, we may block the server until the matter is cleared. We inform you about it without delay."
+          ]
+        },
+        {
+          "h": "9. Availability and maintenance",
+          "p": [
+            "We aim for the highest possible availability but cannot guarantee uninterrupted operation. Maintenance that interrupts operation is announced in advance where possible and scheduled outside main trading hours where possible."
+          ]
+        },
+        {
+          "h": "10. Data and backups",
+          "p": [
+            "You are responsible for backing up your data. If you have booked daily backups, we keep daily copies of your server; we nevertheless recommend keeping your own copies of important data."
+          ]
+        },
+        {
+          "h": "11. Liability",
+          "p": [
+            "We are liable without limitation for intent and gross negligence, for injury to life, body or health, and under the Product Liability Act.",
+            "For slight negligence we are only liable for breaches of essential contractual obligations (obligations whose fulfilment makes the proper performance of the contract possible and on which you may regularly rely), limited to the damage that is foreseeable and typical for this kind of contract. Otherwise liability for slight negligence is excluded. This also applies to trading losses caused by an outage, except in the cases named in the first paragraph."
+          ]
+        },
+        {
+          "h": "12. Changes to these terms",
+          "p": [
+            "We may change these terms for the future if there is a valid reason, for example a change in the law. We inform you by email at least 6 weeks before the change takes effect. If you do not object within this period, the new terms apply; we point this out in the notice. If you object, you may cancel the contract at the time the change takes effect."
+          ]
+        },
+        {
+          "h": "13. Final provisions",
+          "p": [
+            "German law applies, excluding the UN Convention on Contracts for the International Sale of Goods. For consumers this choice of law applies only insofar as it does not take away the protection of mandatory consumer law of the country where they live. If you are a merchant, the place of jurisdiction is Berlin. Should individual provisions be invalid, the rest of the contract remains valid."
+          ]
+        }
+      ]
+    },
+    "withdrawal": {
+      "title": "Right of withdrawal for consumers",
+      "blocks": [
+        {
+          "h": "Right of withdrawal",
+          "p": [
+            "You have the right to withdraw from this contract within 14 days without giving any reason. The withdrawal period is 14 days from the day the contract is concluded.",
+            "To exercise the right of withdrawal, you must inform us (T.art UG (haftungsbeschränkt), FXVDS, Obentrautstraße 45, 10963 Berlin, Germany, email: info@fxvds.com) of your decision to withdraw from this contract by an unequivocal statement (e.g. a letter sent by post or an email). You may use the model withdrawal form below, but it is not obligatory.",
+            "To meet the withdrawal deadline, it is sufficient for you to send your communication concerning the exercise of the right of withdrawal before the withdrawal period has expired."
+          ]
+        },
+        {
+          "h": "Effects of withdrawal",
+          "p": [
+            "If you withdraw from this contract, we shall reimburse to you all payments received from you without undue delay and in any event not later than 14 days from the day on which we are informed about your decision to withdraw. We will use the same means of payment as you used for the initial transaction, unless you have expressly agreed otherwise; in any event, you will not incur any fees as a result of such reimbursement.",
+            "If you requested to begin the performance of services during the withdrawal period, you shall pay us an amount which is in proportion to what has been provided until you have communicated to us your withdrawal from this contract, in comparison with the full coverage of the contract."
+          ]
+        },
+        {
+          "h": "Model withdrawal form",
+          "p": [
+            "(Complete and return this form only if you wish to withdraw from the contract.)",
+            "To T.art UG (haftungsbeschränkt), FXVDS, Obentrautstraße 45, 10963 Berlin, Germany, email: info@fxvds.com:",
+            "I/We (*) hereby give notice that I/We (*) withdraw from my/our (*) contract for the provision of the following service (*):",
+            "Ordered on (*) / received on (*):",
+            "Name of consumer(s):",
+            "Address of consumer(s):",
+            "Signature of consumer(s) (only if this form is notified on paper):",
+            "Date:",
+            "(*) Delete as appropriate."
+          ],
+          "lines": true
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "blocks": [
+        {
+          "h": "1. Who is responsible",
+          "p": [
+            "T.art UG (haftungsbeschränkt), Obentrautstraße 45, 10963 Berlin, Germany, email: info@fxvds.com (brand FXVDS). We have not appointed a data protection officer because we are not legally required to."
+          ]
+        },
+        {
+          "h": "2. Visiting this website",
+          "p": [
+            "Our website is hosted by Netlify, Inc., San Francisco, USA. When you open a page, the server automatically processes technical data such as your IP address, date and time, the page requested and your browser. This is necessary to deliver the website and keep it secure (Art. 6 (1) (f) GDPR). The data is deleted after a short time. Transfers to the USA are based on the EU–US Data Privacy Framework or the EU standard contractual clauses.",
+            "The fonts are stored on our own server. Your browser does not connect to Google or other font services. We do not use analytics, advertising or tracking tools."
+          ]
+        },
+        {
+          "h": "3. Ordering and payment",
+          "p": [
+            "Orders and payments are processed by Stripe Payments Europe, Ltd., Dublin, Ireland. Stripe processes your name, email address, billing address, payment details, the chosen plan and the details you enter at checkout (for example the Windows version or a special request). We receive this information from Stripe to provide your server and to bill it (Art. 6 (1) (b) GDPR). Stripe is responsible for the processing of payment data itself; see stripe.com/privacy."
+          ]
+        },
+        {
+          "h": "4. Providing your server",
+          "p": [
+            "To set up and run your server, we process your name, email address, the access details of your server and the IP addresses used for VPN and Remote Desktop connections (Art. 6 (1) (b) GDPR). What you store on your server is yours. We do not look at it, except at your request or where needed to fix a fault or stop misuse."
+          ]
+        },
+        {
+          "h": "5. Contact by email or Telegram",
+          "p": [
+            "If you write to us, we process your message and contact details to answer you (Art. 6 (1) (b) or (f) GDPR). Telegram is operated by Telegram Messenger Inc.; its own privacy policy applies to messages sent there."
+          ]
+        },
+        {
+          "h": "6. How long we keep data",
+          "p": [
+            "We delete personal data when it is no longer needed for the purpose. Invoices and other records that we must keep under tax and commercial law (§ 147 AO, § 257 HGB) are kept for up to 10 years."
+          ]
+        },
+        {
+          "h": "7. Your rights",
+          "p": [
+            "You have the right to access, rectification, erasure, restriction of processing and data portability, and the right to object to processing based on Art. 6 (1) (f) GDPR. Just write to info@fxvds.com.",
+            "You can also complain to a data protection supervisory authority, for example the Berlin Commissioner for Data Protection and Freedom of Information (datenschutz-berlin.de)."
+          ]
+        },
+        {
+          "h": "8. No automated decisions",
+          "p": [
+            "We do not use automated decision-making or profiling."
+          ]
+        }
+      ]
     },
     "cookies": {
-      "title": "Cookie Policy",
-      "intro": "To make this site work properly, we sometimes place small data files called cookies on your device. Most big websites do this too. This policy explains what cookies are and how we use them.",
-      "whatAreCookiesTitle": "What are cookies?",
-      "whatAreCookiesText": "A cookie is a small text file that a website saves on your computer or mobile device when you visit the site. It enables the website to remember your actions and preferences (such as login, language, and other display preferences) over a period of time, so you don’t have to keep re-entering them whenever you come back to the site or browse from one page to another. The cookie-related information is not used to personally identify you, and the data is fully under our control. These cookies are not used for any purpose other than those described here.",
-      "howWeUseTitle": "How do we use cookies?",
-      "howWeUseIntro": "We use cookies to keep this site working properly and to remember your preferences. Specifically:",
-      "howWeUseList": [
-        { "title": "Essential", "text": "Required for the website to function — for example keeping the site secure and remembering your selected language." },
-        { "title": "Preferences", "text": "Let the website remember choices you make, such as your language (EN/DE), for a more personal experience." }
-      ],
-      "enablingText": "We do not use cookies for advertising and we do not sell any cookie-related data. The cookies we set are used only for the purposes described above.",
-      "howToControlTitle": "How to control cookies",
-      "howToControlText": "You can control and/or delete cookies as you wish. You can delete all cookies that are already on your computer and you can set most browsers to prevent them from being placed. If you do this, however, you may have to manually adjust some preferences every time you visit a site and some services and functionalities may not work. For more details, see {link}.",
-      "changesToPolicyTitle": "Changes to this policy",
-      "changesToPolicyText": "We may update our Cookie Policy from time to time. We will notify you of any changes by posting the new Cookie Policy on this page. You are advised to review this Cookie Policy periodically for any changes."
-    },
-    "impressum": {
-      "title": "Impressum / Legal Notice",
-      "infoText": "Information according to § 5 TMG.",
-      "companyDescriptionTitle": "Company Description:",
-      "companyDescriptionText": "FXVDS provides high-performance virtual dedicated servers (VDS) for traders and software hosting.<br/>FXVDS does not provide financial services, investment advice, or brokerage services.",
-      "responsibleTitle": "Responsible for content:",
-      "liabilityLinksTitle": "Liability for links",
-      "liabilityLinksText": "Our website may contain links to external third-party websites. We have no influence over the content of those external websites and therefore cannot assume any liability for their content. The respective provider or operator of the linked pages is always responsible for their content. At the time of linking, the linked pages were checked for possible legal violations. If we become aware of any legal infringements, such links will be removed immediately.",
-      "copyrightTitle": "Copyright",
-      "copyrightText": "All content and works published on this website, including text, graphics, and layout, are protected by copyright law. Any reproduction, editing, distribution, or use beyond the limits of copyright law requires prior written consent. Downloads and copies of this website are permitted for private, non-commercial use only."
-    },
-    "footer": {
-      "legalInfoTitle": "Legal Information",
-      "brandInfo": "FXVDS is a brand operated by T.art UG (haftungsbeschränkt)",
-      "addressTitle": "Registered Address:",
-      "courtTitle": "Register Court",
-      "registerNumberTitle": "Commercial Register Number",
-      "contactTitle": "Contact"
+      "title": "Cookies",
+      "blocks": [
+        {
+          "p": [
+            "This website sets only one cookie: \"lang\". It remembers whether you prefer English or German and is kept for one year. It is technically necessary to show the website in your language (§ 25 (2) TDDDG), so we do not ask for consent.",
+            "We do not use cookies for analytics or advertising. The Stripe checkout page sets its own cookies that are needed for secure payment; Stripe's cookie policy applies there.",
+            "You can delete cookies in your browser settings at any time."
+          ]
+        }
+      ]
     }
   }
 }
