@@ -3,86 +3,93 @@
 @tailwind utilities;
 
 @layer base {
-  :root {
-    --background: 0 0% 7%; /* #121212 */
-    --foreground: 0 0% 98%;
-
-    --card: 0 0% 10%;
-    --card-foreground: 0 0% 98%;
-
-    --popover: 0 0% 7%;
-    --popover-foreground: 0 0% 98%;
-
-    --primary: 45 65% 51%; /* Gold #D4AF37 */
-    --primary-foreground: 0 0% 10%;
-
-    --secondary: 240 3.7% 15.9%;
-    --secondary-foreground: 0 0% 98%;
-
-    --muted: 240 3.7% 15.9%;
-    --muted-foreground: 0 0% 63.9%;
-
-    --accent: 45 65% 51%; /* Gold #D4AF37 */
-    --accent-foreground: 0 0% 10%;
-
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 0 0% 98%;
-
-    --border: 240 3.7% 20%;
-    --input: 240 3.7% 15.9%;
-    --ring: 45 65% 51%; /* Gold */
-
-    --radius: 0.5rem;
-
-    --chart-1: 12 76% 61%;
-    --chart-2: 173 58% 39%;
-    --chart-3: 197 37% 24%;
-    --chart-4: 43 74% 66%;
-    --chart-5: 27 87% 67%;
-  }
-}
-
-@layer base {
-  * {
-    @apply border-border;
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 72px;
   }
   body {
-    @apply bg-background text-foreground;
+    margin: 0;
+    background: #fff;
+    color: #1d1d1f;
+    font-family: 'Inter Variable', Inter, system-ui, -apple-system, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
-
-  html {
-    scroll-behavior: smooth;
+  a {
+    color: #0e6b4f;
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  summary {
+    cursor: pointer;
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
   }
 }
 
-/* Infinite logo ticker */
-.fx-ticker {
-  will-change: transform;
+@layer components {
+  .f-h {
+    letter-spacing: -0.045em;
+  }
+  .f-btn:hover {
+    text-decoration: none;
+    filter: brightness(1.08);
+  }
+  .f-chip {
+    transition: transform 0.3s ease;
+  }
+  .f-chip:hover {
+    transform: scale(1.03);
+    text-decoration: none;
+  }
+  .f-up {
+    animation: fUp 0.9s ease-out both;
+  }
+  .f-ring {
+    animation: fSpin 14s linear infinite;
+  }
+  .f-gold-text {
+    background: linear-gradient(90deg, #0e6b4f 0%, #1f8a63 45%, #b8954a 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .f-chip-text {
+    background: linear-gradient(180deg, #fff 0%, #e3c77d 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  details[open] .f-plus {
+    transform: rotate(45deg);
+  }
 }
 
-.fx-ticker:hover .fx-ticker-track {
-  animation-play-state: paused;
+@keyframes fUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
-
-.fx-ticker-track {
-  display: flex;
-  min-width: max-content;
-  animation: fxMarquee 60s linear infinite;
+@keyframes fSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }
-
-@keyframes fxMarquee {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .fx-ticker-track {
-    animation: none !important;
-  }
-  .fx-ticker .group {
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
+  .f-up,
+  .f-ring {
+    animation: none;
   }
 }

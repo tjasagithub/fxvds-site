@@ -52,7 +52,7 @@ export function middleware(request: NextRequest) {
     const locale = getLocale(request);
     
     // Form the new URL
-    const newUrl = new URL(`/${locale}${pathname.startsWith('/') ? '' : '/'}${pathname}`, request.url);
+    const newUrl = new URL(pathname === '/' ? `/${locale}` : `/${locale}${pathname.startsWith('/') ? '' : '/'}${pathname}`, request.url);
     
     // Add search parameters if they exist
     if (request.nextUrl.search) {

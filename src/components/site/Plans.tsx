@@ -1,0 +1,133 @@
+'use client';
+
+import { useState } from 'react';
+import type { Dictionary } from '@/lib/dictionary';
+import { checkoutUrl, locations, plans, type LocationId } from '@/lib/plans';
+
+const eur = (n: number, lang: string) => (lang === 'de' ? `${n} €` : `€${n}`);
+const mail = (subject: string) => `mailto:info@fxvds.com?subject=${encodeURIComponent(subject)}`;
+
+export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: string }) {
+  const [loc, setLoc] = useState<LocationId>('germany');
+  const surcharge = locations.find((l) => l.id === loc)?.surcharge ?? 0;
+  const locName = d.locations[loc];
+
+  return (
+    <section id="plans" className="bg-cloud px-6 py-[72px] md:py-[110px]">
+      <h2 className="m-0 text-center text-[36px] font-extrabold leading-[1.07] tracking-[-0.04em] md:text-[56px]">{d.title}</h2>
+      <p className="mt-4 text-center text-[19px] text-mute">{d.sub}</p>
+
+      <div className="mt-10 flex flex-col items-center gap-3">
+        <span id="loc-label" className="text-[13px] font-semibold uppercase tracking-[0.04em] text-mute">
+          {d.locationLabel}
+        </span>
+        <div role="radiogroup" aria-labelledby="loc-label" className="inline-flex flex-wrap justify-center gap-1 rounded-full bg-white p-1 shadow-[0_1px_2px_rgba(0,0,0,.06)]">
+          {locations.map((l) => {
+            const active = l.id === loc;
+            return (
+              <button
+                key={l.id}
+                type="button"
+                role="radio"
+                aria-checked={active}
+                data-loc={l.id}
+                onClick={() => setLoc(l.id)}
+                className={`rounded-full px-4 py-2 text-[15px] font-medium transition-colors md:px-5 ${
+                  active ? 'bg-emerald text-white' : 'text-ink hover:bg-cloud'
+                }`}
+              >
+                {d.locations[l.id]}
+                {l.surcharge > 0 && <span className={active ? 'text-white/80' : 'text-mute'}> +{eur(l.surcharge, lang)}</span>}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      <div className="mx-auto mt-10 grid max-w-[1080px] grid-cols-1 items-stretch gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        {plans.map((p) => (
+          <div
+            key={p.id}
+            id={p.flagship ? 'fxvds-8' : undefined}
+            className={`flex scroll-mt-24 flex-col items-center rounded-[24px] bg-white px-[26px] py-[38px] text-center ${
+              p.flagship ? 'shadow-[0_0_0_2px_#1D1D1F]' : ''
+            }`}
+          >
+            <div className={`mb-[6px] text-[12px] font-semibold uppercase tracking-[0.04em] ${p.flagship ? 'text-ink' : 'text-transparent'}`}>
+              {p.flagship ? d.flagship : '·'}
+            </div>
+            <div className="text-[24px] font-bold tracking-[-0.02em]">{p.name}</div>
+            <div className="mt-[18px] text-[40px] font-extrabold tracking-[-0.03em]">
+              <span data-price={p.price}>{eur(p.price + surcharge, lang)}</span>
+              <span className="text-[17px] font-medium text-mute">{d.perMonth}</span>
+            </div>
+            <div className="h-5 text-[13px] text-mute" data-loc-note>{surcharge > 0 ? d.locationNote.replace('{location}', locName) : ''}</div>
+            <div className="my-5 w-full border-t border-[#E5E5EA]" />
+            <div className="text-[28px] font-bold tracking-[-0.02em]">
+              {p.cores} {d.vcpu}
+            </div>
+            <div className="mt-[2px] text-[14px] text-mute">{d.dedicated}</div>
+            <div className="mt-[18px] text-[28px] font-bold tracking-[-0.02em]">{p.ramGb} GB</div>
+            <div className="mt-[2px] text-[14px] text-mute">{d.ram}</div>
+            <div className="mt-[18px] text-[28px] font-bold tracking-[-0.02em]">{p.diskGb} GB</div>
+            <div className="mt-[2px] text-[14px] text-mute">{d.nvme}</div>
+            <a
+              href={checkoutUrl(p.id, loc, lang)}
+              className="f-btn mt-7 rounded-full bg-emerald px-[22px] py-3 text-[15px] font-medium text-white"
+              data-plan={p.id}
+              data-location={loc}
+              data-href-germany={checkoutUrl(p.id, 'germany', lang)}
+              data-href-new_york={checkoutUrl(p.id, 'new_york', lang)}
+              data-href-london={checkoutUrl(p.id, 'london', lang)}
+            >
+              {d.cta}
+            </a>
+          </div>
+        ))}
+      </div>
+
+      <div className="mx-auto mt-5 box-border max-w-[1080px] rounded-[24px] bg-white px-6 py-9 md:px-10">
+        <div className="text-center text-[21px] font-bold tracking-[-0.02em]">{d.includedTitle}</div>
+        <ul className="m-0 mt-6 grid list-none grid-cols-1 gap-x-8 gap-y-4 p-0 md:grid-cols-2 lg:grid-cols-3">
+          {d.included.map((i) => (
+            <li key={i} className="flex items-start gap-3 text-[16px] leading-[1.45]">
+              <span aria-hidden="true" className="font-bold text-ink">
+                ✓
+              </span>
+              <span>{i}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div className="mx-auto mt-5 grid max-w-[1080px] grid-cols-1 gap-5 md:grid-cols-2">
+        <div className="flex flex-col justify-between gap-6 rounded-[24px] bg-white p-8 md:p-10">
+          <div>
+            <div className="text-[28px] font-extrabold tracking-[-0.03em]">{d.customTitle}</div>
+            <p className="mt-[10px] text-[17px] leading-[1.5] text-mute">{d.customText}</p>
+          </div>
+          <a href={mail(d.customSubject)} className="text-[17px]">
+            {d.customLink}
+          </a>
+        </div>
+        <div className="flex flex-col justify-between gap-6 rounded-[24px] bg-ink p-8 text-white md:p-10">
+          <div>
+            <div className="text-[12px] font-semibold uppercase tracking-[0.04em] text-[#A1A1A6]">{d.pilotEyebrow}</div>
+            <div className="mt-[6px] text-[28px] font-extrabold tracking-[-0.03em]">{d.pilotTitle}</div>
+            <p className="mt-[10px] text-[17px] leading-[1.5] text-[#C7CCD6]">{d.pilotText}</p>
+            <p className="mt-2 text-[13px] leading-[1.5] text-[#8E95A3]">{d.pilotNote}</p>
+          </div>
+          <a href={mail(d.pilotSubject)} className="text-[17px] text-emerald-mint">
+            {d.pilotLink}
+          </a>
+        </div>
+      </div>
+
+      <p className="mx-auto mt-7 max-w-[1080px] text-center text-[14px] leading-[1.7] text-mute">
+        {d.addons}
+        <br />
+        {d.cheaper} <a href={mail(d.cheaperSubject)}>{d.cheaperLink}</a>
+      </p>
+    </section>
+  );
+}

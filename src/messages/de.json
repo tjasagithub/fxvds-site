@@ -1,474 +1,527 @@
-
 {
   "metadata": {
-    "title": "FXVDS: Power Trade",
-    "description": "Hochleistungsfähige virtuelle dedizierte Server für professionelle Händler."
+    "title": "FXVDS – Dedizierte Windows-Server für Forex-Trader",
+    "description": "Virtuelle dedizierte Server für MT4 und MT5 mit 100 % reservierten vCPU und RAM. Deutschland, New York und London. Ab 30 € im Monat, 7 Tage kostenlos."
   },
-  "header": {
-    "nav": {
-      "home": "Start",
-      "pricing": "Pläne & Preise",
-      "whyUs": "Warum wir",
-      "faq": "FAQ",
-      "contact": "Kontakt",
-      "openMenu": "Menü öffnen"
-    },
-    "cta": {
-      "startTrial": "Kostenlos starten"
-    }
-  },
-  "campaign": {
-    "dismiss": "Schließen",
-    "banner": {
-      "blackFriday": "🔥 BLACK FRIDAY bei FXVDS — Preis für immer sichern. Endet Sonntag, 29. November, 23:59 Uhr.",
-      "cyberMonday": "⚡ CYBER MONDAY bei FXVDS — Letzte Chance: Preis für immer sichern. Endet heute um 23:59 Uhr."
-    }
+  "nav": {
+    "plans": "Pakete",
+    "copy": "Copy-Trading",
+    "security": "Sicherheit",
+    "faq": "FAQ",
+    "support": "Support",
+    "cta": "Kostenlos testen",
+    "skip": "Zum Inhalt springen"
   },
   "hero": {
-    "campaign": {
-      "blackFriday": "Black-Friday-Wochenende — jetzt abonnieren und Preis für immer behalten.",
-      "cyberMonday": "Cyber Monday — letzter Tag, um Ihren Preis für immer zu sichern."
-    },
-    "promo": {
-      "title": "Begrenzte Verfügbarkeit",
-      "subtitle": "Aufgrund von Serverkapazitätsengpässen nehmen wir jeweils nur eine begrenzte Anzahl neuer Kunden auf.",
-      "note": "Neue Kapazitäten werden schubweise freigegeben.",
-      "earlyBirdTitle": "Letzte Server zum aktuellen Preis"
-    },
-    "title": "Handeln ohne Grenzen.<br />Leistung, die Ihnen gehört.",
-    "subtitle": "Erleben Sie unübertroffene Geschwindigkeit, Zuverlässigkeit und Stabilität mit virtuellen dedizierten Servern, die für professionelle Händler entwickelt wurden, die das Beste verlangen.",
-    "cta": {
-      "startTrial": "Kostenlos starten",
-      "viewPlans": "Mehr erfahren"
-    },
-    "highlights": {
-      "trial": {
-        "title": "Verwalten Sie mehrere Konten?",
-        "subtitle": "Wenn sich andere auf Sie verlassen, zählt die Stabilität der Infrastruktur."
-      },
-      "performance": {
-        "title": "Garantierte Leistung",
-        "subtitle": "Dedizierte CPU- & RAM-Ressourcen — niemals mit anderen Nutzern geteilt."
-      },
-      "connection": {
-        "title": "Private Verbindung",
-        "subtitle": "EU-basierte Infrastruktur & DSGVO-Konformität."
-      }
-    }
+    "eyebrow": "Virtuelle dedizierte Server für Forex-Trader",
+    "title1": "Volle Leistung.",
+    "title2": "Nur für Sie.",
+    "lead": "Jeder Kern und jedes Gigabyte ist für Sie reserviert.",
+    "sub": "Ab 30 € im Monat. 7 Tage kostenlos.",
+    "cta": "Kostenlos testen",
+    "plans": "Pakete ansehen ›",
+    "chipTop": "DEDIZIERT",
+    "chipName": "FXVDS 8",
+    "chipSub": "100 % dediziert · 3,6 GHz",
+    "chipLink": "FXVDS 8 ansehen ›"
   },
-  "securityHighlight": {
-    "headline": "Sorgen wegen Hacks oder Sicherheitsrisiken?",
-    "subtext": "FXVDS ist die erste Forex-Hosting-Plattform mit verschlüsselten Verbindungen."
-  },
-  "pricing": {
-    "title": "Wählen Sie Ihre Leistung",
-    "subtitle": "Einfache, transparente Preise. Keine versteckten Gebühren. Jederzeit upgraden oder downgraden.",
-    "subtitle2": "Alle Pläne beinhalten eine 7-tägige kostenfreie Testphase. Jederzeit kündbar.",
-    "perMonth": "Monat",
-    "regularPriceLabel": "Regulärer Preis",
-    "campaignBadge": "🔒 Lebenslanger Preis gesichert",
-    "cta": "Kostenlos starten",
-    "contactCta": "Kontakt aufnehmen",
-    "cryptoPayments": "Zahlungen mit Kryptowährungen sind auf Anfrage möglich. Bitte {link}kontaktieren Sie uns zur Abwicklung.</a>",
-    "customSetup": "<strong>Benötigen Sie mehr Leistung oder eine individuelle Konfiguration? {link}Senden Sie uns eine Anfrage.</a></strong>",
-    "serverLocations": {
-      "title": "Serverstandorte & Preise",
-      "body": "Wählen Sie Ihren bevorzugten Serverstandort direkt bei der Konfiguration Ihres Plans. Deutschland ist unser Standardstandort mit den günstigsten Preisen. USA (New York) und Großbritannien (London) sind mit einem Standortzuschlag verfügbar."
-    },
-    "earlyAccess": {
-      "title": "Frühzugangspreise",
-      "antonNelOffer": "Nutzen Sie den Anton Nel Mirror Trading Manager? {link}Schreiben Sie uns</a> — möglicherweise erhalten Sie einen Rabatt.",
-      "body": "Begrenzte Plätze verfügbar – starten Sie Ihre 7-tägige kostenlose Testphase noch heute.",
-      "bannerTitle": "Letzte Server zum aktuellen Preis"
-    },
-    "earlyBirdExplainer": {
-      "changingTitle": "Warum sich die Preise ändern",
-      "changingBody": "Serverhardware hat sich im letzten Jahr im Preis verdoppelt — einzelne Komponenten sogar verdreifacht, vor allem wegen der KI-bedingten Nachfrage nach Komponenten. Diese Server wurden noch zum alten Preis beschafft, daher können wir sie weiterhin zum aktuellen Tarif anbieten. Sobald diese Server belegt sind, gelten für neue Pläne die regulären Preise.",
-      "lockTitle": "Aktuellen Preis sichern",
-      "lockBody1": "Abonnieren Sie, solange diese Server verfügbar sind — Ihr Preis bleibt unverändert, solange Ihr Abo läuft.",
-      "howTitle": "So funktioniert's",
-      "howBody1": "Nach dem Abschluss erhalten Sie noch am selben Tag eine Bestätigungs-E-Mail. Antworten Sie einfach mit dem gewünschten Startdatum Ihrer Testphase, und wir richten alles entsprechend ein.",
-      "howBody2": "Abonnieren Sie, solange diese Server verfügbar sind — der aktuelle Preis bleibt Ihnen erhalten, solange Ihr Abo läuft."
-    },
-    "small": {
-      "features": [
-        { "text": "2-Kern CPU", "highlighted": true },
-        { "text": "4 GB RAM", "highlighted": true },
-        { "text": "3.6 GHz pro Kern", "highlighted": false },
-        { "text": "60 GB NVMe SSD", "highlighted": false },
-        { "text": "1 Gbit/s", "highlighted": false }
-      ]
-    },
-    "medium": {
-      "features": [
-        { "text": "4-Kern CPU", "highlighted": true },
-        { "text": "8 GB RAM", "highlighted": true },
-        { "text": "3.6 GHz pro Kern", "highlighted": false },
-        { "text": "60 GB NVMe SSD", "highlighted": false },
-        { "text": "1 Gbit/s", "highlighted": false }
-      ]
-    },
-    "large": {
-      "features": [
-        { "text": "8-Kern CPU", "highlighted": true },
-        { "text": "16 GB RAM", "highlighted": true },
-        { "text": "3.6 GHz pro Kern", "highlighted": false },
-        { "text": "60 GB NVMe SSD", "highlighted": false },
-        { "text": "1 Gbit/s", "highlighted": false }
-      ]
-    },
-    "extraLarge": {
-      "features": [
-        { "text": "16-Kern CPU", "highlighted": true },
-        { "text": "32 GB RAM", "highlighted": true },
-        { "text": "3.6 GHz pro Kern", "highlighted": false },
-        { "text": "60 GB NVMe SSD", "highlighted": false },
-        { "text": "1 Gbit/s", "highlighted": false }
-      ]
-    },
-    "checkout": {
-      "title": "Schließen Sie Ihren Plan ab",
-      "close": "Schließen",
-      "plan": "Plan",
-      "perMonth": "Monat",
-      "serverLocation": {
-        "title": "Serverstandort wählen",
-        "germany": "Deutschland",
-        "usa": "USA (New York)",
-        "uk": "Großbritannien (London)",
-        "surcharge": "+€{price}/Monat",
-        "included": "Inklusive",
-        "helper": "Server werden standardmäßig in Deutschland gehostet. Für Standorte in den USA und Großbritannien fällt aufgrund höherer Rechenzentrumskosten ein Aufpreis an."
-      },
-      "accessType": {
-        "title": "Wählen Sie Ihre Zugangsart",
-        "recommended": "Empfohlen",
-        "vpn": {
-          "title": "Sicherer verschlüsselter Zugang (VPN)",
-          "description": "Ihre Verbindung ist durch einen verschlüsselten Tunnel geschützt. Ideal für Händler, die Sicherheit priorisieren.",
-          "spec": "Geschützter Fernzugriff (VPN)"
-        },
-        "rdp": {
-          "title": "Direkter Zugang (RDP)",
-          "description": "Verbinden Sie sich direkt über Remote Desktop mit Ihrem Server. Schnelle und einfache Einrichtung, keine zusätzliche Software erforderlich.",
-          "note": "Diese Option beinhaltet nicht die zusätzliche Verschlüsselungsschicht, die VPN bietet.",
-          "spec": "Direkter Fernzugriff (RDP)",
-          "surcharge": "+€{price}/Monat"
-        }
-      },
-      "plans": {
-        "small": "Small",
-        "medium": "Medium",
-        "large": "Large",
-        "extralarge": "Extra Large"
-      },
-      "specs": {
-        "storage": "Speicher",
-        "network": "Netzwerk",
-        "os": "Betriebssystem",
-        "security": "Zugang & Sicherheit"
-      },
-      "addOns": {
-        "title": "Optionale Add-ons",
-        "backups": {
-          "title": "Tägliche Backups",
-          "price": "+€{price}/Monat"
-        },
-        "fixedIpVpn": {
-          "title": "Feste IP-Adresse",
-          "description": "Im VPN-Zugang enthalten"
-        },
-        "dedicatedIpRdp": {
-          "title": "Dedizierte IP",
-          "description": "Im Direktzugang enthalten"
-        }
-      },
-      "summary": {
-        "accessType": {
-          "label": "Zugangsart",
-          "vpn": "VPN (inklusive)",
-          "rdp": "RDP (inklusive)"
-        },
-        "plan": "Plan",
-        "backups": "Backups",
-        "ip": "Dedizierte IP",
-        "setupFee": "Einrichtungsgebühr",
-        "dueToday": "Heute fällig",
-        "firstMonth": "Nach 7-tägiger Testphase",
-        "recurring": "Wiederkehrender Gesamtbetrag"
-      },
-      "cta": "Kostenlos starten",
-      "secureNote": "Sie schließen Ihr Abonnement sicher auf Stripe ab.",
-      "notConfiguredError": "Checkout ist aktuell nicht verfügbar. Bitte <a href=\"/de#contact\" class=\"underline\">kontaktieren Sie uns</a>."
-    }
-  },
-  "includedFeatures": {
-    "subtitle": "Jeder Plan ist mit Funktionen der Enterprise-Klasse ausgestattet, um Leistung und Sorgenfreiheit zu garantieren.",
-    "features": {
-      "os": "Windows Server 2025 OS",
-      "access": "Geschützter Fernzugriff",
-      "ip": "Feste IP-Adresse",
-      "autostart": "MT4 / MT5 Auto-Start-Tools",
-      "compatibility": "Jeder Broker, jeder Expert Advisor",
-      "location": "Serverstandort: Deutschland, USA (New York) und UK (London)"
-    }
-  },
-  "whyFxvds": {
-    "title": "Warum FXVDS?",
-    "subtitle": "Wir sind nicht nur ein weiterer Hosting-Anbieter. Wir sind Händler, die die Plattform gebaut haben, die wir uns immer gewünscht haben.",
+  "dedicated": {
+    "eyebrow": "Genug von langsamen VPS?",
+    "title": "Keine Nachbarn. Keine Bremse.",
+    "text": "Viele VPS-Anbieter verkaufen ihre Server stillschweigend mehrfach. Ihr FXVDS gehört nur Ihnen. Niemand sonst nutzt seine vCPU oder seinen RAM.",
     "stats": [
-      { "icon": "Users", "text": "Optimiert für High-Volume Copy Trading" },
-      { "icon": "Server", "text": "Hardware der Enterprise-Klasse" },
-      { "icon": "CheckCircle", "text": "99,99% Uptime-SLA" }
-    ],
-    "features": [
-      { "icon": "Zap", "title": "Auf Geschwindigkeit ausgelegt", "description": "Unsere Infrastruktur ist optimiert und verwendet Hochfrequenz-CPUs for ultraschnelle Strategieberechnungen." },
-      { "icon": "ShieldCheck", "title": "Unübertroffene Zuverlässigkeit", "description": "Wir verwenden Hardware der Enterprise-Klasse, um sicherzustellen, dass Ihr Handel niemals unterbrochen wird." },
-      { "icon": "Trophy", "title": "Expertise, der Sie vertrauen können", "description": "Von Händlern für Händler gegründet. Wir verstehen Ihre Bedürfnisse." },
-      { "icon": "LockKeyhole", "title": "Sichere VPN-Tunnelverbindung", "description": "Jeder VDS ist in seinem eigenen verschlüsselten Netzwerk isoliert." },
-      { "icon": "Terminal", "title": "Optimiert für alle Handelsplattformen", "description": "MT4, MT5, cTrader und mehr. Bereit für jedes Setup." },
-      { "icon": "Rocket", "title": "Blitzschnelle Handelsausführung", "description": "NVMe SSD liefert die 5- bis 10-fache Geschwindigkeit herkömmlicher SATA-SSDs." }
-    ]
-  },
-  "vdsVsVps": {
-    "title": "VDS vs. VPS: Der Unterschied, der für professionelle Trader zählt",
-    "intro": "Während VPS-Lösungen (Virtual Private Server) weit verbreitet sind, teilen sie sich Rechenleistung mit anderen Nutzern, was zu Leistungsschwankungen führen kann. Ein VDS (Virtual Dedicated Server) gibt Ihnen dedizierte Rechenleistung und sorgt so für konsistente Stabilität und vorhersehbare Leistung – die professionelle Wahl für ernsthafte Händler.",
-    "infographic": {
-      "vpsTitle": "VPS",
-      "vpsSubtitle": "(Virtual Private Server)",
-      "vpsPower": "Rechenleistung (Schwankend)",
-      "vpsPoints": [
-        "CPU & RAM werden mit anderen Nutzern geteilt",
-        "Leistung kann unter Last schwanken",
-        "Geeignet für leichte oder unkritische Aufgaben"
-      ],
-      "vdsTitle": "VDS",
-      "vdsSubtitle": "(Virtual Dedicated Server)",
-      "vdsPower": "Rechenleistung (Stabil)",
-      "vdsPoints": [
-        "Dedizierte CPU-Kerne & RAM",
-        "Keine gemeinsame Nutzung von Ressourcen, kein Overselling",
-        "Gebaut für professionellen Handel & Automatisierung"
-      ]
-    }
-  },
-  "aiRecommender": {
-    "title": "Nicht sicher, welcher Plan der richtige ist?",
-    "subtitle": "Lassen Sie sich von unserem KI-Assistenten den perfekten VDS plan basierend auf Ihrem Handelsstil empfehlen.",
-    "form": {
-      "title": "Beschreiben Sie Ihren Bedarf",
-      "description": "Je mehr Details Sie angeben, desto besser die Empfehlung.",
-      "activity": {
-        "label": "Handelsmuster",
-        "placeholder": "z.B. Hochfrequenz-Scalping auf EUR/USD, Betrieb von 5 EAs gleichzeitig während der Londoner und NY-Sitzungen oder Verwaltung mehrerer Konten."
+      {
+        "n": "100 %",
+        "l": "Ihrer vCPU und Ihres RAM, nur für Sie reserviert"
       },
-      "platform": {
-        "label": "Handelsplattformen",
-        "placeholder": "z.B. MetaTrader 5, cTrader, Mirror Trading Manager"
+      {
+        "n": "3,6 GHz",
+        "l": "pro dedizierter vCPU"
       },
-      "button": "Empfehlung anfordern",
-      "validation": {
-        "activity": "Bitte beschreiben Sie Ihre Handelsaktivität genauer.",
-        "platform": "Bitte geben Sie Ihre bevorzugte(n) Plattform(en) an."
+      {
+        "n": "1 Gbit/s",
+        "l": "Netzwerk bei jedem Server"
       }
-    },
-    "result": {
-      "loading": "Analysiere Ihren Bedarf...",
-      "placeholder": "Ihre Empfehlung wird hier angezeigt.",
-      "title": "Unsere Empfehlung:"
-    },
-    "errors": {
-      "notConfigured": "Der KI-Empfehlungsgeber ist nicht konfiguriert. Bitte kontaktieren Sie den Support.",
-      "notAvailableTitle": "Funktion nicht verfügbar",
-      "failed": "Empfehlungen sind vorübergehend nicht verfügbar. Bitte vergleichen Sie die Pläne oben.",
-      "failedTitle": "KI-Empfehlung fehlgeschlagen",
-      "failedDescription": "Bitte versuchen Sie es später erneut oder wählen Sie manuell einen Plan."
-    },
-    "plans": {
-      "small": "Small-Plan",
-      "medium": "Medium-Plan",
-      "large": "Large-Plan",
-      "extralarge": "Extra Large-Plan"
-    },
-    "humanFallback": {
-      "title": "Möchten Sie mit einem Experten sprechen?",
-      "subtitle": "Senden Sie uns einfach eine {link}Nachricht</a> – wir helfen Ihnen gerne weiter."
-    }
-  },
-  "getStarted": {
-    "title": "In 3 einfachen Schritten loslegen",
-    "subtitle": "Starten Sie Ihre professionelle Handelsumgebung mit FXVDS – einfach, geführt und auf Zuverlässigkeit ausgelegt.",
-    "steps": [
-      { "title": "Wählen Sie Ihren Plan", "description": "Wählen Sie den VDS-Plan, der am besten zu Ihren Handelsanforderungen passt." },
-      { "title": "Wir bereiten alles vor", "description": "Wir bauen und konfigurieren Ihren Server und senden Ihnen Ihre sicheren Zugangsdaten innerhalb von 24–72 Stunden per E-Mail." },
-      { "title": "Starten Sie den Handel", "description": "Verbinden Sie über eine sichere Verbindung mit Ihrem VDS, installieren Sie Ihre Handelsplattformen und handeln Sie mit Vertrauen – rund um die Uhr." }
     ]
   },
-  "cta": {
-    "title": "Bereit, Ihren Handel zu professionalisieren?",
-    "subtitle": "Erleben Sie den Unterschied einer professionellen Handelsumgebung. Starten Sie noch heute Ihre kostenfreie Testphase und handeln Sie mit Zuversicht.",
-    "startTrial": "Kostenlos starten",
-    "comparePlans": "Pläne vergleichen"
+  "features": {
+    "copyEyebrow": "Copy-Trading",
+    "copyTitle": "Gemacht für Copy-Trading.",
+    "copyText": "Mirror Trading Manager und andere Trade-Copier bekommen reservierte CPU. Jeder kopierte Trade geht sofort raus.",
+    "cards": [
+      {
+        "t": "Nach jedem Neustart wieder da.",
+        "d": "Alle Ihre MT4- und MT5-Terminals starten von selbst neu, ohne dass Sie sich anmelden."
+      },
+      {
+        "t": "Deutschland. New York. London.",
+        "d": "Wählen Sie den Standort, der Ihrem Broker am nächsten ist."
+      },
+      {
+        "t": "Jederzeit upgraden.",
+        "d": "Klein anfangen. Auf ein größeres Paket wechseln, wenn Sie mehr Leistung brauchen."
+      },
+      {
+        "t": "Ihr Preis steigt nie.",
+        "d": "Der Preis, mit dem Sie starten, bleibt, solange Ihr Abo läuft."
+      }
+    ]
+  },
+  "plans": {
+    "title": "Welcher Server passt zu Ihnen?",
+    "sub": "Unsicher bei der Größe? Testen Sie jedes Paket 7 Tage kostenlos.",
+    "locationLabel": "Standort",
+    "locations": {
+      "germany": "Deutschland",
+      "new_york": "New York",
+      "london": "London"
+    },
+    "locationNote": "inkl. +10 € für {location}",
+    "flagship": "Flaggschiff",
+    "perMonth": "/Mon.",
+    "vcpu": "vCPU",
+    "dedicated": "dediziert · 3,6 GHz",
+    "ram": "RAM",
+    "nvme": "NVMe",
+    "cta": "Kostenlos testen",
+    "includedTitle": "Bei jedem Server inklusive",
+    "included": [
+      "100 % reservierte vCPU und RAM",
+      "Verschlüsselter VPN-Zugang",
+      "Firewall vor jedem Server",
+      "Feste IP-Adresse",
+      "Windows Server 2022 oder 2025 mit MT4/MT5-Autostart",
+      "7 Tage kostenlos, jederzeit kündbar"
+    ],
+    "customTitle": "Individuell.",
+    "customText": "Mehr als 16 vCPU oder 32 GB, mehr Speicher oder eine andere Windows-Version? Wir bauen ihn für Sie.",
+    "customLink": "Preis anfragen ›",
+    "customSubject": "Individueller Server",
+    "pilotEyebrow": "Begrenzte Plätze",
+    "pilotTitle": "Werden Sie Testpilot.",
+    "pilotText": "Erhalten Sie einen neuen Server 3 Monate kostenlos.",
+    "pilotNote": "Nach 3 Monaten läuft das Paket zum normalen Preis weiter, sofern Sie nicht kündigen. Zum Schluss schicken wir Ihnen eine kurze Umfrage zu Ihren Erfahrungen.",
+    "pilotLink": "Als Testpilot bewerben ›",
+    "pilotSubject": "Testpilot",
+    "addons": "Beim Bestellen wählbar: Direktes RDP mit eigener IP +10 € · Tägliche Backups +10 € · Zusätzlicher Speicher +10 € je 100 GB (bis +200 GB) · Krypto-Zahlung auf Anfrage",
+    "cheaper": "Dedizierte Ressourcen günstiger gefunden?",
+    "cheaperLink": "Schreiben Sie uns für ein Angebot ›",
+    "cheaperSubject": "Preisangebot"
+  },
+  "steps": {
+    "title": "In drei Schritten startklar.",
+    "items": [
+      {
+        "n": "1",
+        "t": "Paket wählen.",
+        "d": "Wählen Sie Paket und Standort und starten Sie Ihre 7 kostenlosen Tage."
+      },
+      {
+        "n": "2",
+        "t": "Wir richten ihn ein.",
+        "d": "Fertig innerhalb von 48 Stunden. Wir richten jeden Server einzeln ein und sichern ihn ab. Sagen Sie uns, was installiert sein soll."
+      },
+      {
+        "n": "3",
+        "t": "Sie traden.",
+        "d": "Über Ihr VPN verbinden, MT4 oder MT5 installieren und Ihre EAs starten."
+      }
+    ]
+  },
+  "compare": {
+    "title1": "Dedizierte Leistung.",
+    "title2": "Zu einem Bruchteil des Preises.",
+    "sub": "Kein geteilter VPS. Ihre Kerne gehören nur Ihnen.",
+    "rows": {
+      "cpu": "CPU-Threads (vCPU)",
+      "ram": "RAM",
+      "shared": "CPU mit anderen Kunden geteilt?",
+      "trial": "Kostenloser Test",
+      "price": "Preis pro Monat"
+    },
+    "us": {
+      "name": "FXVDS 8",
+      "badge": "Flaggschiff",
+      "sub": "Dedizierter Server für Forex",
+      "cpu": "8 · 100 % Ihre",
+      "ram": "16 GB",
+      "shared": "Nein",
+      "trial": "7 Tage",
+      "price": "120 €"
+    },
+    "other": {
+      "name": "Andere Forex-Hoster",
+      "badge": "",
+      "sub": "Dedizierter Server",
+      "cpu": "8 · 100 % Ihre",
+      "ram": "16 GB",
+      "shared": "Nein",
+      "trial": "Meist keiner",
+      "price": "ab 220 $"
+    },
+    "line": "Premium-Hardware, sorgfältig betrieben, zu einem fairen Preis.",
+    "lineBold": "Ihr Geld gehört in Ihr Trading, nicht in Ihren Server.",
+    "source": "Vergleich: typischer Preis eines dedizierten Servers mit ähnlicher Leistung bei Forex-Hosting-Anbietern, Dezember 2026."
+  },
+  "security": {
+    "title": "Sicher ab dem ersten Login.",
+    "sub": "Nur Sie erreichen Ihren Server.",
+    "text": "Ihr Server ist im Internet nicht sichtbar. Sie verbinden sich über Ihr eigenes verschlüsseltes VPN, Angreifer sehen Ihre Windows-Anmeldung also gar nicht erst. Lieber direkt per Remotedesktop? Das gibt es für +10 €.",
+    "items": [
+      {
+        "t": "Verschlüsselter Zugang",
+        "d": "Sie verbinden sich über einen verschlüsselten VPN-Tunnel."
+      },
+      {
+        "t": "Gehärtetes Windows",
+        "d": "Eigener Benutzername, Schutz vor Brute-Force-Angriffen, Administrator-Konto abgeschaltet."
+      },
+      {
+        "t": "Geschütztes Netzwerk",
+        "d": "Eine Firewall vor jedem Server."
+      }
+    ]
   },
   "faq": {
-    "title": "Häufig gestellte Fragen",
-    "moreQuestions": "Haben Sie weitere Fragen? {link}Kontaktieren Sie uns einfach.</a>",
-    "questions": [
-      { "question": "Was ist ein Forex VDS?", "answer": "Ein Forex Virtual Dedicated Server (VDS) ist ein privater Server, der für den Handel optimiert ist. Er läuft rund um die Uhr, unabhängig von Ihrem eigenen Computer, und bietet eine stabile, Hochgeschwindigkeitsumgebung, um Ihre Handelsplattformen und automatisierten Strategien (Expert Advisors) ohne Unterbrechungen auszuführen." },
-      { "question": "Was ist der Unterschied zwischen einem VDS und einem VPS?", "answer": "Ein Virtual Dedicated Server (VDS) stellt dedizierte Ressourcen (CPU, RAM) von einem physischen Server bereit und bietet so eine stabilere Leistung als ein Virtual Private Server (VPS), der die Ressourcen unter mehreren Benutzern aufteilt. Für den Handel ist VDS überlegen, da Leistungseinbußen durch die Aktivitäten anderer Benutzer verhindert werden." },
-      { "question": "VDS and VPS make sense – but what genau ist ein VPN, und brauche ich einen?", "answer": "Ein VPN (Virtual Private Network) ist eine verschlüsselte Sicherheitsschicht, die eine private Verbindung zwischen Ihnen und Ihrem VDS herstellt. Es schützt Ihre Daten, Ihre Handelsaktivitäten und den Serverzugriff vor externen Bedrohungen – selbst in ungesicherten Netzwerken." },
-      { "question": "Schützt mich ein VPN wirklich, selbst wenn jemand meine Zugangsdaten erhält?", "answer": "<p>Ja – und hier kommt der sichere Zugang wirklich zum Tragen. Mit FXVDS wird der Zugang zu Ihrem Server durch eine starke Authentifizierung und eingeschränkte Netzwerkkontrollen geschützt. Dies reduziert das Risiko unbefugten Zugriffs erheblich, selbst wenn Anmeldeinformationen preisgegeben würden.</p>" },
-      { "question": "Kann ich FXVDS für automatisierten oder 24/7-Handel verwenden?", "answer": "<p class=\"mb-4\">Absolut. Unser VDS ist für den 24/7-Betrieb konzipiert und eignet sich daher ideal für die Ausführung automatisierter Handelsstrategien, Expert Advisors (EAs) und Trading-Bots ohne Unterbrechung, selbst wenn Ihr persönlicher Computer ausgeschaltet ist.</p><p>VDS gibt Ihnen Leistung,</p><p>VPN gibt Ihnen Privatsphäre,</p><p>und zusammen geben sie Ihnen Sicherheit beim Handeln.</p>" },
-      { "question": "Warum sind FXVDS-Server so erschwinglich?", "answer": "<p>FXVDS is speziell für Forex-Handels-Workloads konzipiert. Durch die Optimierung unserer Infrastruktur für Handelsanwendungsfälle und die Vermeidung unnötigen Overheads können wir vollständig dedizierte CPU und RAM zu geringeren Kosten als herkömmliche dedizierte Forex-Server anbieten – ohne Überbuchung oder gemeinsam genutzte Ressourcen.</p><p>Alle FXVDS-Server befinden sich in Deutschland und profitieren von einer robusten Infrastruktur, starken Datenschutzstandards und latenzarmen Verbindungen für europäische Händler.</p>" },
-      { "question": "Spielt der Serverstandort eine Rolle?", "answer": "<p class=\"mb-4\">Ja – aber nicht so sehr, wie viele Anbieter behaupten. Serverleistung ist weitaus wichtiger als nur die „Nähe“ zu einem Broker. Wenn ein Server unterpowert oder instabil ist, wird die Handelsausführung langsam sein, unabhängig von seinem Standort. Hochfrequenz-CPUs, schneller Arbeitsspeicher und eine stabile Infrastruktur haben einen weitaus größeren Einfluss auf die Ausführungsgeschwindigkeit als die Entfernung allein.</p><p>Dennoch befinden sich die FXVDS-Server in Deutschland und bieten eine ausgezeichnete Balance aus Leistung, Zuverlässigkeit und latenzarmen Verbindungen zu wichtiger europäische Handelsinfrastruktur – zu einigen der wettbewerbsfähigsten Preise, die für dedizierte Handelsserver verfügbar sind.</p>" },
-      { "question": "Was ist der Unterschied zwischen einer festen IP und einer dedizierten IP-adresse?", "answer": "Eine feste IP (auch als statische IP bekannt) ist eine Adresse, die sich nicht erscheint, was für Broker wichtig ist, die aus Sicherheitsgründen eine konsistente IP verlangen können. Alle unsere Pläne beinhalten eine feste IP. Eine dedizierte IP ist eine Adresse, die ausschließlich von Ihnen verwendet wird, um sicherzustellen, dass sie nicht mit anderen Benutzern geteilt wird. Diese ist als optionales Add-on erhältlich." },
-      { "question": "Ist FXVDS für professionelle Copy-Trading- und Trade-Mirroring-Software geeignet?", "answer": "Ja. FXVDS wird dringend für Benutzer empfohlen, die professionelle Copy-Trading- und Trade-Mirroring-Lösungen betreiben, einschließlich der Anton Nel Mirror Trading Manager Software und ähnlicher Plattformen. Dedizierte CPU-Ressourcen, stabile Leistung und eine 24/7-Verfügbarkeit gewährleisten eine zuverlässige Handelsreplikation über Hunderte von verbundenen Follower-Konten." },
-      { "question": "Warum ist ein VDS für Mirror-trading-Software wichtig?", "answer": "Mirror-trading-Software erfordert kontinuierliche Konnektivität, geringe Ausführungsverzögerungen und eine konstante Systemleistung. Ein dedizierter VDS stellt sicher, dass der Trading-Manager jederzeit online bleibt und Handelssignale zuverlässig verarbeiten kann, ohne Unterbrechungen durch lokale System- oder Internetprobleme." }
+    "title": "Fragen.",
+    "items": [
+      {
+        "q": "VDS oder VPS – was ist der Unterschied?",
+        "a": "Ein VPS teilt seine CPU oft mit anderen Servern auf derselben Maschine. Bei einem VDS (virtueller dedizierter Server) sind vCPU und RAM nur für Sie reserviert, wie bei einem dedizierten Server, zu einem Bruchteil des Preises. Wir verkaufen dieselbe Kapazität nie zweimal."
+      },
+      {
+        "q": "Welche Servergröße brauche ich?",
+        "a": "Das hängt von Ihren EAs und der Zahl Ihrer Terminals ab. Am einfachsten finden Sie es heraus, indem Sie ein Paket 7 Tage kostenlos testen. Später mehr Leistung nötig? Sie können jederzeit upgraden."
+      },
+      {
+        "q": "Welchen Standort soll ich wählen?",
+        "a": "Den, der dem Handelsserver Ihres Brokers am nächsten ist. Kürzere Entfernung bedeutet schnellere Orderausführung."
+      },
+      {
+        "q": "Welche Plattformen und Broker funktionieren?",
+        "a": "MT4 und MT5 mit jedem Broker und jedem Expert Advisor, dazu Copy-Trading-Tools wie Mirror Trading Manager. Windows Server 2022 oder 2025 wählen Sie beim Bestellen."
+      },
+      {
+        "q": "Wie verbinde ich mich mit meinem Server?",
+        "a": "Starten Sie Ihr persönliches VPN und öffnen Sie dann Remotedesktop. Das funktioniert unter Windows, Mac, iPhone und Android. Lieber direkt per Remotedesktop ohne VPN? Buchen Sie eine eigene IP für +10 € dazu."
+      },
+      {
+        "q": "Was passiert nach dem kostenlosen Test?",
+        "a": "Nach 7 Tagen läuft das Paket monatlich zu seinem Preis weiter, sofern Sie nicht vorher kündigen. Sie können jederzeit kündigen."
+      },
+      {
+        "q": "Kann ich einen Server länger testen?",
+        "a": "Ja. Als Testpilot erhalten Sie einen neuen Server 3 Monate kostenlos, im Gegenzug für Ihr Feedback. Die Plätze sind begrenzt, schreiben Sie uns einfach."
+      },
+      {
+        "q": "Was passiert, wenn eine Zahlung fehlschlägt?",
+        "a": "Ihr Server wird pausiert, bis die Zahlung eingegangen ist."
+      }
     ]
   },
   "contact": {
-    "title": "Kontakt",
-    "subtitle": "Haben Sie Fragen oder benötigen Sie eine individuelle Konfiguration? Wir helfen Ihnen gerne weiter.",
-    "telegram": "Telegram",
-    "email": "E-Mail",
-    "form": {
-      "title": "Senden Sie uns eine Nachricht",
-      "namePlaceholder": "Name",
-      "emailPlaceholder": "E-Mail",
-      "messagePlaceholder": "Ihre Nachricht",
-      "button": "Anfrage senden",
-      "validation": {
-        "name": "Der Name muss mindestens 2 Zeichen lang sein.",
-        "email": "Ungültige E-Mail-Adresse.",
-        "message": "Die Nachricht muss mindestens 10 Zeichen lang sein.",
-        "error": "Bitte korrigieren Sie die Fehler und versuchen Sie es erneut.",
-        "success": "Nachricht gesendet. Wir werden uns in Kürze bei Ihnen melden.",
-        "notConfigured": "E-Mail-Dienst ist nicht konfiguriert. Bitte kontaktieren Sie den Support.",
-        "failure": "Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder senden Sie eine E-Mail an info@fxvds.com."
-      }
-    }
+    "title": "Fragen? Wir sind für Sie da.",
+    "email": "info@fxvds.com ›",
+    "telegram": "Telegram @fxvds_support ›"
   },
   "footer": {
-    "tagline": "Hochleistungs-Forex-VDS für Händler, die das Beste verlangen.",
-    "company": {
-      "title": "Unternehmen",
-      "about": "Über uns",
-      "plans": "Pläne & Preise",
-      "contact": "Kontakt"
-    },
-    "legal": {
-      "title": "Rechtliches",
-      "privacy": "Datenschutz",
-      "terms": "AGB",
-      "cookies": "Cookies",
-      "impressum": "Impressum"
-    },
-    "copyright": "Alle Rechte vorbehalten.",
-    "legalInfoTitle": "Rechtliche Informationen",
-    "brandInfo": "FXVDS ist eine Marke, die von der T.art UG (haftungsbeschränkt) betrieben wird.",
-    "addressTitle": "Sitz der Gesellschaft:",
-    "courtTitle": "Registergericht",
-    "registerNumberTitle": "Handelsregisternummer",
-    "contactTitle": "Kontakt"
+    "risk": "Risikohinweis: Der Handel mit gehebelten Produkten birgt ein hohes Verlustrisiko. Wir stellen Server und Softwareverbindungen bereit, keine Anlageberatung und keine garantierten Ergebnisse.",
+    "copyright": "© FXVDS · Berlin, Deutschland",
+    "privacy": "Datenschutz",
+    "terms": "AGB",
+    "cookies": "Cookies",
+    "imprint": "Impressum",
+    "cancel": "Verträge hier kündigen"
   },
   "legal": {
-    "title": "Rechtliche Informationen",
-    "backToTop": "Nach oben",
-    "privacy": {
-      "title": "Datenschutzerklärung",
-      "intro": "Diese Datenschutzerklärung wurde zusammengestellt, um diejenigen besser zu bedienen, die sich Gedanken darüber machen, wie ihre ‚Persönlich Identifizierbaren Informationen‘ (PII) online verwendet werden. PII, wie im US-amerikanischen Datenschutzgesetz und der Informationssicherheit beschrieben, sind Informationen, die allein oder zusammen mit anderen Informationen zur Identifizierung, Kontaktaufnahme oder Lokalisierung einer einzelnen Person oder zur Identifizierung einer Person im Kontext verwendet werden können. Bitte lesen Sie unsere Datenschutzerklärung sorgfältig durch, um ein klares Verständnis dafür zu erhalten, wie wir Ihre persönlich identifizierbaren Informationen gemäß unserer Website sammeln, verwenden, schützen oder anderweitig handhaben.",
-      "whatWeCollectTitle": "Welche persönlichen Informationen sammeln wir von den Personen, die unseren Blog, unsere Website oder unsere App besuchen?",
-      "whatWeCollectText": "Wenn Sie auf unserer Website bestellen oder sich registrieren, werden Sie möglicherweise gebeten, Ihren Namen, Ihre E-Mail-Adresse, Ihre Postanschrift, Ihre Kreditkarteninformationen oder andere Details einzugeben, um Ihnen bei Ihrer Erfahrung zu helfen.",
-      "whenWeCollectTitle": "Wann sammeln wir Informationen?",
-      "whenWeCollectText": "Wir sammeln Informationen von Ihnen, wenn Sie eine Bestellung aufgeben, einen Newsletter abonnieren, ein Formular ausfüllen oder Informationen auf unserer Website eingeben.",
-      "howWeUseTitle": "Wie verwenden wir Ihre Informationen?",
-      "howWeUseText": "Wir können die Informationen, die wir von Ihnen sammeln, wenn Sie sich registrieren, einen Kauf tätigen, sich für unseren Newsletter anmelden, auf eine Umfrage oder Marketingkommunikation reagieren, auf der Website surfen oder bestimmte andere Website-Funktionen nutzen, auf folgende Weisen verwenden:",
-      "howWeUseList": [
-        "Um Ihre Erfahrung zu personalisieren und uns zu ermöglichen, die Art von Inhalten und Produktangeboten zu liefern, an denen Sie am meisten interessiert sind.",
-        "Um unsere Website zu verbessern, um Sie besser bedienen zu können.",
-        "Um uns zu ermöglichen, Sie bei der Beantwortung Ihrer Kundendienstanfragen besser zu bedienen.",
-        "Um Ihre Transaktionen schnell zu verarbeiten.",
-        "Um regelmäßige E-Mails bezüglich Ihrer Bestellung oder anderer Produkte und Dienstleistungen zu senden.",
-        "Um nach der Korrespondenz (Live-Chat, E-Mail oder Telefonanfragen) nachzufassen"
-      ],
-      "howWeProtectTitle": "Wie schützen wir Ihre Informationen?",
-      "howWeProtectText": "Unsere Website wird regelmäßig auf Sicherheitslücken und bekannte Schwachstellen überprüft, um Ihren Besuch auf unserer Website so sicher wie möglich zu machen. Wir verwenden regelmäßiges Malware-Scanning. Ihre persönlichen Informationen befinden sich hinter gesicherten Netzwerken und sind nur einer begrenzten Anzahl von Personen zugänglich, die besondere Zugriffsrechte auf solche Systeme haben und verpflichtet sind, die Informationen vertraulich zu behandeln. Darüber hinaus werden alle sensiblen/Kreditinformationen, die Sie bereitstellen, über die Secure Socket Layer (SSL)-Technologie verschlüsselt. Wir implementieren eine Vielzahl von Sicherheitsmaßnahmen, wenn ein Benutzer eine Bestellung aufgibt, seine Informationen eingibt, übermittelt oder darauf zugreift, um die Sicherheit Ihrer persönlichen Informationen zu wahren. Alle Transaktionen werden über einen Gateway-Anbieter abgewickelt und nicht auf unseren Servern gespeichert oder verarbeitet.",
-      "cookiesTitle": "Verwenden wir „Cookies\"?",
-      "cookiesText": "Ja. Cookies sind kleine Dateien, die eine Website oder ihr Dienstanbieter über Ihren Webbrowser (sofern Sie dies zulassen) auf die Festplatte Ihres Computers überträgt und die es den Systemen der Website ermöglichen, Ihren Browser wiederzuerkennen sowie bestimmte Informationen zu erfassen und zu speichern. Wir verwenden Cookies unter anderem, um Ihre Spracheinstellung zu speichern und um anonyme Gesamtdaten über den Website-Verkehr zu erfassen, damit wir die Website künftig verbessern können.",
-      "thirdPartyDisclosureTitle": "Weitergabe an Dritte",
-      "thirdPartyDisclosureText": "Wir verkaufen, handeln oder übertragen Ihre persönlich identifizierbaren Informationen nicht an Dritte.",
-      "thirdPartyLinksTitle": "Links von Drittanbietern",
-      "thirdPartyLinksText": "Wir bieten auf unserer Website keine Produkte oder Dienstleistungen von Drittanbietern an.",
-      "gdprTitle": "DSGVO",
-      "gdprText": "Wenn Sie in der Europäischen Union ansässig sind, haben Sie das Recht, auf die von uns über Sie gespeicherten personenbezogenen Daten zuzugreifen, sie an einen neuen Dienst zu übertragen und zu verlangen, dass Ihre personenbezogenen Daten korrigiert, aktualisiert oder gelöscht werden. Wenn Sie diese Rechte ausüben möchten, kontaktieren Sie uns bitte."
+    "title": "Rechtliches",
+    "updated": "Stand: Dezember 2026",
+    "backHome": "‹ Zurück zu fxvds.com",
+    "toc": {
+      "imprint": "Impressum",
+      "terms": "AGB",
+      "withdrawal": "Widerrufsrecht",
+      "privacy": "Datenschutz",
+      "cookies": "Cookies"
+    },
+    "germanPrevails": "",
+    "imprint": {
+      "title": "Impressum",
+      "blocks": [
+        {
+          "p": [
+            "Angaben gemäß § 5 DDG"
+          ]
+        },
+        {
+          "p": [
+            "T.art UG (haftungsbeschränkt)",
+            "Obentrautstraße 45",
+            "10963 Berlin"
+          ],
+          "lines": true
+        },
+        {
+          "h": "Vertreten durch",
+          "p": [
+            "Tjaša Kogovšek, Geschäftsführerin"
+          ]
+        },
+        {
+          "h": "Registereintrag",
+          "p": [
+            "Handelsregister: Amtsgericht Charlottenburg (Berlin)",
+            "Registernummer: HRB 262157 B"
+          ],
+          "lines": true
+        },
+        {
+          "h": "Kontakt",
+          "p": [
+            "E-Mail: info@fxvds.com",
+            "Telegram: @fxvds_support"
+          ],
+          "lines": true
+        },
+        {
+          "h": "Verantwortlich für den Inhalt (§ 18 Abs. 2 MStV)",
+          "p": [
+            "Tjaša Kogovšek, Obentrautstraße 45, 10963 Berlin"
+          ]
+        },
+        {
+          "h": "Was wir anbieten",
+          "p": [
+            "FXVDS ist eine Marke der T.art UG (haftungsbeschränkt). Wir stellen virtuelle dedizierte Server für Trading-Software bereit. Wir erbringen keine Finanzdienstleistungen, keine Anlageberatung und keine Brokerdienste."
+          ]
+        },
+        {
+          "h": "Verbraucherstreitbeilegung",
+          "p": [
+            "Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen."
+          ]
+        },
+        {
+          "h": "Links",
+          "p": [
+            "Für die Inhalte externer Websites, auf die wir verlinken, sind wir nicht verantwortlich. Erfahren wir von Rechtsverstößen auf einer verlinkten Seite, entfernen wir den Link."
+          ]
+        }
+      ]
     },
     "terms": {
       "title": "Allgemeine Geschäftsbedingungen",
-      "intro": "Willkommen bei FXVDS. Diese Allgemeinen Geschäftsbedingungen („Bedingungen“) regeln Ihre Nutzung unserer Website, Produkte und Dienstleistungen (zusammenfassend die „Dienste“). Durch den Zugriff auf oder die Nutzung unserer Dienste erklären Sie sich damit einverstanden, an diese Bedingungen gebunden zu sein.",
-      "serviceDescriptionTitle": "Dienstleistungsbeschreibung",
-      "serviceDescriptionText": "FXVDS stellt virtuelle dedizierte Server (VDS) und die zugehörige Infrastruktur zum Hosten von Handelssoftware von Drittanbietern wie MetaTrader (MT4/MT5) bereit. FXVDS bietet keine Finanzdienstleistungen, Anlageberatung, Maklerdienste oder Handelssoftware an.",
-      "eligibilityTitle": "Teilnahmeberechtigung",
-      "eligibilityText": "Sie müssen mindestens 18 Jahre alt sein und die Geschäftsfähigkeit besitzen, um einen verbindlichen Vertrag zur Nutzung unserer Dienste abzuschließen.",
-      "accountRegistrationTitle": "Kontoregistrierung",
-      "accountRegistrationText": "Sie erklären sich damit einverstanden, bei der Erstellung eines Kontos genaue und vollständige Informationen anzugeben und Ihre Anmeldeinformationen sicher aufzubewahren. Sie sind allein verantwortlich für alle Aktivitäten, die unter Ihrem Konto stattfinden.",
-      "paymentsTitle": "Zahlungen und Abrechnung",
-      "paymentsText": "Zahlungen für unsere Dienste werden über unseren externen Zahlungsabwickler Stripe abgewickelt. Indem Sie eine Zahlungsmethode angeben, ermächtigen Sie uns, Sie für den ausgewählten Abonnementplan zu belasten. Abonnements verlängern sich am Ende jedes Abrechnungszyklus automatisch, es sei denn, Sie kündigen sie.",
-      "freeTrialTitle": "Kostenfreie Testphase",
-      "freeTrialText": "Wenn eine kostenfreie Testphase angeboten wird, wird sie am Ende des Testzeitraums automatisch in ein kostenpflichtiges Abonnement umgewandelt, es sei denn, Sie kündigen sie vorher. Sie sind dafür verantwortlich, Ihre Testversion zu kündigen, um Gebühren zu vermeiden.",
-      "cancellationsTitle": "Kündigungen",
-      "cancellationsText": "Sie können Ihr Abonnement jederzeit über Ihr Kontodashboard kündigen. Ihr Dienst bleibt bis zum Ende des aktuellen Abrechnungszeitraums aktiv. Wir bieten keine Rückerstattungen oder Gutschriften für Teilmonate oder ungenutzte Dienste an.",
-      "addOnsTitle": "Dedizierte IPs & Add-Ons",
-      "addOnsText": "Optionale Add-ons wie dedizierte IPs und tägliche Backups werden monatlich als Teil Ihres Abonnements abgerechnet. Backups werden auf Best-Effort-Basis bereitgestellt und nur, wenn das Add-on erworben wurde und aktiv ist.",
-      "availabilityTitle": "Dienstverfügbarkeit",
-      "availabilityText": "FXVDS strebt eine maximale Betriebszeit an, garantiert jedoch keinen ununterbrochenen oder fehlerfreien Dienst. Geplante Wartungsarbeiten, Netzwerkprobleme oder andere unvorhergesehene Ereignisse können zu vorübergehenden Ausfällen führen.",
-      "availabilityTitle": "Dienstverfügbarkeit",
-      "availabilityText": "FXVDS strebt eine maximale Betriebszeit an, garantiert jedoch keinen ununterbrochenen oder fehlerfreien Dienst. Geplante Wartungsarbeiten, Netzwerkprobleme oder andere unvorhergesehene Ereignisse können zu vorübergehenden Ausfällen führen.",
-      "dataBackupsTitle": "Daten & Backups",
-      "dataBackupsText": "Sie sind allein für Ihre Daten verantwortlich. FXVDS sichert Benutzerdaten nicht automatisch, es sei denn, das Add-on für tägliche Backups wurde erworben. Selbst mit diesem Add-on empfehlen wir dringend, eigene separate Backups zu pflegen.",
-      "liabilityTitle": "Haftungsbeschränkung",
-      "liabilityText": "Im größtmöglichen gesetzlich zulässigen Umfang haftet FXVDS nicht für finanzielle Verluste, Handelsverluste, Datenverluste oder andere direkte oder Folgeschäden, die sich aus der Nutzung oder Unmöglichkeit der Nutzung unserer Dienste ergeben. Wir garantieren nicht die Leistung oder Zuverlässigkeit von auf dem VDS installierter Handelssoftware von Drittanbietern.",
-      "serviceChangesTitle": "Änderungen am Dienst",
-      "serviceChangesText": "Wir behalten uns das Recht vor unsere Dienste jederzeit mit oder ohne Vorankündigung zu ändern, auszusetzen oder einzustellen. Die Preise für alle Dienste können sich mit einer Frist von 30 Tagen ändern.",
-      "termsChangesTitle": "Änderungen der Bedingungen",
-      "termsChangesText": "Wir können diese Bedingungen von Zeit zu Zeit aktualisieren. Ihre fortgesetzte Nutzung der Dienste nach Änderungen stellt Ihre Zustimmung zu den neuen Bedingungen dar. Es liegt in Ihrer Verantwortung, diese Bedingungen regelmäßig zu überprüfen.",
-      "contactTitle": "Kontakt",
-      "contactText": "Bei Fragen zu diesen Bedingungen kontaktieren Sie uns bitte unter {email}."
+      "blocks": [
+        {
+          "h": "1. Geltungsbereich",
+          "p": [
+            "Diese AGB gelten für alle Verträge zwischen der T.art UG (haftungsbeschränkt), Obentrautstraße 45, 10963 Berlin, unter der Marke FXVDS („wir“), und unseren Kunden („Sie“) über die auf fxvds.com angebotenen Server. Sie gelten für Verbraucher und Unternehmer. Abweichende Bedingungen des Kunden gelten nicht."
+          ]
+        },
+        {
+          "h": "2. Unsere Leistung",
+          "p": [
+            "Wir stellen einen virtuellen dedizierten Server (VDS) mit den vCPU, dem RAM und dem Speicher des gewählten Pakets bereit, nur für Sie reserviert, am gewählten Standort (Deutschland, New York oder London). Auf dem Server läuft Windows Server 2022 oder 2025, wie beim Bestellen gewählt. Sie verbinden sich über ein verschlüsseltes VPN; direktes Remotedesktop mit eigener IP ist als Zusatzoption buchbar.",
+            "Zusatzoptionen (direktes RDP mit eigener IP, tägliche Backups, zusätzlicher Speicher) sind Teil Ihres Abos und werden monatlich mit abgerechnet.",
+            "Wir stellen ausschließlich Infrastruktur bereit. Wir geben keine Trading- oder Anlageberatung und garantieren keine Handelsergebnisse."
+          ]
+        },
+        {
+          "h": "3. Vertragsschluss",
+          "p": [
+            "Die Pakete auf unserer Website sind noch kein verbindliches Angebot. Sie geben eine verbindliche Bestellung ab, indem Sie den Bestellvorgang auf der Zahlungsseite unseres Zahlungsdienstleisters Stripe abschließen. Der Vertrag kommt zustande, wenn wir Ihre Bestellung bestätigen, spätestens mit der Bereitstellung Ihres Servers. Vertragssprachen sind Deutsch und Englisch. Wir speichern die Vertragsdaten; diese AGB sind jederzeit auf unserer Website abrufbar."
+          ]
+        },
+        {
+          "h": "4. Einrichtung",
+          "p": [
+            "Wir richten Ihren Server individuell ein. In der Regel ist er innerhalb von 48 Stunden nach Ihrer Bestellung bereit. Die Zugangsdaten senden wir Ihnen per E-Mail."
+          ]
+        },
+        {
+          "h": "5. Kostenloser Test",
+          "p": [
+            "Neukunden können ein Paket kostenlos testen. Der Testzeitraum dauert mindestens 7 Tage; das genaue Ende wird beim Bestellen angezeigt. Kündigen Sie nicht vor Ende des Testzeitraums, läuft das Abo als kostenpflichtiges Monatsabo zum Preis des gewählten Pakets weiter."
+          ]
+        },
+        {
+          "h": "6. Preise und Zahlung",
+          "p": [
+            "Es gelten die beim Bestellen angezeigten Preise; es handelt sich um Endpreise. Die Entgelte werden monatlich im Voraus über Stripe mit der von Ihnen gewählten Zahlungsart eingezogen.",
+            "Ihr Preis erhöht sich nicht, solange Ihr Abo ohne Unterbrechung läuft.",
+            "Schlägt eine Zahlung fehl, können wir Ihren Server pausieren, bis der offene Betrag bezahlt ist. Ihre Daten bleiben während der Pause auf dem Server."
+          ]
+        },
+        {
+          "h": "7. Laufzeit, Kündigung, Paketwechsel",
+          "p": [
+            "Das Abo läuft monatlich. Sie können jederzeit zum Ende des laufenden Abrechnungsmonats kündigen: über die Schaltfläche „Verträge hier kündigen“ auf unserer Website, in Ihrem Kundenportal oder per E-Mail an info@fxvds.com. Für den Rest eines angefangenen Monats gibt es keine Erstattung.",
+            "Ein Wechsel auf ein größeres Paket ist jederzeit möglich; schreiben Sie uns. Ein Wechsel auf ein kleineres Paket ist auf Anfrage möglich.",
+            "Das Recht beider Seiten zur fristlosen Kündigung aus wichtigem Grund bleibt unberührt."
+          ]
+        },
+        {
+          "h": "8. Ihre Pflichten",
+          "p": [
+            "Sie nutzen den Server nur rechtmäßig. Insbesondere dürfen Sie keinen Spam versenden, keine anderen Systeme angreifen, keine rechtswidrigen Inhalte oder Dienste betreiben und keine Rechte Dritter verletzen. Sie halten Ihre Zugangsdaten geheim und sind für die von Ihnen installierte Software und deren Lizenzen verantwortlich.",
+            "Bei konkreten Hinweisen auf Missbrauch oder einer Gefahr für unsere Systeme dürfen wir den Server sperren, bis die Sache geklärt ist. Wir informieren Sie darüber unverzüglich."
+          ]
+        },
+        {
+          "h": "9. Verfügbarkeit und Wartung",
+          "p": [
+            "Wir streben eine größtmögliche Verfügbarkeit an, können einen ununterbrochenen Betrieb aber nicht garantieren. Wartungen, die den Betrieb unterbrechen, kündigen wir nach Möglichkeit vorher an und legen sie möglichst außerhalb der Haupthandelszeiten."
+          ]
+        },
+        {
+          "h": "10. Daten und Backups",
+          "p": [
+            "Für die Sicherung Ihrer Daten sind Sie selbst verantwortlich. Haben Sie tägliche Backups gebucht, speichern wir täglich Kopien Ihres Servers; wir empfehlen trotzdem, wichtige Daten zusätzlich selbst zu sichern."
+          ]
+        },
+        {
+          "h": "11. Haftung",
+          "p": [
+            "Wir haften unbeschränkt bei Vorsatz und grober Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit sowie nach dem Produkthaftungsgesetz.",
+            "Bei leichter Fahrlässigkeit haften wir nur für die Verletzung wesentlicher Vertragspflichten (Pflichten, deren Erfüllung die ordnungsgemäße Durchführung des Vertrags erst ermöglicht und auf deren Einhaltung Sie regelmäßig vertrauen dürfen), begrenzt auf den vertragstypischen, vorhersehbaren Schaden. Im Übrigen ist die Haftung für leichte Fahrlässigkeit ausgeschlossen. Das gilt auch für Handelsverluste infolge eines Ausfalls, außer in den im ersten Absatz genannten Fällen."
+          ]
+        },
+        {
+          "h": "12. Änderungen dieser AGB",
+          "p": [
+            "Wir können diese AGB mit Wirkung für die Zukunft ändern, wenn ein triftiger Grund besteht, etwa eine Gesetzesänderung. Wir informieren Sie mindestens 6 Wochen vor Inkrafttreten per E-Mail. Widersprechen Sie nicht innerhalb dieser Frist, gelten die neuen AGB; darauf weisen wir in der Mitteilung hin. Widersprechen Sie, können Sie den Vertrag zum Zeitpunkt des Inkrafttretens kündigen."
+          ]
+        },
+        {
+          "h": "13. Schlussbestimmungen",
+          "p": [
+            "Es gilt deutsches Recht unter Ausschluss des UN-Kaufrechts. Bei Verbrauchern gilt diese Rechtswahl nur, soweit dadurch nicht der Schutz zwingender Verbraucherschutzvorschriften des Staates entzogen wird, in dem sie leben. Sind Sie Kaufmann, ist Gerichtsstand Berlin. Sollten einzelne Bestimmungen unwirksam sein, bleibt der Vertrag im Übrigen wirksam."
+          ]
+        }
+      ]
+    },
+    "withdrawal": {
+      "title": "Widerrufsrecht für Verbraucher",
+      "blocks": [
+        {
+          "h": "Widerrufsbelehrung",
+          "p": [
+            "Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsabschlusses.",
+            "Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (T.art UG (haftungsbeschränkt), FXVDS, Obentrautstraße 45, 10963 Berlin, E-Mail: info@fxvds.com) mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist.",
+            "Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden."
+          ]
+        },
+        {
+          "h": "Folgen des Widerrufs",
+          "p": [
+            "Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet.",
+            "Haben Sie verlangt, dass die Dienstleistungen während der Widerrufsfrist beginnen sollen, so haben Sie uns einen angemessenen Betrag zu zahlen, der dem Anteil der bis zu dem Zeitpunkt, zu dem Sie uns von der Ausübung des Widerrufsrechts hinsichtlich dieses Vertrags unterrichten, bereits erbrachten Dienstleistungen im Vergleich zum Gesamtumfang der im Vertrag vorgesehenen Dienstleistungen entspricht."
+          ]
+        },
+        {
+          "h": "Muster-Widerrufsformular",
+          "p": [
+            "(Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)",
+            "An T.art UG (haftungsbeschränkt), FXVDS, Obentrautstraße 45, 10963 Berlin, E-Mail: info@fxvds.com:",
+            "Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über die Erbringung der folgenden Dienstleistung (*):",
+            "Bestellt am (*) / erhalten am (*):",
+            "Name des/der Verbraucher(s):",
+            "Anschrift des/der Verbraucher(s):",
+            "Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier):",
+            "Datum:",
+            "(*) Unzutreffendes streichen."
+          ],
+          "lines": true
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "blocks": [
+        {
+          "h": "1. Verantwortlicher",
+          "p": [
+            "T.art UG (haftungsbeschränkt), Obentrautstraße 45, 10963 Berlin, E-Mail: info@fxvds.com (Marke FXVDS). Einen Datenschutzbeauftragten haben wir nicht benannt, weil wir dazu gesetzlich nicht verpflichtet sind."
+          ]
+        },
+        {
+          "h": "2. Besuch dieser Website",
+          "p": [
+            "Unsere Website wird bei Netlify, Inc., San Francisco, USA, gehostet. Beim Aufruf einer Seite verarbeitet der Server automatisch technische Daten wie Ihre IP-Adresse, Datum und Uhrzeit, die aufgerufene Seite und Ihren Browser. Das ist nötig, um die Website auszuliefern und sicher zu betreiben (Art. 6 Abs. 1 lit. f DSGVO). Die Daten werden nach kurzer Zeit gelöscht. Übermittlungen in die USA erfolgen auf Grundlage des EU-US Data Privacy Framework oder der EU-Standardvertragsklauseln.",
+            "Die Schriftarten liegen auf unserem eigenen Server. Ihr Browser verbindet sich nicht mit Google oder anderen Schriftdiensten. Wir setzen keine Analyse-, Werbe- oder Tracking-Tools ein."
+          ]
+        },
+        {
+          "h": "3. Bestellung und Zahlung",
+          "p": [
+            "Bestellungen und Zahlungen wickelt Stripe Payments Europe, Ltd., Dublin, Irland, ab. Stripe verarbeitet Ihren Namen, Ihre E-Mail-Adresse, Rechnungsadresse, Zahlungsdaten, das gewählte Paket und Ihre Angaben beim Bestellen (z. B. Windows-Version oder Sonderwunsch). Wir erhalten diese Angaben von Stripe, um Ihren Server bereitzustellen und abzurechnen (Art. 6 Abs. 1 lit. b DSGVO). Für die Verarbeitung der Zahlungsdaten ist Stripe selbst verantwortlich; siehe stripe.com/de/privacy."
+          ]
+        },
+        {
+          "h": "4. Bereitstellung Ihres Servers",
+          "p": [
+            "Um Ihren Server einzurichten und zu betreiben, verarbeiten wir Ihren Namen, Ihre E-Mail-Adresse, die Zugangsdaten Ihres Servers und die IP-Adressen, die für VPN- und Remotedesktop-Verbindungen genutzt werden (Art. 6 Abs. 1 lit. b DSGVO). Was Sie auf Ihrem Server speichern, gehört Ihnen. Wir sehen es uns nicht an, außer auf Ihren Wunsch oder wenn es nötig ist, um eine Störung zu beheben oder Missbrauch zu stoppen."
+          ]
+        },
+        {
+          "h": "5. Kontakt per E-Mail oder Telegram",
+          "p": [
+            "Wenn Sie uns schreiben, verarbeiten wir Ihre Nachricht und Kontaktdaten, um Ihnen zu antworten (Art. 6 Abs. 1 lit. b oder f DSGVO). Telegram wird von Telegram Messenger Inc. betrieben; für Nachrichten dort gilt dessen eigene Datenschutzerklärung."
+          ]
+        },
+        {
+          "h": "6. Speicherdauer",
+          "p": [
+            "Wir löschen personenbezogene Daten, sobald sie für den Zweck nicht mehr nötig sind. Rechnungen und andere Unterlagen, die wir nach Steuer- und Handelsrecht aufbewahren müssen (§ 147 AO, § 257 HGB), bewahren wir bis zu 10 Jahre auf."
+          ]
+        },
+        {
+          "h": "7. Ihre Rechte",
+          "p": [
+            "Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit sowie das Recht, einer Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO zu widersprechen. Schreiben Sie einfach an info@fxvds.com.",
+            "Sie können sich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel bei der Berliner Beauftragten für Datenschutz und Informationsfreiheit (datenschutz-berlin.de)."
+          ]
+        },
+        {
+          "h": "8. Keine automatisierten Entscheidungen",
+          "p": [
+            "Wir nutzen keine automatisierte Entscheidungsfindung und kein Profiling."
+          ]
+        }
+      ]
     },
     "cookies": {
-      "title": "Cookie-Richtlinie",
-      "intro": "Damit diese Website ordnungsgemäß funktioniert, legen wir manchmal kleine Datendateien, sogenannte Cookies, auf Ihrem Gerät ab. Die meisten großen Websites tun dies ebenfalls. Diese Richtlinie erklärt, was Cookies sind und wie wir sie verwenden.",
-      "whatAreCookiesTitle": "Was sind Cookies?",
-      "whatAreCookiesText": "Ein Cookie ist eine kleine Textdatei, die eine Website auf Ihrem Computer oder Mobilgerät speichert, wenn Sie die Website besuchen. Es ermöglicht der Website, Ihre Aktionen und Präferenzen (wie Login, Sprache und andere Anzeigeeinstellungen) über einen bestimmten Zeitraum zu speichern, sodass Sie sie nicht jedes Mal neu eingeben müssen, wenn Sie zur Website zurückkehren oder von einer Seite zur anderen wechseln. Die cookie-bezogenen Informationen werden nicht verwendet, um Sie persönlich zu identifizieren, und die Daten unterliegen vollständig unserer Kontrolle. Diese Cookies werden für keine anderen als die hier beschriebenen Zwecke verwendet.",
-      "howWeUseTitle": "Wie verwenden wir Cookies?",
-      "howWeUseIntro": "Wir verwenden Cookies, damit diese Website ordnungsgemäß funktioniert und um Ihre Einstellungen zu speichern. Und zwar:",
-      "howWeUseList": [
-        { "title": "Notwendig", "text": "Erforderlich für den Betrieb der Website – zum Beispiel um die Website sicher zu halten und Ihre gewählte Sprache zu speichern." },
-        { "title": "Präferenzen", "text": "Ermöglichen es der Website, sich Ihre Auswahl zu merken, etwa Ihre Sprache (EN/DE), für ein persönlicheres Erlebnis." }
-      ],
-      "enablingText": "Wir verwenden keine Cookies für Werbung und verkaufen keine cookie-bezogenen Daten. Die von uns gesetzten Cookies werden ausschließlich für die oben beschriebenen Zwecke verwendet.",
-      "howToControlTitle": "So steuern Sie Cookies",
-      "howToControlText": "Sie können Cookies nach Belieben steuern und/oder löschen. Sie können alle Cookies löschen, die sich bereits auf Ihrem Computer befinden, und Sie können die meisten Browser so einstellen, dass sie das Setzen von Cookies verhindern. Wenn Sie dies tun, jedoch, müssen Sie möglicherweise bei jedem Besuch einer Website einige Einstellungen manuell anpassen, und einige Dienste und Funktionen funktionieren möglicherweise nicht. Weitere Informationen finden Sie unter {link}.",
-      "changesToPolicyTitle": "Änderungen dieser Richtlinie",
-      "changesToPolicyText": "Wir können unsere Cookie-Richtlinie von Zeit zu Zeit aktualisieren. Wir werden Sie über Änderungen informieren, indem wir die neue Cookie-Richtlinie auf dieser Seite veröffentlichen. Es wird empfohlen, diese Cookie-Richtlinie regelmäßig auf Änderungen zu überprüfen."
-    },
-    "impressum": {
-      "title": "Impressum / Rechtliche Hinweise",
-      "infoText": "Angaben gemäß § 5 TMG.",
-      "companyDescriptionTitle": "Firmenbeschreibung:",
-      "companyDescriptionText": "FXVDS bietet Hochleistungs-Virtual-Dedicated-Server (VDS) für Händler und Software-Hosting an.<br/>FXVDS bietet keine Finanzdienstleistungen, Anlageberatung oder Maklerdienste an.",
-      "responsibleTitle": "Verantwortlich für den Inhalt:",
-      "liabilityLinksTitle": "Haftung für Links",
-      "liabilityLinksText": "Unsere Website kann Links zu externen Websites Dritter enthalten. Wir haben keinen Einfluss auf den Inhalt dieser externen Websites und können daher keine Haftung für deren Inhalt übernehmen. Der jeweilige Anbieter oder Betreiber der verlinkedten Seiten ist stets für deren Inhalt verantwortlich. Zum Zeitpunkt der Verlinkung wurden die verlinkedten Seiten auf mögliche Rechtsverstöße überprüft. Werden uns Rechtsverletzungen bekannt, werden solche Links umgehend entfernt.",
-      "copyrightTitle": "Urheberrecht",
-      "copyrightText": "Alle auf dieser Website veröffentlichten Inhalte und Werke, einschließlich Texte, Grafiken und Layout, sind urheberrechtlich geschützt. Jede Vervielfältigung, Bearbeitung, Verbreitung oder Nutzung außerhalb der Grenzen des Urheberrechts bedarf der vorherigen schriftlichen Zustimmung. Downloads und Kopien dieser Website sind nur für den privaten, nicht kommerziellen Gebrauch gestattet."
-    },
-    "footer": {
-      "legalInfoTitle": "Rechtliche Informationen",
-      "brandInfo": "FXVDS ist eine Marke, die von der T.art UG (haftungsbeschränkt) betrieben wird.",
-      "addressTitle": "Sitz der Gesellschaft:",
-      "courtTitle": "Registergericht",
-      "registerNumberTitle": "Handelsregisternummer",
-      "contactTitle": "Kontakt"
+      "title": "Cookies",
+      "blocks": [
+        {
+          "p": [
+            "Diese Website setzt nur ein Cookie: „lang“. Es merkt sich, ob Sie Deutsch oder Englisch bevorzugen, und wird ein Jahr gespeichert. Es ist technisch nötig, um die Website in Ihrer Sprache anzuzeigen (§ 25 Abs. 2 TDDDG); deshalb fragen wir nicht nach einer Einwilligung.",
+            "Wir verwenden keine Cookies für Analyse oder Werbung. Die Bestellseite von Stripe setzt eigene Cookies, die für die sichere Zahlung nötig sind; dort gilt die Cookie-Richtlinie von Stripe.",
+            "Sie können Cookies jederzeit in Ihren Browsereinstellungen löschen."
+          ]
+        }
+      ]
     }
+  },
+  "cancel": {
+    "title": "Vertrag kündigen",
+    "intro": "Mit diesem Formular kündigen Sie Ihr FXVDS-Abo. Sie erhalten sofort eine Bestätigung per E-Mail. Sie können auch in Ihrem Kundenportal kündigen.",
+    "name": "Vor- und Nachname",
+    "email": "E-Mail-Adresse, mit der Sie bestellt haben",
+    "contract": "Welcher Server bzw. welches Abo? (z. B. FXVDS 4 · London)",
+    "kind": "Art der Kündigung",
+    "ordinary": "Ordentliche Kündigung (zum Ende des Abrechnungsmonats)",
+    "extraordinary": "Außerordentliche Kündigung aus wichtigem Grund",
+    "reason": "Kündigungsgrund (nur bei außerordentlicher Kündigung)",
+    "date": "Kündigen zum",
+    "dateHint": "Leer lassen = zum nächstmöglichen Zeitpunkt",
+    "submit": "Jetzt kündigen",
+    "sending": "Wird gesendet …",
+    "doneTitle": "Ihre Kündigung ist eingegangen",
+    "doneText": "Eingegangen am {time}. Eine Bestätigung haben wir an {email} gesendet. Bitte bewahren Sie diese Seite oder die E-Mail für Ihre Unterlagen auf.",
+    "error": "Etwas ist schiefgelaufen. Bitte schreiben Sie an info@fxvds.com – eine Kündigung per E-Mail ist ebenso gültig.",
+    "required": "Bitte Name, E-Mail und Server angeben.",
+    "earliest": "nächstmöglicher Zeitpunkt",
+    "received": "Eingegangen"
   }
 }
