@@ -1,7 +1,7 @@
 import type { Locale } from '@/i18n.config';
 import type { Dictionary } from '@/lib/dictionary';
 
-export default function Footer({ d, lang }: { d: Dictionary['footer']; lang: Locale }) {
+export default function Footer({ d, lang, seo }: { d: Dictionary['footer']; lang: Locale; seo?: Dictionary['seo'] }) {
   const l = (id: string) => `/${lang}/legal#${id}`;
   return (
     <footer className="border-t border-[#E5E5EA] bg-cloud">
@@ -10,6 +10,11 @@ export default function Footer({ d, lang }: { d: Dictionary['footer']; lang: Loc
         <div className="flex flex-wrap justify-between gap-3 border-t border-[#D2D2D7] pt-3">
           <span>{d.copyright}</span>
           <span className="flex flex-wrap gap-[18px]">
+            {seo && (
+              <a href={`/${lang}/${seo.germany.slug}`} className="text-[#424245]">
+                {seo.germany.footerLink}
+              </a>
+            )}
             <a href={l('privacy')} className="text-[#424245]">{d.privacy}</a>
             <a href={l('terms')} className="text-[#424245]">{d.terms}</a>
             <a href={l('cookies')} className="text-[#424245]">{d.cookies}</a>

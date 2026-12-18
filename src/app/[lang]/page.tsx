@@ -30,7 +30,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         <Faq d={d.faq} />
         <Contact d={d.contact} />
       </main>
-      <Footer d={d.footer} lang={lang} />
+      <Footer d={d.footer} lang={lang} seo={d.seo} />
     </>
   );
 }

@@ -73,7 +73,7 @@ export default async function LegalPage({ params }: { params: Promise<{ lang: st
           ))}
         </div>
       </main>
-      <Footer d={d.footer} lang={lang} />
+      <Footer d={d.footer} lang={lang} seo={d.seo} />
     </>
   );
 }

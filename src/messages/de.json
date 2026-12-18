@@ -263,6 +263,57 @@
       "Ihr FXVDS-Team"
     ]
   },
+  "seo": {
+    "germany": {
+      "slug": "forex-vps-deutschland",
+      "metaTitle": "Forex VPS Deutschland – MT4- & MT5-Server ab 30 €/Monat | FXVDS",
+      "metaDescription": "Forex VPS im deutschen Rechenzentrum für MT4, MT5 und Expert Advisors. vCPU und RAM nur für Sie, deutsches Unternehmen, 7 Tage kostenlos. Ab 30 € im Monat.",
+      "eyebrow": "Forex VPS Deutschland",
+      "title": "Ihr Forex VPS in Deutschland.",
+      "lead": "Betreiben Sie MT4, MT5 und Ihre Expert Advisors rund um die Uhr auf einem Windows-Server in einem deutschen Rechenzentrum – mit vCPU und RAM nur für Sie.",
+      "cta": "Kostenlos testen",
+      "plansLink": "Pakete ansehen",
+      "pointsTitle": "Warum ein Server in Deutschland?",
+      "points": [
+        {
+          "t": "Deutsches Unternehmen",
+          "d": "FXVDS wird aus Berlin betrieben, und Ihr Server mit Standort Deutschland läuft in einem Rechenzentrum in Deutschland."
+        },
+        {
+          "t": "Nah an europäischen Brokern",
+          "d": "Ein zentraler Standort mit kurzen Wegen zu vielen Broker-Servern in Europa. Steht der Handelsserver Ihres Brokers in London oder New York? Dann wählen Sie diesen Standort."
+        },
+        {
+          "t": "Nicht geteilt",
+          "d": "Ihre vCPU und Ihr RAM gehören nur Ihnen. Keine Nachbarn, die Ihre EAs ausbremsen."
+        },
+        {
+          "t": "Sicherer Zugang",
+          "d": "Sie verbinden sich über ein verschlüsseltes VPN. Lieber direkt per Remotedesktop? Das gibt es für +10 €."
+        }
+      ],
+      "faqTitle": "Fragen zu unseren Servern in Deutschland",
+      "faq": [
+        {
+          "q": "Steht der Server wirklich in Deutschland?",
+          "a": "Ja. Pakete mit dem Standort Deutschland laufen in einem Rechenzentrum in Deutschland."
+        },
+        {
+          "q": "Welche Plattformen und Broker funktionieren?",
+          "a": "MT4 und MT5 mit jedem Broker und jedem Expert Advisor, dazu Copy-Trading-Tools wie Mirror Trading Manager. Windows Server 2022 oder 2025 wählen Sie beim Bestellen."
+        },
+        {
+          "q": "Kann ich vorher testen?",
+          "a": "Ja. Jedes Paket ist 7 Tage kostenlos, und Sie können jederzeit vor Ende des Tests kündigen."
+        },
+        {
+          "q": "Was kostet es?",
+          "a": "Ab 30 € im Monat für FXVDS 2 in Deutschland, monatlich abgerechnet. Ihr Preis steigt nie."
+        }
+      ],
+      "footerLink": "Forex VPS Deutschland"
+    }
+  },
   "footer": {
     "risk": "Risikohinweis: Der Handel mit gehebelten Produkten birgt ein hohes Verlustrisiko. Wir stellen Server und Softwareverbindungen bereit, keine Anlageberatung und keine garantierten Ergebnisse.",
     "copyright": "© FXVDS · Berlin, Deutschland",
