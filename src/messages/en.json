@@ -89,6 +89,7 @@
     "includedTitle": "Included with every server",
     "included": [
       "100% reserved vCPU and RAM",
+      "Fast CPU for scalping and fast EAs: 3.6–3.7 GHz, boost up to 5.0–5.4 GHz",
       "Encrypted VPN access",
       "Firewall in front of every server",
       "Fixed IP address",
@@ -198,6 +199,10 @@
       {
         "q": "Which location should I choose?",
         "a": "The one closest to your broker's trade server. Shorter distance means faster order execution."
+      },
+      {
+        "q": "Is it fast enough for scalping and fast EAs?",
+        "a": "Yes. Every plan runs on high-clock CPUs at no extra cost: 3.6 GHz in Germany and 3.7 GHz in New York and London, with boost up to 5.0–5.4 GHz. That suits MT4 and MT5 well, because each terminal mostly runs on one core at full speed. For the fastest order execution, also choose the location closest to your broker's trade server."
       },
       {
         "q": "Which platforms and brokers work?",
