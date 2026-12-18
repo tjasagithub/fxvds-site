@@ -5,9 +5,9 @@ const h2 = 'm-0 text-[32px] font-extrabold leading-[1.07] tracking-[-0.04em] md:
 export function Dedicated({ d }: { d: Dictionary['dedicated'] }) {
   return (
     <section className="bg-cloud px-6 py-[72px] text-center md:py-[84px]">
-      <p className="mb-3 text-[19px] font-semibold text-mute md:text-[17px]">{d.eyebrow}</p>
+      <p className="mb-3 text-[17px] font-semibold text-mute md:text-[19px]">{d.eyebrow}</p>
       <h2 className={h2}>{d.title}</h2>
-      <p className="mx-auto mt-[18px] max-w-[640px] text-[18px] leading-[1.45] text-mute md:text-[17px]">{d.text}</p>
+      <p className="mx-auto mt-[18px] max-w-[640px] text-[17px] leading-[1.45] text-mute md:text-[19px]">{d.text}</p>
       <div className="mx-auto mt-12 grid max-w-[1000px] grid-cols-1 gap-10 md:mt-16 md:grid-cols-3">
         {d.stats.map((s) => (
           <div key={s.n}>
@@ -27,7 +27,7 @@ export function Features({ d }: { d: Dictionary['features'] }) {
         <div className="flex min-h-[280px] flex-col justify-end rounded-[28px] bg-black px-8 py-12 text-white md:col-span-2 md:px-14 md:py-16">
           <p className="mb-[10px] text-[17px] font-semibold text-[#86868B]">{d.copyEyebrow}</p>
           <h2 className="m-0 text-[34px] font-extrabold leading-[1.05] tracking-[-0.04em] md:text-[40px]">{d.copyTitle}</h2>
-          <p className="mt-4 max-w-[600px] text-[18px] leading-[1.45] text-[#A1A1A6] md:text-[17px]">{d.copyText}</p>
+          <p className="mt-4 max-w-[600px] text-[17px] leading-[1.45] text-[#A1A1A6] md:text-[19px]">{d.copyText}</p>
         </div>
         {d.cards.map((c) => (
           <div key={c.t} className="rounded-[28px] bg-cloud px-8 py-10 md:px-10 md:py-11">
@@ -140,7 +140,7 @@ export function Faq({ d }: { d: Dictionary['faq'] }) {
       <h2 className="mb-8 text-center text-[34px] font-extrabold tracking-[-0.04em] md:text-[40px]">{d.title}</h2>
       {d.items.map((q) => (
         <details key={q.q} className="border-t border-[#D2D2D7] py-[22px]">
-          <summary className="flex justify-between gap-4 text-[18px] font-semibold md:text-[17px]">
+          <summary className="flex justify-between gap-4 text-[17px] font-semibold md:text-[17px]">
             {q.q}
             <span aria-hidden="true" className="f-plus text-emerald transition-transform">
               +
