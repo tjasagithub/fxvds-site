@@ -5,7 +5,7 @@ export default function Candles() {
       aria-hidden="true"
       viewBox="0 0 1200 160"
       preserveAspectRatio="none"
-      className="mt-10 block h-[110px] w-full opacity-[.22] md:h-[160px]"
+      className="mt-10 block h-[110px] w-full opacity-[.22] md:h-[120px]"
     >
       <line x1="27" y1="64" x2="27" y2="87" stroke="#D4B36A" strokeWidth="2"/>
       <rect x="20" y="70" width="14" height="6" rx="3" fill="#D4B36A"/>
