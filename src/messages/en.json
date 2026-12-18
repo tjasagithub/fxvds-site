@@ -13,7 +13,7 @@
     "skip": "Skip to content"
   },
   "hero": {
-    "eyebrow": "Virtual dedicated servers for Forex traders",
+    "eyebrow": "Dedicated server for a dedicated trader.",
     "title1": "Full power.",
     "title2": "All yours.",
     "lead": "Every core and every gigabyte is reserved for you.",
@@ -167,6 +167,7 @@
     "source": "Comparison: typical price of a dedicated server with similar power at forex hosting providers, {month}."
   },
   "security": {
+    "eyebrow": "The first forex VPS host with VPN-protected server access",
     "title": "Secure from the first login.",
     "sub": "Only you can reach your server.",
     "text": "Your server is hidden from the internet. You connect through your own encrypted VPN, so attackers never even see your Windows login. Prefer direct Remote Desktop? It is available for +€10.",
