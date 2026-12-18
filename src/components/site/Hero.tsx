@@ -16,11 +16,11 @@ export default function Hero({ d }: { d: Dictionary['hero'] }) {
         <p className="mb-[18px] inline-block rounded-full bg-[rgba(14,107,79,.08)] px-[14px] py-[6px] text-[15px] font-semibold text-emerald">
           {d.eyebrow}
         </p>
-        <h1 className="f-h m-0 text-[48px] font-extrabold leading-none text-navy sm:text-[62px] lg:text-[76px]">
+        <h1 className="f-h m-0 text-[44px] font-extrabold leading-none text-navy sm:text-[56px] lg:text-[64px]">
           {d.title1}
           <span className="f-gold-text mt-1 block leading-[1.05]">{d.title2}</span>
         </h1>
-        <p className="mx-auto mt-7 max-w-[620px] text-[18px] leading-[1.4] text-navy md:text-[20px]">{d.lead}</p>
+        <p className="mx-auto mt-7 max-w-[620px] text-[18px] leading-[1.4] text-navy md:text-[19px]">{d.lead}</p>
         <p className="mt-3 text-[17px] text-[#5B6275]">{d.sub}</p>
         <div className="mt-[30px] flex flex-wrap items-center justify-center gap-[22px]">
           <a
@@ -34,11 +34,11 @@ export default function Hero({ d }: { d: Dictionary['hero'] }) {
           </a>
         </div>
 
-        <div className="mt-12 flex flex-col items-center md:mt-14">
+        <div className="mt-10 flex flex-col items-center md:mt-12">
           <a
             href="#fxvds-8"
             aria-label={d.chipLink.replace(' ›', '')}
-            className="f-chip relative block h-[280px] w-[280px] md:h-[300px] md:w-[300px]"
+            className="f-chip relative block h-[280px] w-[280px] md:h-[260px] md:w-[260px]"
           >
             <div
               aria-hidden="true"
@@ -53,11 +53,11 @@ export default function Hero({ d }: { d: Dictionary['hero'] }) {
               style={{ background: 'radial-gradient(circle at 30% 25%,#232A3D 0%,#0A0D16 70%)' }}
             >
               <div
-                className="flex h-[176px] w-[176px] flex-col items-center justify-center gap-[6px] rounded-[38px] border border-[#2B3248] text-white md:h-[188px] md:w-[188px]"
+                className="flex h-[176px] w-[176px] flex-col items-center justify-center gap-[6px] rounded-[38px] border border-[#2B3248] text-white md:h-[164px] md:w-[164px]"
                 style={{ background: 'linear-gradient(145deg,#1A2032,#080A12)' }}
               >
                 <span className="text-[12px] font-semibold tracking-[0.22em] text-gold-light md:text-[14px]">{d.chipTop}</span>
-                <span className="f-h f-chip-text text-[36px] font-extrabold md:text-[40px]">{d.chipName}</span>
+                <span className="f-h f-chip-text text-[36px] font-extrabold md:text-[34px]">{d.chipName}</span>
                 <span className="text-[12px] text-[#8E9AB8] md:text-[13px]">{d.chipSub}</span>
               </div>
             </div>

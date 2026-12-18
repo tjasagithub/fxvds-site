@@ -70,13 +70,15 @@
   "plans": {
     "title": "Which server is right for you?",
     "sub": "Not sure which size? Try any plan free for 7 days.",
-    "locationLabel": "Location",
+    "locationLabel": "1. Choose your location",
     "locations": {
       "germany": "Germany",
       "new_york": "New York",
       "london": "London"
     },
-    "locationNote": "incl. +€10 for {location}",
+    "locationLine": "Server in {location}",
+    "locationNote": "Server in {location} · incl. +€10",
+    "plansLabel": "2. Choose your server",
     "flagship": "Flagship",
     "perMonth": "/mo.",
     "vcpu": "vCPU",
@@ -103,7 +105,7 @@
     "pilotNote": "After 3 months the plan continues at its normal price, unless you cancel. At the end, we send you a short survey about your experience.",
     "pilotLink": "Apply as a test pilot ›",
     "pilotSubject": "Test pilot",
-    "addons": "Add at checkout: Direct RDP with dedicated IP +€10 · Daily backups +€10 · Extra storage +€10 per 100 GB (up to +200 GB) · Crypto payments on request",
+    "addons": "Add at checkout: Direct RDP (no VPN) +€10 · Daily backups +€10 · Extra storage +€10 per 100 GB (up to +200 GB) · Crypto payments on request",
     "cheaper": "Found dedicated resources cheaper?",
     "cheaperLink": "Write to us for an offer ›",
     "cheaperSubject": "Price offer"
@@ -203,7 +205,7 @@
       },
       {
         "q": "How do I connect to my server?",
-        "a": "Start your personal VPN, then open Remote Desktop. It works from Windows, Mac, iPhone and Android. Prefer direct Remote Desktop without VPN? Add a dedicated IP for +€10."
+        "a": "Start your personal VPN, then open Remote Desktop. It works from Windows, Mac, iPhone and Android. Prefer direct Remote Desktop without VPN? Add Direct RDP for +€10."
       },
       {
         "q": "What happens after the free trial?",
@@ -322,7 +324,7 @@
           "h": "2. Our service",
           "p": [
             "We provide a virtual dedicated server (VDS) with the vCPU, RAM and storage of the chosen plan, reserved for you alone, at the chosen location (Germany, New York or London). The server runs Windows Server 2022 or 2025, as chosen at checkout. You connect through an encrypted VPN; direct Remote Desktop with a dedicated IP is available as an add-on.",
-            "Optional add-ons (direct RDP with dedicated IP, daily backups, extra storage) are part of your subscription and billed monthly with it.",
+            "Optional add-ons (direct RDP without VPN, daily backups, extra storage) are part of your subscription and billed monthly with it.",
             "We provide infrastructure only. We do not give trading or investment advice and do not guarantee any trading result."
           ]
         },

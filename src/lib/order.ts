@@ -50,7 +50,7 @@ export function readItems(items: LineItemLike[]) {
     } else if (meta.fxvds_addon === 'daily_backups') {
       addons.push('Daily backups');
     } else if (meta.fxvds_addon === 'direct_rdp') {
-      addons.push('Direct RDP with dedicated IP');
+      addons.push('Direct RDP (no VPN)');
     } else if (meta.fxvds_addon === 'extra_storage') {
       addons.push(`Extra storage +${(item.quantity ?? 1) * 100} GB`);
     } else if (product.name || item.description) {

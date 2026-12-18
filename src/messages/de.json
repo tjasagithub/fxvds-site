@@ -70,13 +70,15 @@
   "plans": {
     "title": "Welcher Server passt zu Ihnen?",
     "sub": "Unsicher bei der Größe? Testen Sie jedes Paket 7 Tage kostenlos.",
-    "locationLabel": "Standort",
+    "locationLabel": "1. Standort wählen",
     "locations": {
       "germany": "Deutschland",
       "new_york": "New York",
       "london": "London"
     },
-    "locationNote": "inkl. +10 € für {location}",
+    "locationLine": "Server in {location}",
+    "locationNote": "Server in {location} · inkl. +10 €",
+    "plansLabel": "2. Server wählen",
     "flagship": "Flaggschiff",
     "perMonth": "/Mon.",
     "vcpu": "vCPU",
@@ -103,7 +105,7 @@
     "pilotNote": "Nach 3 Monaten läuft das Paket zum normalen Preis weiter, sofern Sie nicht kündigen. Zum Schluss schicken wir Ihnen eine kurze Umfrage zu Ihren Erfahrungen.",
     "pilotLink": "Als Testpilot bewerben ›",
     "pilotSubject": "Testpilot",
-    "addons": "Beim Bestellen wählbar: Direktes RDP mit eigener IP +10 € · Tägliche Backups +10 € · Zusätzlicher Speicher +10 € je 100 GB (bis +200 GB) · Krypto-Zahlung auf Anfrage",
+    "addons": "Beim Bestellen wählbar: Direktes RDP (ohne VPN) +10 € · Tägliche Backups +10 € · Zusätzlicher Speicher +10 € je 100 GB (bis +200 GB) · Krypto-Zahlung auf Anfrage",
     "cheaper": "Dedizierte Ressourcen günstiger gefunden?",
     "cheaperLink": "Schreiben Sie uns für ein Angebot ›",
     "cheaperSubject": "Preisangebot"
@@ -203,7 +205,7 @@
       },
       {
         "q": "Wie verbinde ich mich mit meinem Server?",
-        "a": "Starten Sie Ihr persönliches VPN und öffnen Sie dann Remotedesktop. Das funktioniert unter Windows, Mac, iPhone und Android. Lieber direkt per Remotedesktop ohne VPN? Buchen Sie eine eigene IP für +10 € dazu."
+        "a": "Starten Sie Ihr persönliches VPN und öffnen Sie dann Remotedesktop. Das funktioniert unter Windows, Mac, iPhone und Android. Lieber direkt per Remotedesktop ohne VPN? Buchen Sie Direktes RDP für +10 € dazu."
       },
       {
         "q": "Was passiert nach dem kostenlosen Test?",
@@ -322,7 +324,7 @@
           "h": "2. Unsere Leistung",
           "p": [
             "Wir stellen einen virtuellen dedizierten Server (VDS) mit den vCPU, dem RAM und dem Speicher des gewählten Pakets bereit, nur für Sie reserviert, am gewählten Standort (Deutschland, New York oder London). Auf dem Server läuft Windows Server 2022 oder 2025, wie beim Bestellen gewählt. Sie verbinden sich über ein verschlüsseltes VPN; direktes Remotedesktop mit eigener IP ist als Zusatzoption buchbar.",
-            "Zusatzoptionen (direktes RDP mit eigener IP, tägliche Backups, zusätzlicher Speicher) sind Teil Ihres Abos und werden monatlich mit abgerechnet.",
+            "Zusatzoptionen (direktes RDP ohne VPN, tägliche Backups, zusätzlicher Speicher) sind Teil Ihres Abos und werden monatlich mit abgerechnet.",
             "Wir stellen ausschließlich Infrastruktur bereit. Wir geben keine Trading- oder Anlageberatung und garantieren keine Handelsergebnisse."
           ]
         },
