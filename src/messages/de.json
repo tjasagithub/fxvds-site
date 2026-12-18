@@ -99,11 +99,11 @@
     "customText": "Mehr als 16 vCPU oder 32 GB, mehr Speicher oder eine andere Windows-Version? Wir bauen ihn für Sie.",
     "customLink": "Preis anfragen ›",
     "customSubject": "Individueller Server",
-    "pilotEyebrow": "Begrenzte Plätze",
+    "pilotEyebrow": "Neue Standorte",
     "pilotTitle": "Werden Sie Testpilot.",
-    "pilotText": "Erhalten Sie einen neuen Server 3 Monate kostenlos.",
+    "pilotText": "Wenn wir ein neues Rechenzentrum eröffnen, bekommen die ersten Kunden dort ihren Server 3 Monate kostenlos.",
     "pilotNote": "Nach 3 Monaten läuft das Paket zum normalen Preis weiter, sofern Sie nicht kündigen. Zum Schluss schicken wir Ihnen eine kurze Umfrage zu Ihren Erfahrungen.",
-    "pilotLink": "Als Testpilot bewerben ›",
+    "pilotLink": "Auf die Testpilot-Liste ›",
     "pilotSubject": "Testpilot",
     "addons": "Beim Bestellen wählbar: Direktes RDP (ohne VPN) +10 € · Tägliche Backups +10 € · Zusätzlicher Speicher +10 € je 100 GB (bis +200 GB) · Krypto-Zahlung auf Anfrage",
     "cheaper": "Dedizierte Ressourcen günstiger gefunden?",
@@ -213,7 +213,11 @@
       },
       {
         "q": "Kann ich einen Server länger testen?",
-        "a": "Ja. Als Testpilot erhalten Sie einen neuen Server 3 Monate kostenlos, im Gegenzug für Ihr Feedback. Die Plätze sind begrenzt, schreiben Sie uns einfach."
+        "a": "Ja. Wenn wir ein neues Rechenzentrum eröffnen, können die ersten Kunden dort ihren Server als Testpilot 3 Monate kostenlos testen, im Gegenzug für ein kurzes Feedback. Schreiben Sie uns, dann setzen wir Sie auf die Liste."
+      },
+      {
+        "q": "Gibt es ein Empfehlungsangebot?",
+        "a": "Ja. Sie sind schon Kunde? Empfehlen Sie uns einem Freund und sagen Sie unserem Support Bescheid – Sie beide bekommen 1 Monat gratis."
       },
       {
         "q": "Was passiert, wenn eine Zahlung fehlschlägt?",

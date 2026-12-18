@@ -99,11 +99,11 @@
     "customText": "Need more than 16 vCPU or 32 GB, more storage or another Windows version? We build it for you.",
     "customLink": "Ask for a price ›",
     "customSubject": "Custom server",
-    "pilotEyebrow": "Limited places",
+    "pilotEyebrow": "New locations",
     "pilotTitle": "Become a test pilot.",
-    "pilotText": "Get a new server free for 3 months.",
+    "pilotText": "When we open a new data centre, the first clients there get their server free for 3 months.",
     "pilotNote": "After 3 months the plan continues at its normal price, unless you cancel. At the end, we send you a short survey about your experience.",
-    "pilotLink": "Apply as a test pilot ›",
+    "pilotLink": "Join the test pilot list ›",
     "pilotSubject": "Test pilot",
     "addons": "Add at checkout: Direct RDP (no VPN) +€10 · Daily backups +€10 · Extra storage +€10 per 100 GB (up to +200 GB) · Crypto payments on request",
     "cheaper": "Found dedicated resources cheaper?",
@@ -213,7 +213,11 @@
       },
       {
         "q": "Can I test a server for longer?",
-        "a": "Yes. As a test pilot you get a new server free for 3 months, in return for your feedback. Places are limited, so write to us."
+        "a": "Yes. When we open a new data centre, the first clients there can test their server free for 3 months as test pilots, in return for short feedback. Write to us and we put you on the list."
+      },
+      {
+        "q": "Do you have a referral offer?",
+        "a": "Yes. Already a client? Bring a friend and let our support know – you both get 1 month free."
       },
       {
         "q": "What happens if a payment fails?",
