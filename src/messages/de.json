@@ -163,7 +163,7 @@
     },
     "line": "Premium-Hardware, sorgfältig betrieben, zu einem fairen Preis.",
     "lineBold": "Ihr Geld gehört in Ihr Trading, nicht in Ihren Server.",
-    "source": "Vergleich: typischer Preis eines dedizierten Servers mit ähnlicher Leistung bei Forex-Hosting-Anbietern, Dezember 2026."
+    "source": "Vergleich: typischer Preis eines dedizierten Servers mit ähnlicher Leistung bei Forex-Hosting-Anbietern, {month}."
   },
   "security": {
     "title": "Sicher ab dem ersten Login.",

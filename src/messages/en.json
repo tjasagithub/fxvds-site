@@ -163,7 +163,7 @@
     },
     "line": "Premium hardware, run with care, at a fair price.",
     "lineBold": "Your money belongs in your trading, not in your server.",
-    "source": "Comparison: typical price of a dedicated server with similar power at forex hosting providers, December 2026."
+    "source": "Comparison: typical price of a dedicated server with similar power at forex hosting providers, {month}."
   },
   "security": {
     "title": "Secure from the first login.",

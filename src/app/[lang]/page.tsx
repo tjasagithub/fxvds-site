@@ -21,7 +21,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         <Features d={d.features} />
         <Plans d={d.plans} lang={lang} />
         <Steps d={d.steps} />
-        <Compare d={d.compare} />
+        <Compare d={d.compare} lang={lang} />
         <Security d={d.security} />
         <Faq d={d.faq} />
         <Contact d={d.contact} />
