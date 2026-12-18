@@ -131,32 +131,37 @@
   "compare": {
     "title1": "Dedicated power.",
     "title2": "At a fraction of the price.",
-    "sub": "The power of a dedicated server, without its price.",
+    "sub": "Not a shared VPS. Your cores are yours alone.",
     "rows": {
-      "cpu": "CPU",
-      "busy": "During market news",
+      "cpu": "CPU threads (vCPU)",
+      "ram": "RAM",
+      "shared": "CPU shared with other customers?",
       "trial": "Free trial",
       "price": "Price per month"
     },
     "us": {
-      "name": "FXVDS",
+      "name": "FXVDS 8",
+      "badge": "Flagship",
       "sub": "Dedicated server for forex",
-      "cpu": "100% yours",
-      "busy": "No slowdown",
-      "trial": "7 days free",
-      "price": "from €30"
+      "cpu": "8 · 100% yours",
+      "ram": "16 GB",
+      "shared": "No",
+      "trial": "7 days",
+      "price": "€120"
     },
     "other": {
       "name": "Other forex hosts",
+      "badge": "",
       "sub": "Dedicated server",
-      "cpu": "100% yours",
-      "busy": "No slowdown",
-      "trial": "Rarely offered",
-      "price": "from ~$145"
+      "cpu": "8 · 100% yours",
+      "ram": "16 GB",
+      "shared": "No",
+      "trial": "Usually none",
+      "price": "from $220"
     },
-    "whyBold": "Why we cost less:",
-    "why": "you don't pay for a whole machine you don't use. You get exactly the vCPU and RAM you need, reserved for you alone.",
-    "source": "Typical monthly prices of dedicated servers at forex hosting providers, December 2026."
+    "line": "Premium hardware, run with care, at a fair price.",
+    "lineBold": "Your money belongs in your trading, not in your server.",
+    "source": "Comparison: typical price of a dedicated server with similar power at forex hosting providers, December 2026."
   },
   "security": {
     "title": "Secure from the first login.",

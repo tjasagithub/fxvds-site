@@ -131,32 +131,37 @@
   "compare": {
     "title1": "Dedizierte Leistung.",
     "title2": "Zu einem Bruchteil des Preises.",
-    "sub": "Die Leistung eines dedizierten Servers, ohne seinen Preis.",
+    "sub": "Kein geteilter VPS. Ihre Kerne gehören nur Ihnen.",
     "rows": {
-      "cpu": "CPU",
-      "busy": "Bei Marktnachrichten",
+      "cpu": "CPU-Threads (vCPU)",
+      "ram": "RAM",
+      "shared": "CPU mit anderen Kunden geteilt?",
       "trial": "Kostenloser Test",
       "price": "Preis pro Monat"
     },
     "us": {
-      "name": "FXVDS",
+      "name": "FXVDS 8",
+      "badge": "Flaggschiff",
       "sub": "Dedizierter Server für Forex",
-      "cpu": "100 % Ihre",
-      "busy": "Keine Bremse",
-      "trial": "7 Tage kostenlos",
-      "price": "ab 30 €"
+      "cpu": "8 · 100 % Ihre",
+      "ram": "16 GB",
+      "shared": "Nein",
+      "trial": "7 Tage",
+      "price": "120 €"
     },
     "other": {
       "name": "Andere Forex-Hoster",
+      "badge": "",
       "sub": "Dedizierter Server",
-      "cpu": "100 % Ihre",
-      "busy": "Keine Bremse",
-      "trial": "Selten angeboten",
-      "price": "ab ca. 145 $"
+      "cpu": "8 · 100 % Ihre",
+      "ram": "16 GB",
+      "shared": "Nein",
+      "trial": "Meist keiner",
+      "price": "ab 220 $"
     },
-    "whyBold": "Warum wir günstiger sind:",
-    "why": "Sie bezahlen keine ganze Maschine, die Sie nicht nutzen. Sie bekommen genau die vCPU und den RAM, die Sie brauchen, nur für Sie reserviert.",
-    "source": "Typische Monatspreise dedizierter Server bei Forex-Hosting-Anbietern, Dezember 2026."
+    "line": "Premium-Hardware, sorgfältig betrieben, zu einem fairen Preis.",
+    "lineBold": "Ihr Geld gehört in Ihr Trading, nicht in Ihren Server.",
+    "source": "Vergleich: typischer Preis eines dedizierten Servers mit ähnlicher Leistung bei Forex-Hosting-Anbietern, Dezember 2026."
   },
   "security": {
     "title": "Sicher ab dem ersten Login.",

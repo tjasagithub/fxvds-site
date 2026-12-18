@@ -69,16 +69,26 @@ function CompareCard({ c, rows, dark }: { c: Col; rows: Dictionary['compare']['r
     </div>
   );
   return (
-    <div className={`rounded-[24px] px-8 py-10 ${dark ? 'bg-black text-white' : 'bg-white text-ink'}`}>
-      <div className="text-[24px] font-extrabold tracking-[-0.02em]">{c.name}</div>
+    <div
+      className={`rounded-[24px] px-8 py-10 ${dark ? 'bg-black text-white shadow-[0_0_0_2px_#B8954A]' : 'bg-white text-ink'}`}
+    >
+      <div className="flex items-center justify-between gap-3">
+        <div className="text-[24px] font-extrabold tracking-[-0.02em]">{c.name}</div>
+        {c.badge ? (
+          <span className="rounded-full border border-gold px-[10px] py-1 text-[12px] font-semibold text-gold-light">
+            {c.badge}
+          </span>
+        ) : null}
+      </div>
       <div className={`mt-1 text-[15px] ${label}`}>{c.sub}</div>
       <div className="mt-[10px]">
         {row(rows.cpu, c.cpu)}
-        {row(rows.busy, c.busy)}
+        {row(rows.ram, c.ram)}
+        {row(rows.shared, c.shared)}
         {row(rows.trial, c.trial)}
         <div className={`mt-[18px] border-t ${line} pt-[18px]`}>
           <div className={`text-[13px] ${label}`}>{rows.price}</div>
-          <div className={`mt-1 text-[36px] font-extrabold tracking-[-0.03em] ${dark ? '' : 'text-mute'}`}>{c.price}</div>
+          <div className={`mt-1 text-[40px] font-extrabold tracking-[-0.03em] ${dark ? '' : 'text-mute'}`}>{c.price}</div>
         </div>
       </div>
     </div>
@@ -93,13 +103,13 @@ export function Compare({ d }: { d: Dictionary['compare'] }) {
         <br />
         {d.title2}
       </h2>
-      <p className="mt-4 text-[19px] text-mute">{d.sub}</p>
-      <div className="mx-auto mt-14 grid max-w-[760px] grid-cols-1 gap-5 text-left md:grid-cols-2">
+      <p className="mx-auto mt-4 max-w-[620px] text-[19px] leading-[1.45] text-mute">{d.sub}</p>
+      <div className="mx-auto mt-14 grid max-w-[820px] grid-cols-1 gap-5 text-left md:grid-cols-2">
         <CompareCard c={d.us} rows={d.rows} dark />
         <CompareCard c={d.other} rows={d.rows} dark={false} />
       </div>
-      <p className="mx-auto mt-7 max-w-[560px] text-[17px] leading-[1.5] text-ink">
-        <strong className="font-semibold">{d.whyBold}</strong> {d.why}
+      <p className="mx-auto mt-7 max-w-[600px] text-[17px] leading-[1.5] text-ink">
+        {d.line} <strong className="font-semibold">{d.lineBold}</strong>
       </p>
       <p className="mt-5 text-[12px] text-[#86868B]">{d.source}</p>
     </section>
