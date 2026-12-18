@@ -13,7 +13,7 @@
     "skip": "Zum Inhalt springen"
   },
   "hero": {
-    "eyebrow": "Virtuelle dedizierte Server für Forex-Trader",
+    "eyebrow": "Dedizierter Server für dedizierte Trader.",
     "title1": "Volle Leistung.",
     "title2": "Nur für Sie.",
     "lead": "Jeder Kern und jedes Gigabyte ist für Sie reserviert.",
@@ -167,6 +167,7 @@
     "source": "Vergleich: typischer Preis eines dedizierten Servers mit ähnlicher Leistung bei Forex-Hosting-Anbietern, {month}."
   },
   "security": {
+    "eyebrow": "Der erste Forex-VPS-Anbieter mit VPN-geschütztem Serverzugang",
     "title": "Sicher ab dem ersten Login.",
     "sub": "Nur Sie erreichen Ihren Server.",
     "text": "Ihr Server ist im Internet nicht sichtbar. Sie verbinden sich über Ihr eigenes verschlüsseltes VPN, Angreifer sehen Ihre Windows-Anmeldung also gar nicht erst. Lieber direkt per Remotedesktop? Das gibt es für +10 €.",

@@ -124,6 +124,7 @@ export function Compare({ d, lang }: { d: Dictionary['compare']; lang: string })
 export function Security({ d }: { d: Dictionary['security'] }) {
   return (
     <section id="security" className="bg-black px-6 py-[72px] text-center text-white md:py-[72px]">
+      <p className="mb-3 text-[17px] font-semibold text-gold-light md:text-[19px]">{d.eyebrow}</p>
       <h2 className={h2}>{d.title}</h2>
       <p className="mt-5 text-[26px] font-bold leading-[1.2] tracking-[-0.02em] md:text-[24px]">{d.sub}</p>
       <p className="mx-auto mt-[14px] max-w-[620px] text-[17px] leading-[1.5] text-[#A1A1A6]">{d.text}</p>
