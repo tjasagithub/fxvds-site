@@ -163,7 +163,7 @@
     },
     "line": "Premium hardware, run with care, at a fair price.",
     "lineBold": "Your money belongs in your trading, not in your server.",
-    "source": "Comparison: typical price of a dedicated server with similar power at forex hosting providers, December 2026."
+    "source": "Comparison: typical price of a dedicated server with similar power at forex hosting providers, {month}."
   },
   "security": {
     "title": "Secure from the first login.",
@@ -226,6 +226,34 @@
     "email": "info@fxvds.com ›",
     "telegram": "Telegram @fxvds_support ›"
   },
+  "giveaway": {
+    "bar": "Winter giveaway: win 6 months of our FXVDS 8 server for free.",
+    "barLink": "Join now ›",
+    "eyebrow": "❄️ Winter giveaway · until 15 January",
+    "title1": "Win 6 months of FXVDS 8.",
+    "title2": "Free.",
+    "text": "Our flagship server: 8 vCPU, 100% yours, 16 GB RAM. Worth €720. Enter your email by 15 January. We draw one winner on 16 January and tell them by email.",
+    "placeholder": "Your email",
+    "button": "Join the giveaway",
+    "sending": "Sending…",
+    "success": "You're in! We've sent you a short confirmation. Good luck.",
+    "error": "That didn't work. Please check your email address and try again.",
+    "fine": "Free to enter, no purchase needed. 18+. One entry per person.",
+    "termsLink": "Terms of participation",
+    "privacyLink": "Privacy",
+    "mailSubject": "You're in: FXVDS winter giveaway",
+    "mailBody": [
+      "Hi,",
+      "",
+      "thank you for joining the FXVDS winter giveaway. You're in the draw for 6 months of our FXVDS 8 server, free.",
+      "",
+      "We draw one winner on 16 January 2027 and tell them by email.",
+      "Terms of participation: https://fxvds.com/en/legal#giveaway",
+      "",
+      "Good luck,",
+      "The FXVDS Team"
+    ]
+  },
   "footer": {
     "risk": "Risk warning: trading leveraged products carries a high risk of loss. We provide servers and software connections, not trading advice or guaranteed results.",
     "copyright": "© FXVDS · Berlin, Germany",
@@ -243,6 +271,7 @@
       "imprint": "Imprint",
       "terms": "Terms",
       "withdrawal": "Right of withdrawal",
+      "giveaway": "Giveaway",
       "privacy": "Privacy",
       "cookies": "Cookies"
     },
@@ -437,6 +466,53 @@
         }
       ]
     },
+    "giveaway": {
+      "title": "Winter giveaway terms",
+      "blocks": [
+        {
+          "h": "Organizer",
+          "p": [
+            "T.art UG (haftungsbeschränkt), Obentrautstraße 45, 10963 Berlin, Germany (FXVDS). Contact: info@fxvds.com."
+          ]
+        },
+        {
+          "h": "Period",
+          "p": [
+            "The giveaway runs from 18 December 2026 until 15 January 2027, 23:59 (Berlin time). Entries after that do not count."
+          ]
+        },
+        {
+          "h": "Who can take part",
+          "p": [
+            "Anyone aged 18 or over. One entry per person; entering several times does not raise the chance. Taking part is free and does not depend on buying anything or on signing up for a newsletter."
+          ]
+        },
+        {
+          "h": "Prize",
+          "p": [
+            "One FXVDS 8 server (8 vCPU, 16 GB RAM, 120 GB NVMe) free of charge for 6 months, at a location of the winner's choice (Germany, New York or London). The prize cannot be paid out in cash or exchanged. After the 6 months the server ends automatically, unless the winner tells us they want to keep it at the normal price."
+          ]
+        },
+        {
+          "h": "Draw and notification",
+          "p": [
+            "On 16 January 2027 we draw one winner at random from all valid entries and tell them by email. If the winner does not reply within 14 days, we draw a new winner."
+          ]
+        },
+        {
+          "h": "Your data",
+          "p": [
+            "We use your email address only to run this giveaway and to contact the winner. We delete all entries by 31 January 2027, except the winner's details, which we need to provide the prize. More in our privacy policy."
+          ]
+        },
+        {
+          "h": "Other",
+          "p": [
+            "We may end or change the giveaway early if it cannot be run properly for technical or legal reasons."
+          ]
+        }
+      ]
+    },
     "privacy": {
       "title": "Privacy policy",
       "blocks": [
@@ -488,6 +564,12 @@
           "h": "8. No automated decisions",
           "p": [
             "We do not use automated decision-making or profiling."
+          ]
+        },
+        {
+          "h": "9. Winter giveaway",
+          "p": [
+            "If you enter our winter giveaway, we process your email address to run the giveaway, to send you a short confirmation and to contact you if you win (Art. 6 (1) (b) GDPR). Your entry is sent to our mailbox at Zoho (EU). We delete all entries by 31 January 2027, except the winner's details, which we need to provide the prize."
           ]
         }
       ]

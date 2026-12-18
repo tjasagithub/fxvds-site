@@ -1,4 +1,5 @@
 import type { Dictionary } from '@/lib/dictionary';
+import MonthYear from './MonthYear';
 
 const h2 = 'm-0 text-[32px] font-extrabold leading-[1.07] tracking-[-0.04em] md:text-[40px]';
 
@@ -95,7 +96,7 @@ function CompareCard({ c, rows, dark }: { c: Col; rows: Dictionary['compare']['r
   );
 }
 
-export function Compare({ d }: { d: Dictionary['compare'] }) {
+export function Compare({ d, lang }: { d: Dictionary['compare']; lang: string }) {
   return (
     <section className="bg-cloud px-6 py-[72px] text-center md:py-[72px]">
       <h2 className={h2}>
@@ -111,7 +112,11 @@ export function Compare({ d }: { d: Dictionary['compare'] }) {
       <p className="mx-auto mt-7 max-w-[600px] text-[17px] leading-[1.5] text-ink">
         {d.line} <strong className="font-semibold">{d.lineBold}</strong>
       </p>
-      <p className="mt-5 text-[12px] text-[#86868B]">{d.source}</p>
+      <p className="mt-5 text-[12px] text-[#86868B]">
+        {d.source.split('{month}')[0]}
+        <MonthYear lang={lang} />
+        {d.source.split('{month}')[1]}
+      </p>
     </section>
   );
 }
