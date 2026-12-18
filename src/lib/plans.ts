@@ -36,24 +36,24 @@ export const locations: { id: LocationId; surcharge: number }[] = [
 
 export const stripeLinks: Record<PlanId, Record<LocationId, string>> = {
   fxvds_2: {
-    germany: 'https://buy.stripe.com/test_7sYeVc2Rs9DrbdLe2104800',
-    new_york: 'https://buy.stripe.com/test_14A6oG8bM4j7epX2jj04801',
-    london: 'https://buy.stripe.com/test_5kQcN4gIi2aZdlT1ff04802',
+    germany: 'https://buy.stripe.com/cNibJ03Vwg1PbdL3nn0481c',
+    new_york: 'https://buy.stripe.com/7sY3cufEeg1Pfu1bTT0481d',
+    london: 'https://buy.stripe.com/6oU14mfEecPD6Xv9LL0481e',
   },
   fxvds_4: {
-    germany: 'https://buy.stripe.com/test_dRm00iajU7vjdlTf6504803',
-    new_york: 'https://buy.stripe.com/test_14A00ibnY7vj4Pnga904804',
-    london: 'https://buy.stripe.com/test_9B6fZg1NocPD81zga904805',
+    germany: 'https://buy.stripe.com/7sY9AS3VwaHvbdL7DD0481f',
+    new_york: 'https://buy.stripe.com/9B67sK2Rs4j7a9HbTT0481g',
+    london: 'https://buy.stripe.com/14A3cu9fQeXLepXga90481h',
   },
   fxvds_8: {
-    germany: 'https://buy.stripe.com/test_9B6fZgajU5nb4Pnf6504806',
-    new_york: 'https://buy.stripe.com/test_dRm14mdw65nb0z72jj04807',
-    london: 'https://buy.stripe.com/test_5kQcN4dw66rf81z2jj04808',
+    germany: 'https://buy.stripe.com/fZu4gy8bM3f3a9H4rr0481i',
+    new_york: 'https://buy.stripe.com/8x200i1No02RchP6zz0481j',
+    london: 'https://buy.stripe.com/3cIbJ01No5nbfu1aPP0481k',
   },
   fxvds_16: {
-    germany: 'https://buy.stripe.com/test_5kQdR89fQ4j71Db1ff04809',
-    new_york: 'https://buy.stripe.com/test_14AdR8dw6cPD95D7DD0480a',
-    london: 'https://buy.stripe.com/test_6oU6oG77I6rf1Db1ff0480b',
+    germany: 'https://buy.stripe.com/cNifZg0Jk2aZ0z79LL0481l',
+    new_york: 'https://buy.stripe.com/6oU28q3Vw5nb2Hf2jj0481m',
+    london: 'https://buy.stripe.com/fZufZgajUg1P2Hf5vv0481n',
   },
 };
 
