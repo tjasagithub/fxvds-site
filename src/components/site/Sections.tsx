@@ -4,14 +4,14 @@ const h2 = 'm-0 text-[32px] font-extrabold leading-[1.07] tracking-[-0.04em] md:
 
 export function Dedicated({ d }: { d: Dictionary['dedicated'] }) {
   return (
-    <section className="bg-cloud px-6 py-[72px] text-center md:py-[84px]">
+    <section className="bg-cloud px-6 py-[72px] text-center md:py-[72px]">
       <p className="mb-3 text-[17px] font-semibold text-mute md:text-[19px]">{d.eyebrow}</p>
       <h2 className={h2}>{d.title}</h2>
       <p className="mx-auto mt-[18px] max-w-[640px] text-[17px] leading-[1.45] text-mute md:text-[19px]">{d.text}</p>
       <div className="mx-auto mt-12 grid max-w-[1000px] grid-cols-1 gap-10 md:mt-16 md:grid-cols-3">
         {d.stats.map((s) => (
           <div key={s.n}>
-            <div className="text-[52px] font-extrabold leading-none tracking-[-0.04em] md:text-[54px]">{s.n}</div>
+            <div className="text-[52px] font-extrabold leading-none tracking-[-0.04em] md:text-[46px]">{s.n}</div>
             <div className="mt-3 text-[17px] text-mute">{s.l}</div>
           </div>
         ))}
@@ -22,7 +22,7 @@ export function Dedicated({ d }: { d: Dictionary['dedicated'] }) {
 
 export function Features({ d }: { d: Dictionary['features'] }) {
   return (
-    <section id="copy-trading" className="px-6 py-[72px] md:py-[84px]">
+    <section id="copy-trading" className="px-6 py-[72px] md:py-[72px]">
       <div className="mx-auto grid max-w-[1000px] grid-cols-1 gap-5 md:grid-cols-2">
         <div className="flex min-h-[280px] flex-col justify-end rounded-[28px] bg-black px-8 py-12 text-white md:col-span-2 md:px-14 md:py-16">
           <p className="mb-[10px] text-[17px] font-semibold text-[#86868B]">{d.copyEyebrow}</p>
@@ -31,7 +31,7 @@ export function Features({ d }: { d: Dictionary['features'] }) {
         </div>
         {d.cards.map((c) => (
           <div key={c.t} className="rounded-[28px] bg-cloud px-8 py-10 md:px-10 md:py-11">
-            <h3 className="m-0 text-[26px] font-bold tracking-[-0.03em] md:text-[27px]">{c.t}</h3>
+            <h3 className="m-0 text-[26px] font-bold tracking-[-0.03em] md:text-[24px]">{c.t}</h3>
             <p className="mt-[10px] text-[17px] text-mute md:text-[17px]">{c.d}</p>
           </div>
         ))}
@@ -42,7 +42,7 @@ export function Features({ d }: { d: Dictionary['features'] }) {
 
 export function Steps({ d }: { d: Dictionary['steps'] }) {
   return (
-    <section className="px-6 py-[72px] text-center md:py-[84px]">
+    <section className="px-6 py-[72px] text-center md:py-[72px]">
       <h2 className={h2}>{d.title}</h2>
       <div className="mx-auto mt-12 grid max-w-[1000px] grid-cols-1 gap-10 text-left md:mt-16 md:grid-cols-3">
         {d.items.map((s) => (
@@ -97,7 +97,7 @@ function CompareCard({ c, rows, dark }: { c: Col; rows: Dictionary['compare']['r
 
 export function Compare({ d }: { d: Dictionary['compare'] }) {
   return (
-    <section className="bg-cloud px-6 py-[72px] text-center md:py-[84px]">
+    <section className="bg-cloud px-6 py-[72px] text-center md:py-[72px]">
       <h2 className={h2}>
         {d.title1}
         <br />
@@ -118,9 +118,9 @@ export function Compare({ d }: { d: Dictionary['compare'] }) {
 
 export function Security({ d }: { d: Dictionary['security'] }) {
   return (
-    <section id="security" className="bg-black px-6 py-[72px] text-center text-white md:py-[84px]">
+    <section id="security" className="bg-black px-6 py-[72px] text-center text-white md:py-[72px]">
       <h2 className={h2}>{d.title}</h2>
-      <p className="mt-5 text-[26px] font-bold leading-[1.2] tracking-[-0.02em] md:text-[27px]">{d.sub}</p>
+      <p className="mt-5 text-[26px] font-bold leading-[1.2] tracking-[-0.02em] md:text-[24px]">{d.sub}</p>
       <p className="mx-auto mt-[14px] max-w-[620px] text-[17px] leading-[1.5] text-[#A1A1A6]">{d.text}</p>
       <div className="mx-auto mt-14 grid max-w-[1000px] grid-cols-1 gap-10 text-left md:grid-cols-3">
         {d.items.map((i) => (
@@ -136,7 +136,7 @@ export function Security({ d }: { d: Dictionary['security'] }) {
 
 export function Faq({ d }: { d: Dictionary['faq'] }) {
   return (
-    <section id="faq" className="mx-auto max-w-[760px] px-6 pb-20 pt-[72px] md:pt-[84px]">
+    <section id="faq" className="mx-auto max-w-[760px] px-6 pb-20 pt-[72px] md:pt-[72px]">
       <h2 className="mb-8 text-center text-[34px] font-extrabold tracking-[-0.04em] md:text-[40px]">{d.title}</h2>
       {d.items.map((q) => (
         <details key={q.q} className="border-t border-[#D2D2D7] py-[22px]">
@@ -155,7 +155,7 @@ export function Faq({ d }: { d: Dictionary['faq'] }) {
 
 export function Contact({ d }: { d: Dictionary['contact'] }) {
   return (
-    <section id="support" className="px-6 pb-[72px] pt-10 text-center md:pb-[84px]">
+    <section id="support" className="px-6 pb-[72px] pt-10 text-center md:pb-[72px]">
       <h2 className="m-0 text-[32px] font-extrabold tracking-[-0.04em] md:text-[40px]">{d.title}</h2>
       <div className="mt-7 flex flex-wrap justify-center gap-[22px] text-[19px]">
         <a href="mailto:info@fxvds.com">{d.email}</a>

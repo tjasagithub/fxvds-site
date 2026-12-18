@@ -2,7 +2,7 @@
  * Plans and Stripe payment links.
  *
  * One payment link per plan and location (12 links). Add-ons (daily backups,
- * direct RDP with dedicated IP, extra storage), the Windows version, special
+ * direct RDP without VPN, extra storage), the Windows version, special
  * requests and referral codes are chosen on the Stripe checkout page itself.
  *
  * ⚠ These are TEST-mode links. Replace them with the LIVE links before going live.

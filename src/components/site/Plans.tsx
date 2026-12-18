@@ -13,12 +13,12 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
   const locName = d.locations[loc];
 
   return (
-    <section id="plans" className="bg-cloud px-6 py-[72px] md:py-[84px]">
+    <section id="plans" className="bg-cloud px-6 py-[72px] md:py-[72px]">
       <h2 className="m-0 text-center text-[32px] font-extrabold leading-[1.07] tracking-[-0.04em] md:text-[40px]">{d.title}</h2>
       <p className="mt-4 text-center text-[19px] text-mute">{d.sub}</p>
 
       <div className="mt-10 flex flex-col items-center gap-3">
-        <span id="loc-label" className="text-[19px] font-bold tracking-[-0.01em] text-ink md:text-[21px]">
+        <span id="loc-label" className="text-[17px] font-bold tracking-[-0.01em] text-ink md:text-[19px]">
           {d.locationLabel}
         </span>
         <div role="radiogroup" aria-labelledby="loc-label" className="inline-flex flex-wrap justify-center gap-1 rounded-full bg-white p-[6px] shadow-[0_2px_12px_rgba(0,0,0,.08)]">
@@ -32,7 +32,7 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
                 aria-checked={active}
                 data-loc={l.id}
                 onClick={() => setLoc(l.id)}
-                className={`rounded-full px-5 py-[10px] text-[17px] font-semibold transition-colors md:px-7 md:py-3 ${
+                className={`rounded-full px-4 py-2 text-[16px] font-semibold transition-colors md:px-6 md:py-[9px] ${
                   active ? 'bg-emerald text-white' : 'text-ink hover:bg-cloud'
                 }`}
               >
@@ -44,40 +44,40 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
         </div>
       </div>
 
-      <div className="mt-12 text-center text-[19px] font-bold tracking-[-0.01em] text-ink md:text-[21px]">{d.plansLabel}</div>
+      <div className="mt-9 text-center text-[17px] font-bold tracking-[-0.01em] text-ink md:text-[19px]">{d.plansLabel}</div>
 
-      <div className="mx-auto mt-6 grid max-w-[1080px] grid-cols-1 items-stretch gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mx-auto mt-5 grid max-w-[1080px] grid-cols-1 items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {plans.map((p) => (
           <div
             key={p.id}
             id={p.flagship ? 'fxvds-8' : undefined}
-            className={`flex scroll-mt-24 flex-col items-center rounded-[24px] bg-white px-[26px] py-[38px] text-center ${
+            className={`flex scroll-mt-24 flex-col items-center rounded-[22px] bg-white px-5 py-7 text-center ${
               p.flagship ? 'shadow-[0_0_0_2px_#1D1D1F]' : ''
             }`}
           >
             <div className={`mb-[6px] text-[12px] font-semibold uppercase tracking-[0.04em] ${p.flagship ? 'text-ink' : 'text-transparent'}`}>
               {p.flagship ? d.flagship : '·'}
             </div>
-            <div className="text-[24px] font-bold tracking-[-0.02em]">{p.name}</div>
-            <div className="mt-[18px] text-[36px] font-extrabold tracking-[-0.03em]">
+            <div className="text-[20px] font-bold tracking-[-0.02em]">{p.name}</div>
+            <div className="mt-2 text-[30px] font-extrabold tracking-[-0.03em]">
               <span data-price={p.price}>{eur(p.price + surcharge, lang)}</span>
-              <span className="text-[17px] font-medium text-mute">{d.perMonth}</span>
+              <span className="text-[15px] font-medium text-mute">{d.perMonth}</span>
             </div>
             <div className="h-5 text-[14px] text-mute" data-loc-note>
               {(surcharge > 0 ? d.locationNote : d.locationLine).replace('{location}', locName)}
             </div>
-            <div className="my-5 w-full border-t border-[#E5E5EA]" />
-            <div className="text-[28px] font-bold tracking-[-0.02em]">
+            <div className="my-4 w-full border-t border-[#E5E5EA]" />
+            <div className="text-[21px] font-bold tracking-[-0.02em]">
               {p.cores} {d.vcpu}
             </div>
             <div className="mt-[2px] text-[14px] text-mute">{d.dedicated}</div>
-            <div className="mt-[18px] text-[28px] font-bold tracking-[-0.02em]">{p.ramGb} GB</div>
+            <div className="mt-3 text-[21px] font-bold tracking-[-0.02em]">{p.ramGb} GB</div>
             <div className="mt-[2px] text-[14px] text-mute">{d.ram}</div>
-            <div className="mt-[18px] text-[28px] font-bold tracking-[-0.02em]">{p.diskGb} GB</div>
+            <div className="mt-3 text-[21px] font-bold tracking-[-0.02em]">{p.diskGb} GB</div>
             <div className="mt-[2px] text-[14px] text-mute">{d.nvme}</div>
             <a
               href={checkoutUrl(p.id, loc, lang)}
-              className="f-btn mt-7 rounded-full bg-emerald px-[22px] py-3 text-[15px] font-medium text-white"
+              className="f-btn mt-6 rounded-full bg-emerald px-[22px] py-[10px] text-[15px] font-medium text-white"
               data-plan={p.id}
               data-location={loc}
               data-href-germany={checkoutUrl(p.id, 'germany', lang)}
@@ -90,11 +90,11 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
         ))}
       </div>
 
-      <div className="mx-auto mt-5 box-border max-w-[1080px] rounded-[24px] bg-white px-6 py-9 md:px-10">
-        <div className="text-center text-[19px] font-bold tracking-[-0.02em]">{d.includedTitle}</div>
-        <ul className="m-0 mt-6 grid list-none grid-cols-1 gap-x-8 gap-y-4 p-0 md:grid-cols-2 lg:grid-cols-3">
+      <div className="mx-auto mt-5 box-border max-w-[1080px] rounded-[22px] bg-white px-6 py-7 md:px-10">
+        <div className="text-center text-[18px] font-bold tracking-[-0.02em]">{d.includedTitle}</div>
+        <ul className="m-0 mt-5 grid list-none grid-cols-1 gap-x-8 gap-y-3 p-0 md:grid-cols-2 lg:grid-cols-3">
           {d.included.map((i) => (
-            <li key={i} className="flex items-start gap-3 text-[16px] leading-[1.45]">
+            <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.45]">
               <span aria-hidden="true" className="font-bold text-ink">
                 ✓
               </span>
@@ -105,19 +105,19 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
       </div>
 
       <div className="mx-auto mt-5 grid max-w-[1080px] grid-cols-1 gap-5 md:grid-cols-2">
-        <div className="flex flex-col justify-between gap-6 rounded-[24px] bg-white p-8 md:p-10">
+        <div className="flex flex-col justify-between gap-6 rounded-[22px] bg-white p-7 md:p-8">
           <div>
-            <div className="text-[28px] font-extrabold tracking-[-0.03em]">{d.customTitle}</div>
+            <div className="text-[22px] font-extrabold tracking-[-0.03em]">{d.customTitle}</div>
             <p className="mt-[10px] text-[17px] leading-[1.5] text-mute">{d.customText}</p>
           </div>
           <a href={mail(d.customSubject)} className="text-[17px]">
             {d.customLink}
           </a>
         </div>
-        <div className="flex flex-col justify-between gap-6 rounded-[24px] bg-ink p-8 text-white md:p-10">
+        <div className="flex flex-col justify-between gap-6 rounded-[22px] bg-ink p-7 text-white md:p-8">
           <div>
             <div className="text-[12px] font-semibold uppercase tracking-[0.04em] text-[#A1A1A6]">{d.pilotEyebrow}</div>
-            <div className="mt-[6px] text-[28px] font-extrabold tracking-[-0.03em]">{d.pilotTitle}</div>
+            <div className="mt-[6px] text-[22px] font-extrabold tracking-[-0.03em]">{d.pilotTitle}</div>
             <p className="mt-[10px] text-[17px] leading-[1.5] text-[#C7CCD6]">{d.pilotText}</p>
             <p className="mt-2 text-[13px] leading-[1.5] text-[#8E95A3]">{d.pilotNote}</p>
           </div>
