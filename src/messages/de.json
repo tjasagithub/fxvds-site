@@ -99,8 +99,8 @@
     "customSubject": "Individueller Server",
     "pilotEyebrow": "Begrenzte Plätze",
     "pilotTitle": "Werden Sie Testpilot.",
-    "pilotText": "Erhalten Sie einen neuen Server 3 Monate kostenlos, in jeder Größe. Dafür melden Sie uns Probleme und beantworten am Ende eine kurze Umfrage.",
-    "pilotNote": "Nach 3 Monaten läuft das Paket zum normalen Preis weiter, sofern Sie nicht kündigen.",
+    "pilotText": "Erhalten Sie einen neuen Server 3 Monate kostenlos. Dafür melden Sie uns Probleme, die Ihnen auffallen.",
+    "pilotNote": "Nach 3 Monaten läuft das Paket zum normalen Preis weiter, sofern Sie nicht kündigen. Zum Schluss schicken wir Ihnen eine kurze Umfrage zu Ihren Erfahrungen.",
     "pilotLink": "Als Testpilot bewerben ›",
     "pilotSubject": "Testpilot",
     "addons": "Beim Bestellen wählbar: Direktes RDP mit eigener IP +10 € · Tägliche Backups +10 € · Zusätzlicher Speicher +10 € je 100 GB (bis +200 GB) · Krypto-Zahlung auf Anfrage",
@@ -211,7 +211,7 @@
       },
       {
         "q": "Kann ich einen Server länger testen?",
-        "a": "Ja. Als Testpilot erhalten Sie einen neuen Server 3 Monate kostenlos, in jeder Größe, im Gegenzug für Ihr Feedback. Die Plätze sind begrenzt, schreiben Sie uns einfach."
+        "a": "Ja. Als Testpilot erhalten Sie einen neuen Server 3 Monate kostenlos, im Gegenzug für Ihr Feedback. Die Plätze sind begrenzt, schreiben Sie uns einfach."
       },
       {
         "q": "Was passiert, wenn eine Zahlung fehlschlägt?",
