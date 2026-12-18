@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import type { Dictionary } from '@/lib/dictionary';
-import { giveawayOpen } from '@/lib/giveaway';
+import { giveawayOpen, giveawaySeason, seasonEmoji, type Season } from '@/lib/giveaway';
 
 type State = 'idle' | 'sending' | 'done' | 'error';
 
@@ -10,7 +10,11 @@ type State = 'idle' | 'sending' | 'done' | 'error';
 export default function Giveaway({ d, lang }: { d: Dictionary['giveaway']; lang: string }) {
   const [open, setOpen] = useState(true);
   const [state, setState] = useState<State>('idle');
-  useEffect(() => setOpen(giveawayOpen()), []);
+  const [season, setSeason] = useState<Season>(giveawaySeason());
+  useEffect(() => {
+    setOpen(giveawayOpen());
+    setSeason(giveawaySeason());
+  }, []);
   if (!open) return null;
 
   async function submit(e: React.FormEvent<HTMLFormElement>) {
@@ -32,7 +36,9 @@ export default function Giveaway({ d, lang }: { d: Dictionary['giveaway']; lang:
   return (
     <section id="giveaway" className="scroll-mt-16 px-6 py-[72px] text-center">
       <div className="mx-auto max-w-[760px] rounded-[28px] bg-ink px-6 py-12 text-white md:px-14">
-        <p className="m-0 text-[15px] font-semibold text-gold-light">{d.eyebrow}</p>
+        <p className="m-0 text-[15px] font-semibold text-gold-light" suppressHydrationWarning>
+          {seasonEmoji[season]} {d.eyebrow.replace('{name}', d.names[season])}
+        </p>
         <h2 className="m-0 mt-3 text-[32px] font-extrabold leading-[1.07] tracking-[-0.04em] md:text-[40px]">
           {d.title1}
           <span className="f-gold-text block">{d.title2}</span>

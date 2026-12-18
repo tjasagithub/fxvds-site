@@ -231,9 +231,14 @@
     "telegram": "Telegram @fxvds_support ›"
   },
   "giveaway": {
-    "bar": "Winter giveaway: win 6 months of our FXVDS 8 server for free.",
+    "names": {
+      "christmas": "Christmas giveaway",
+      "newyear": "New Year giveaway",
+      "winter": "Winter giveaway"
+    },
+    "bar": "{name}: win 6 months of our FXVDS 8 server for free.",
     "barLink": "Join now ›",
-    "eyebrow": "❄️ Winter giveaway · until 15 January",
+    "eyebrow": "{name} · until 15 January",
     "title1": "Win 6 months of FXVDS 8.",
     "title2": "Free.",
     "text": "Our flagship server: 8 vCPU, 100% yours, 16 GB RAM. Worth €720. Enter your email by 15 January. We draw one winner on 16 January and tell them by email.",
@@ -245,11 +250,11 @@
     "fine": "Free to enter, no purchase needed. 18+. One entry per person.",
     "termsLink": "Terms of participation",
     "privacyLink": "Privacy",
-    "mailSubject": "You're in: FXVDS winter giveaway",
+    "mailSubject": "You're in: FXVDS giveaway",
     "mailBody": [
       "Hi,",
       "",
-      "thank you for joining the FXVDS winter giveaway. You're in the draw for 6 months of our FXVDS 8 server, free.",
+      "thank you for joining the FXVDS giveaway. You're in the draw for 6 months of our FXVDS 8 server, free.",
       "",
       "We draw one winner on 16 January 2027 and tell them by email.",
       "Terms of participation: https://fxvds.com/en/legal#giveaway",
@@ -482,7 +487,8 @@
         {
           "h": "Period",
           "p": [
-            "The giveaway runs from 18 December 2026 until 15 January 2027, 23:59 (Berlin time). Entries after that do not count."
+            "The giveaway runs from 18 December 2026 until 15 January 2027, 23:59 (Berlin time). Entries after that do not count.",
+            "The giveaway is shown on our website as Christmas giveaway, New Year giveaway and winter giveaway, depending on the date. It is one single giveaway with one draw."
           ]
         },
         {

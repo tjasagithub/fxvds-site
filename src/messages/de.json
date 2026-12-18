@@ -231,9 +231,14 @@
     "telegram": "Telegram @fxvds_support ›"
   },
   "giveaway": {
-    "bar": "Wintergewinnspiel: Gewinnen Sie 6 Monate unseren FXVDS-8-Server kostenlos.",
+    "names": {
+      "christmas": "Weihnachtsgewinnspiel",
+      "newyear": "Neujahrsgewinnspiel",
+      "winter": "Wintergewinnspiel"
+    },
+    "bar": "{name}: Gewinnen Sie 6 Monate unseren FXVDS-8-Server kostenlos.",
     "barLink": "Jetzt mitmachen ›",
-    "eyebrow": "❄️ Wintergewinnspiel · bis 15. Januar",
+    "eyebrow": "{name} · bis 15. Januar",
     "title1": "Gewinnen Sie 6 Monate FXVDS 8.",
     "title2": "Kostenlos.",
     "text": "Unser Flaggschiff: 8 vCPU, 100 % Ihre, 16 GB RAM. Im Wert von 720 €. Tragen Sie bis zum 15. Januar Ihre E-Mail-Adresse ein. Am 16. Januar losen wir einen Gewinner aus und benachrichtigen ihn per E-Mail.",
@@ -245,11 +250,11 @@
     "fine": "Teilnahme kostenlos, kein Kauf nötig. Ab 18. Eine Teilnahme pro Person.",
     "termsLink": "Teilnahmebedingungen",
     "privacyLink": "Datenschutz",
-    "mailSubject": "Sie sind dabei: FXVDS-Wintergewinnspiel",
+    "mailSubject": "Sie sind dabei: FXVDS-Gewinnspiel",
     "mailBody": [
       "Hallo,",
       "",
-      "danke für Ihre Teilnahme am FXVDS-Wintergewinnspiel. Sie sind bei der Verlosung von 6 Monaten unseres FXVDS-8-Servers dabei – kostenlos.",
+      "danke für Ihre Teilnahme am FXVDS-Gewinnspiel. Sie sind bei der Verlosung von 6 Monaten unseres FXVDS-8-Servers dabei – kostenlos.",
       "",
       "Am 16. Januar 2027 losen wir einen Gewinner aus und benachrichtigen ihn per E-Mail.",
       "Teilnahmebedingungen: https://fxvds.com/de/legal#giveaway",
@@ -482,7 +487,8 @@
         {
           "h": "Zeitraum",
           "p": [
-            "Das Gewinnspiel läuft vom 18. Dezember 2026 bis zum 15. Januar 2027, 23:59 Uhr (Berliner Zeit). Spätere Teilnahmen zählen nicht."
+            "Das Gewinnspiel läuft vom 18. Dezember 2026 bis zum 15. Januar 2027, 23:59 Uhr (Berliner Zeit). Spätere Teilnahmen zählen nicht.",
+            "Das Gewinnspiel erscheint auf unserer Website je nach Datum als Weihnachts-, Neujahrs- oder Wintergewinnspiel. Es ist ein einziges Gewinnspiel mit einer Auslosung."
           ]
         },
         {
