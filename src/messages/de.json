@@ -226,6 +226,34 @@
     "email": "info@fxvds.com ›",
     "telegram": "Telegram @fxvds_support ›"
   },
+  "giveaway": {
+    "bar": "Wintergewinnspiel: Gewinnen Sie 6 Monate unseren FXVDS-8-Server kostenlos.",
+    "barLink": "Jetzt mitmachen ›",
+    "eyebrow": "❄️ Wintergewinnspiel · bis 15. Januar",
+    "title1": "Gewinnen Sie 6 Monate FXVDS 8.",
+    "title2": "Kostenlos.",
+    "text": "Unser Flaggschiff: 8 vCPU, 100 % Ihre, 16 GB RAM. Im Wert von 720 €. Tragen Sie bis zum 15. Januar Ihre E-Mail-Adresse ein. Am 16. Januar losen wir einen Gewinner aus und benachrichtigen ihn per E-Mail.",
+    "placeholder": "Ihre E-Mail-Adresse",
+    "button": "Am Gewinnspiel teilnehmen",
+    "sending": "Wird gesendet…",
+    "success": "Sie sind dabei! Wir haben Ihnen eine kurze Bestätigung geschickt. Viel Glück.",
+    "error": "Das hat nicht geklappt. Bitte prüfen Sie Ihre E-Mail-Adresse und versuchen Sie es erneut.",
+    "fine": "Teilnahme kostenlos, kein Kauf nötig. Ab 18. Eine Teilnahme pro Person.",
+    "termsLink": "Teilnahmebedingungen",
+    "privacyLink": "Datenschutz",
+    "mailSubject": "Sie sind dabei: FXVDS-Wintergewinnspiel",
+    "mailBody": [
+      "Hallo,",
+      "",
+      "danke für Ihre Teilnahme am FXVDS-Wintergewinnspiel. Sie sind bei der Verlosung von 6 Monaten unseres FXVDS-8-Servers dabei – kostenlos.",
+      "",
+      "Am 16. Januar 2027 losen wir einen Gewinner aus und benachrichtigen ihn per E-Mail.",
+      "Teilnahmebedingungen: https://fxvds.com/de/legal#giveaway",
+      "",
+      "Viel Glück,",
+      "Ihr FXVDS-Team"
+    ]
+  },
   "footer": {
     "risk": "Risikohinweis: Der Handel mit gehebelten Produkten birgt ein hohes Verlustrisiko. Wir stellen Server und Softwareverbindungen bereit, keine Anlageberatung und keine garantierten Ergebnisse.",
     "copyright": "© FXVDS · Berlin, Deutschland",
@@ -243,6 +271,7 @@
       "imprint": "Impressum",
       "terms": "AGB",
       "withdrawal": "Widerrufsrecht",
+      "giveaway": "Gewinnspiel",
       "privacy": "Datenschutz",
       "cookies": "Cookies"
     },
@@ -437,6 +466,53 @@
         }
       ]
     },
+    "giveaway": {
+      "title": "Teilnahmebedingungen Wintergewinnspiel",
+      "blocks": [
+        {
+          "h": "Veranstalter",
+          "p": [
+            "T.art UG (haftungsbeschränkt), Obentrautstraße 45, 10963 Berlin (FXVDS). Kontakt: info@fxvds.com."
+          ]
+        },
+        {
+          "h": "Zeitraum",
+          "p": [
+            "Das Gewinnspiel läuft vom 18. Dezember 2026 bis zum 15. Januar 2027, 23:59 Uhr (Berliner Zeit). Spätere Teilnahmen zählen nicht."
+          ]
+        },
+        {
+          "h": "Teilnahme",
+          "p": [
+            "Teilnehmen kann jede Person ab 18 Jahren. Pro Person zählt eine Teilnahme; mehrfaches Eintragen erhöht die Chance nicht. Die Teilnahme ist kostenlos und hängt weder von einem Kauf noch von einer Newsletter-Anmeldung ab."
+          ]
+        },
+        {
+          "h": "Gewinn",
+          "p": [
+            "Ein FXVDS-8-Server (8 vCPU, 16 GB RAM, 120 GB NVMe) für 6 Monate kostenlos, an einem Standort nach Wahl (Deutschland, New York oder London). Eine Barauszahlung oder ein Umtausch ist nicht möglich. Nach 6 Monaten endet der Server automatisch, außer der Gewinner möchte ihn zum normalen Preis behalten."
+          ]
+        },
+        {
+          "h": "Auslosung und Benachrichtigung",
+          "p": [
+            "Am 16. Januar 2027 losen wir unter allen gültigen Teilnahmen einen Gewinner aus und benachrichtigen ihn per E-Mail. Meldet sich der Gewinner nicht innerhalb von 14 Tagen, losen wir neu aus."
+          ]
+        },
+        {
+          "h": "Ihre Daten",
+          "p": [
+            "Wir nutzen Ihre E-Mail-Adresse nur, um dieses Gewinnspiel durchzuführen und den Gewinner zu benachrichtigen. Alle Teilnahmen löschen wir bis zum 31. Januar 2027, außer den Daten des Gewinners, die wir für den Gewinn brauchen. Mehr in unserer Datenschutzerklärung."
+          ]
+        },
+        {
+          "h": "Sonstiges",
+          "p": [
+            "Wir können das Gewinnspiel vorzeitig beenden oder ändern, wenn es aus technischen oder rechtlichen Gründen nicht ordnungsgemäß durchgeführt werden kann."
+          ]
+        }
+      ]
+    },
     "privacy": {
       "title": "Datenschutzerklärung",
       "blocks": [
@@ -488,6 +564,12 @@
           "h": "8. Keine automatisierten Entscheidungen",
           "p": [
             "Wir nutzen keine automatisierte Entscheidungsfindung und kein Profiling."
+          ]
+        },
+        {
+          "h": "9. Wintergewinnspiel",
+          "p": [
+            "Wenn Sie an unserem Wintergewinnspiel teilnehmen, verarbeiten wir Ihre E-Mail-Adresse, um das Gewinnspiel durchzuführen, Ihnen eine kurze Bestätigung zu senden und Sie im Gewinnfall zu benachrichtigen (Art. 6 Abs. 1 lit. b DSGVO). Ihre Teilnahme wird an unser Postfach bei Zoho (EU) gesendet. Alle Teilnahmen löschen wir bis zum 31. Januar 2027, außer den Daten des Gewinners, die wir für den Gewinn brauchen."
           ]
         }
       ]

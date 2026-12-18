@@ -48,7 +48,7 @@ export default async function LegalPage({ params }: { params: Promise<{ lang: st
   if (!isLocale(lang)) notFound();
   const d = await getDictionary(lang);
   const L = d.legal;
-  const order = ['imprint', 'terms', 'withdrawal', 'privacy', 'cookies'] as const;
+  const order = ['imprint', 'terms', 'withdrawal', 'giveaway', 'privacy', 'cookies'] as const;
 
   return (
     <>
