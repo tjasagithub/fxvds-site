@@ -89,7 +89,7 @@
     "includedTitle": "Bei jedem Server inklusive",
     "included": [
       "100 % reservierte vCPU und RAM",
-      "Schnelle CPU für Scalping und schnelle EAs: 3,6–3,7 GHz, Boost bis 5,0–5,4 GHz",
+      "Schnelle CPU für Scalping und schnelle EAs: 3,6–3,7 GHz Basistakt, Boost über 4 GHz",
       "Verschlüsselter VPN-Zugang",
       "Firewall vor jedem Server",
       "Feste IP-Adresse",
@@ -202,7 +202,7 @@
       },
       {
         "q": "Ist es schnell genug für Scalping und schnelle EAs?",
-        "a": "Ja. Jedes Paket läuft ohne Aufpreis auf hochgetakteten CPUs: 3,6 GHz in Deutschland und 3,7 GHz in New York und London, mit Boost bis 5,0–5,4 GHz. Das passt gut zu MT4 und MT5, weil jedes Terminal meist auf einem Kern mit voller Geschwindigkeit läuft. Für die schnellste Orderausführung wählen Sie außerdem den Standort, der dem Handelsserver Ihres Brokers am nächsten ist."
+        "a": "Ja. Jedes Paket läuft ohne Aufpreis auf hochgetakteten CPUs: 3,6 GHz Basistakt in Deutschland und 3,7 GHz in New York und London, mit Boost über 4 GHz. Das passt gut zu MT4 und MT5, weil jedes Terminal meist auf einem Kern mit voller Geschwindigkeit läuft. Für die schnellste Orderausführung wählen Sie außerdem den Standort, der dem Handelsserver Ihres Brokers am nächsten ist."
       },
       {
         "q": "Welche Plattformen und Broker funktionieren?",
