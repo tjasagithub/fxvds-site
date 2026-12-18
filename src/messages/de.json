@@ -201,8 +201,8 @@
         "a": "Den, der dem Handelsserver Ihres Brokers am nächsten ist. Kürzere Entfernung bedeutet schnellere Orderausführung."
       },
       {
-        "q": "Ist es schnell genug für Scalping und schnelle EAs?",
-        "a": "Ja. Jedes Paket läuft ohne Aufpreis auf hochgetakteten CPUs: 3,6 GHz Basistakt in Deutschland und 3,7 GHz in New York und London, mit Boost über 4 GHz. Das passt gut zu MT4 und MT5, weil jedes Terminal meist auf einem Kern mit voller Geschwindigkeit läuft. Für die schnellste Orderausführung wählen Sie außerdem den Standort, der dem Handelsserver Ihres Brokers am nächsten ist."
+        "q": "Ist es schnell genug für Scalping und Hochfrequenz-EAs (HFT)?",
+        "a": "Ja. Jedes Paket läuft ohne Aufpreis auf hochgetakteten CPUs: 3,6 GHz Basistakt in Deutschland und 3,7 GHz in New York und London, mit Boost über 4 GHz – und Ihre vCPU sind nur für Sie reserviert. Das passt gut zu MT4 und MT5, weil jedes Terminal meist auf einem Kern mit voller Geschwindigkeit läuft. Für die schnellste Orderausführung wählen Sie den Standort, der dem Handelsserver Ihres Brokers am nächsten ist. Prüfen Sie bitte auch die Bedingungen Ihres Brokers: Manche Broker schränken Hochfrequenz-Strategien ein."
       },
       {
         "q": "Welche Plattformen und Broker funktionieren?",
