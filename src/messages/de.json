@@ -70,13 +70,15 @@
   "plans": {
     "title": "Welcher Server passt zu Ihnen?",
     "sub": "Unsicher bei der Größe? Testen Sie jedes Paket 7 Tage kostenlos.",
-    "locationLabel": "Standort",
+    "locationLabel": "1. Standort wählen",
     "locations": {
       "germany": "Deutschland",
       "new_york": "New York",
       "london": "London"
     },
-    "locationNote": "inkl. +10 € für {location}",
+    "locationLine": "Server in {location}",
+    "locationNote": "Server in {location} · inkl. +10 €",
+    "plansLabel": "2. Server wählen",
     "flagship": "Flaggschiff",
     "perMonth": "/Mon.",
     "vcpu": "vCPU",

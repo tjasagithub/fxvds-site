@@ -18,10 +18,10 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
       <p className="mt-4 text-center text-[19px] text-mute">{d.sub}</p>
 
       <div className="mt-10 flex flex-col items-center gap-3">
-        <span id="loc-label" className="text-[13px] font-semibold uppercase tracking-[0.04em] text-mute">
+        <span id="loc-label" className="text-[19px] font-bold tracking-[-0.01em] text-ink md:text-[21px]">
           {d.locationLabel}
         </span>
-        <div role="radiogroup" aria-labelledby="loc-label" className="inline-flex flex-wrap justify-center gap-1 rounded-full bg-white p-1 shadow-[0_1px_2px_rgba(0,0,0,.06)]">
+        <div role="radiogroup" aria-labelledby="loc-label" className="inline-flex flex-wrap justify-center gap-1 rounded-full bg-white p-[6px] shadow-[0_2px_12px_rgba(0,0,0,.08)]">
           {locations.map((l) => {
             const active = l.id === loc;
             return (
@@ -32,7 +32,7 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
                 aria-checked={active}
                 data-loc={l.id}
                 onClick={() => setLoc(l.id)}
-                className={`rounded-full px-4 py-2 text-[15px] font-medium transition-colors md:px-5 ${
+                className={`rounded-full px-5 py-[10px] text-[17px] font-semibold transition-colors md:px-7 md:py-3 ${
                   active ? 'bg-emerald text-white' : 'text-ink hover:bg-cloud'
                 }`}
               >
@@ -44,7 +44,9 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
         </div>
       </div>
 
-      <div className="mx-auto mt-10 grid max-w-[1080px] grid-cols-1 items-stretch gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-12 text-center text-[19px] font-bold tracking-[-0.01em] text-ink md:text-[21px]">{d.plansLabel}</div>
+
+      <div className="mx-auto mt-6 grid max-w-[1080px] grid-cols-1 items-stretch gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {plans.map((p) => (
           <div
             key={p.id}
@@ -61,7 +63,9 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
               <span data-price={p.price}>{eur(p.price + surcharge, lang)}</span>
               <span className="text-[17px] font-medium text-mute">{d.perMonth}</span>
             </div>
-            <div className="h-5 text-[13px] text-mute" data-loc-note>{surcharge > 0 ? d.locationNote.replace('{location}', locName) : ''}</div>
+            <div className="h-5 text-[14px] text-mute" data-loc-note>
+              {(surcharge > 0 ? d.locationNote : d.locationLine).replace('{location}', locName)}
+            </div>
             <div className="my-5 w-full border-t border-[#E5E5EA]" />
             <div className="text-[28px] font-bold tracking-[-0.02em]">
               {p.cores} {d.vcpu}

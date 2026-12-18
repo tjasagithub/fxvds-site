@@ -70,13 +70,15 @@
   "plans": {
     "title": "Which server is right for you?",
     "sub": "Not sure which size? Try any plan free for 7 days.",
-    "locationLabel": "Location",
+    "locationLabel": "1. Choose your location",
     "locations": {
       "germany": "Germany",
       "new_york": "New York",
       "london": "London"
     },
-    "locationNote": "incl. +€10 for {location}",
+    "locationLine": "Server in {location}",
+    "locationNote": "Server in {location} · incl. +€10",
+    "plansLabel": "2. Choose your server",
     "flagship": "Flagship",
     "perMonth": "/mo.",
     "vcpu": "vCPU",
