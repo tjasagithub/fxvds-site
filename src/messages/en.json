@@ -263,6 +263,57 @@
       "The FXVDS Team"
     ]
   },
+  "seo": {
+    "germany": {
+      "slug": "forex-vps-germany",
+      "metaTitle": "Forex VPS Germany – MT4 & MT5 server from €30/month | FXVDS",
+      "metaDescription": "Forex VPS in a German data centre for MT4, MT5 and Expert Advisors. vCPU and RAM reserved for you, German company, 7 days free. From €30 a month.",
+      "eyebrow": "Forex VPS Germany",
+      "title": "Your forex VPS in Germany.",
+      "lead": "Run MT4, MT5 and your Expert Advisors 24/7 on a Windows server in a German data centre, with vCPU and RAM reserved for you alone.",
+      "cta": "Start free trial",
+      "plansLink": "See plans",
+      "pointsTitle": "Why a server in Germany?",
+      "points": [
+        {
+          "t": "German company",
+          "d": "FXVDS is run from Berlin, and your Germany server runs in a data centre in Germany."
+        },
+        {
+          "t": "Close to European brokers",
+          "d": "A central location with short distances to many broker servers in Europe. Is your broker's trade server in London or New York? Then choose that location instead."
+        },
+        {
+          "t": "Not shared",
+          "d": "Your vCPU and RAM are yours alone. No neighbours slowing down your EAs."
+        },
+        {
+          "t": "Safe access",
+          "d": "You connect through an encrypted VPN. Prefer direct Remote Desktop? Add it for +€10."
+        }
+      ],
+      "faqTitle": "Questions about our Germany servers",
+      "faq": [
+        {
+          "q": "Is the server really in Germany?",
+          "a": "Yes. Plans with the location Germany run in a data centre in Germany."
+        },
+        {
+          "q": "Which platforms and brokers work?",
+          "a": "MT4 and MT5 with any broker and any Expert Advisor, plus copy trading tools such as Mirror Trading Manager. You choose Windows Server 2022 or 2025 at checkout."
+        },
+        {
+          "q": "Can I try it first?",
+          "a": "Yes. Every plan is free for 7 days, and you can cancel anytime before the trial ends."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "From €30 a month for FXVDS 2 in Germany, billed monthly. Your price never goes up."
+        }
+      ],
+      "footerLink": "Forex VPS Germany"
+    }
+  },
   "footer": {
     "risk": "Risk warning: trading leveraged products carries a high risk of loss. We provide servers and software connections, not trading advice or guaranteed results.",
     "copyright": "© FXVDS · Berlin, Germany",

@@ -27,7 +27,7 @@ export default async function CancelPage({ params }: { params: Promise<{ lang: s
         <p className="mt-3 text-[17px] leading-[1.55] text-mute">{d.cancel.intro}</p>
         <CancelForm d={d.cancel} lang={lang} />
       </main>
-      <Footer d={d.footer} lang={lang} />
+      <Footer d={d.footer} lang={lang} seo={d.seo} />
     </>
   );
 }
