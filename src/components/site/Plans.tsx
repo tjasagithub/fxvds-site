@@ -13,8 +13,8 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
   const locName = d.locations[loc];
 
   return (
-    <section id="plans" className="bg-cloud px-6 py-[72px] md:py-[110px]">
-      <h2 className="m-0 text-center text-[36px] font-extrabold leading-[1.07] tracking-[-0.04em] md:text-[56px]">{d.title}</h2>
+    <section id="plans" className="bg-cloud px-6 py-[72px] md:py-[84px]">
+      <h2 className="m-0 text-center text-[32px] font-extrabold leading-[1.07] tracking-[-0.04em] md:text-[40px]">{d.title}</h2>
       <p className="mt-4 text-center text-[19px] text-mute">{d.sub}</p>
 
       <div className="mt-10 flex flex-col items-center gap-3">
@@ -57,7 +57,7 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
               {p.flagship ? d.flagship : '·'}
             </div>
             <div className="text-[24px] font-bold tracking-[-0.02em]">{p.name}</div>
-            <div className="mt-[18px] text-[40px] font-extrabold tracking-[-0.03em]">
+            <div className="mt-[18px] text-[36px] font-extrabold tracking-[-0.03em]">
               <span data-price={p.price}>{eur(p.price + surcharge, lang)}</span>
               <span className="text-[17px] font-medium text-mute">{d.perMonth}</span>
             </div>
@@ -87,7 +87,7 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
       </div>
 
       <div className="mx-auto mt-5 box-border max-w-[1080px] rounded-[24px] bg-white px-6 py-9 md:px-10">
-        <div className="text-center text-[21px] font-bold tracking-[-0.02em]">{d.includedTitle}</div>
+        <div className="text-center text-[19px] font-bold tracking-[-0.02em]">{d.includedTitle}</div>
         <ul className="m-0 mt-6 grid list-none grid-cols-1 gap-x-8 gap-y-4 p-0 md:grid-cols-2 lg:grid-cols-3">
           {d.included.map((i) => (
             <li key={i} className="flex items-start gap-3 text-[16px] leading-[1.45]">
