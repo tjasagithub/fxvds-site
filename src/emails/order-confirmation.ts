@@ -58,7 +58,7 @@ export const orderConfirmationHtml = `<!DOCTYPE html>
         </td>
         <td valign="top" style="padding-bottom:18px;">
           <div style="font-size:15px; font-weight:bold; color:#0B0E14;">We build your server</div>
-          <div style="font-size:14px; line-height:1.7; color:#4A5364; padding-top:4px;">Your server is dedicated to you alone, so we set it up individually: Windows, security and backups.</div>
+          <div style="font-size:14px; line-height:1.7; color:#4A5364; padding-top:4px;">Your server is dedicated to you alone, so we set it up individually: Windows and security.</div>
         </td>
       </tr>
       <tr>

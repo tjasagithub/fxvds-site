@@ -1,4 +1,5 @@
 import { orderConfirmationHtml } from '@/emails/order-confirmation';
+import { orderConfirmationHtmlDe } from '@/emails/order-confirmation-de';
 
 /** What we know about one order, taken from the Stripe checkout session. */
 export type Order = {
@@ -17,6 +18,7 @@ export type Order = {
   referral: string;
   promo: string;
   trialEnd: string; // ISO date or ""
+  lang: 'en' | 'de'; // language of the client's email
 };
 
 const PLAN_NAMES: Record<string, string> = {
@@ -68,6 +70,23 @@ export function windowsName(value: string | null | undefined) {
   return value ? WINDOWS[value] ?? value : 'Windows Server 2025';
 }
 
+/** German if the client ordered from the German page; without a page language, by country. */
+export function orderLang(locale: string | null | undefined, country: string): Order['lang'] {
+  if (locale && locale !== 'auto') return locale.toLowerCase().startsWith('de') ? 'de' : 'en';
+  return ['DE', 'AT', 'LI'].includes(country) ? 'de' : 'en';
+}
+
+const DE_NAMES: Record<string, string> = {
+  Germany: 'Deutschland',
+  'Daily backups': 'Tägliche Backups',
+  'Direct RDP (no VPN)': 'Direktes RDP (ohne VPN)',
+};
+const inGerman = (s: string) => DE_NAMES[s] ?? s.replace(/^Extra storage \+/, 'Zusätzlicher Speicher +');
+
+export function orderSubject(order: Order) {
+  return order.lang === 'de' ? 'Vielen Dank für Ihre Bestellung – FXVDS' : 'Thank you for your order – FXVDS';
+}
+
 export function firstNameOf(name: string) {
   const first = name.trim().split(/\s+/)[0] ?? '';
   return first ? first.charAt(0).toUpperCase() + first.slice(1) : '';
@@ -79,23 +98,45 @@ export function escapeHtml(s: string) {
 
 /** The client's order confirmation email (HTML). */
 export function renderOrderEmail(order: Order, billingPortalUrl: string) {
-  let html = orderConfirmationHtml;
+  const de = order.lang === 'de';
+  let html = de ? orderConfirmationHtmlDe : orderConfirmationHtml;
   if (order.addons.length === 0) {
     // remove the whole "Add-ons" row
-    html = html.replace(/\s*<tr><td[^>]*>Add-ons<\/td><td[^>]*>\{addons\}<\/td><\/tr>/, '');
+    html = html.replace(/\s*<tr><td[^>]*>(Add-ons|Zusätze)<\/td><td[^>]*>\{addons\}<\/td><\/tr>/, '');
   }
   const values: Record<string, string> = {
     first_name: escapeHtml(order.firstName || 'there'),
+    name: order.customerName.trim() ? ` ${escapeHtml(order.customerName.trim())}` : '',
     plan: escapeHtml(order.plan),
-    location: escapeHtml(order.location),
-    addons: escapeHtml(order.addons.join(', ')),
+    location: escapeHtml(de ? inGerman(order.location) : order.location),
+    addons: escapeHtml((de ? order.addons.map(inGerman) : order.addons).join(', ')),
     billing_portal_url: escapeHtml(billingPortalUrl),
   };
-  return html.replace(/\{(first_name|plan|location|addons|billing_portal_url)\}/g, (_, k: string) => values[k]);
+  return html.replace(/\{(first_name|name|plan|location|addons|billing_portal_url)\}/g, (_, k: string) => values[k]);
 }
 
 /** Plain-text version of the client email (for mail apps without HTML). */
 export function renderOrderText(order: Order, billingPortalUrl: string) {
+  if (order.lang === 'de') {
+    return [
+      `Guten Tag${order.customerName.trim() ? ` ${order.customerName.trim()}` : ''},`,
+      '',
+      'vielen Dank, dass Sie sich für FXVDS entschieden haben. Ihre Bestellung ist bei uns eingegangen, und wir richten Ihren Server jetzt ein.',
+      '',
+      `Server: ${order.plan} · ${inGerman(order.location)}`,
+      ...(order.addons.length ? [`Zusätze: ${order.addons.map(inGerman).join(', ')}`] : []),
+      'Bereit: innerhalb von 48 Stunden',
+      '',
+      'Innerhalb von 48 Stunden erhalten Sie per E-Mail alles, was Sie zum Verbinden brauchen, mit einer kurzen Schritt-für-Schritt-Anleitung.',
+      '',
+      `Kundenportal (Rechnungen, Zahlungsmethode, Kündigung): ${billingPortalUrl}`,
+      '',
+      'Fragen? Antworten Sie einfach auf diese E-Mail oder schreiben Sie uns auf Telegram: @fxvds_support.',
+      '',
+      'Freundliche Grüße',
+      'Ihr FXVDS-Team',
+    ].join('\n');
+  }
   return [
     `Hi ${order.firstName || 'there'},`,
     '',

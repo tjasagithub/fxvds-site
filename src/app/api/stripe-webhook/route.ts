@@ -21,7 +21,7 @@
  *   ORDER_NOTIFY_EMAIL      who gets the order note, comma-separated (default info@fxvds.com)
  */
 import Stripe from 'stripe';
-import { firstNameOf, readItems, renderOrderEmail, renderOrderText, renderOwnerNote, windowsName, type Order } from '@/lib/order';
+import { firstNameOf, orderLang, orderSubject, readItems, renderOrderEmail, renderOrderText, renderOwnerNote, windowsName, type Order } from '@/lib/order';
 import { notifyOwner, sendMail } from '@/lib/mail';
 
 export const runtime = 'nodejs';
@@ -84,6 +84,7 @@ export async function POST(req: Request) {
     referral: field('referral'),
     promo,
     trialEnd,
+    lang: orderLang(session.locale, session.customer_details?.address?.country ?? ''),
   };
 
   const portal = process.env.BILLING_PORTAL_URL || 'https://fxvds.com';
@@ -94,7 +95,7 @@ export async function POST(req: Request) {
     try {
       await sendMail({
         to: order.email,
-        subject: 'Thank you for your order – FXVDS',
+        subject: orderSubject(order),
         html: renderOrderEmail(order, portal),
         text: renderOrderText(order, portal),
       });

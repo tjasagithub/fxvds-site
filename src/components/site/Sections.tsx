@@ -25,15 +25,15 @@ export function Features({ d }: { d: Dictionary['features'] }) {
   return (
     <section id="copy-trading" className="px-6 py-[72px] md:py-[72px]">
       <div className="mx-auto grid max-w-[1000px] grid-cols-1 gap-5 md:grid-cols-2">
-        <div className="flex min-h-[280px] flex-col justify-end rounded-[28px] bg-black px-8 py-12 text-white md:col-span-2 md:px-14 md:py-16">
-          <p className="mb-[10px] text-[17px] font-semibold text-[#86868B]">{d.copyEyebrow}</p>
-          <h2 className="m-0 text-[34px] font-extrabold leading-[1.05] tracking-[-0.04em] md:text-[40px]">{d.copyTitle}</h2>
-          <p className="mt-4 max-w-[600px] text-[17px] leading-[1.45] text-[#A1A1A6] md:text-[19px]">{d.copyText}</p>
+        <div className="flex min-h-[190px] flex-col justify-end rounded-[24px] bg-black px-7 py-9 text-white md:col-span-2 md:px-10">
+          <p className="mb-2 text-[15px] font-semibold text-[#86868B]">{d.copyEyebrow}</p>
+          <h2 className="m-0 text-[28px] font-extrabold leading-[1.1] tracking-[-0.03em] md:text-[30px]">{d.copyTitle}</h2>
+          <p className="mt-3 max-w-[560px] text-[16px] leading-[1.4] text-[#A1A1A6]">{d.copyText}</p>
         </div>
         {d.cards.map((c) => (
-          <div key={c.t} className="rounded-[28px] bg-cloud px-8 py-10 md:px-10 md:py-11">
-            <h3 className="m-0 text-[26px] font-bold tracking-[-0.03em] md:text-[24px]">{c.t}</h3>
-            <p className="mt-[10px] text-[17px] text-mute md:text-[17px]">{c.d}</p>
+          <div key={c.t} className="rounded-[20px] bg-cloud p-7">
+            <h3 className="m-0 text-[20px] font-bold tracking-[-0.02em]">{c.t}</h3>
+            <p className="mt-2 text-[16px] text-mute md:text-[15px]">{c.d}</p>
           </div>
         ))}
       </div>

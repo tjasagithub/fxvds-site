@@ -167,7 +167,7 @@
     "source": "Vergleich: typischer Preis eines dedizierten Servers mit ähnlicher Leistung bei Forex-Hosting-Anbietern, {month}."
   },
   "security": {
-    "eyebrow": "Der erste Forex-VPS-Anbieter mit VPN-geschütztem Serverzugang",
+    "eyebrow": "Der erste Forex-Serveranbieter mit verschlüsseltem, privatem Zugang.",
     "title": "Sicher ab dem ersten Login.",
     "sub": "Nur Sie erreichen Ihren Server.",
     "text": "Ihr Server ist im Internet nicht sichtbar. Sie verbinden sich über Ihr eigenes verschlüsseltes VPN, Angreifer sehen Ihre Windows-Anmeldung also gar nicht erst. Lieber direkt per Remotedesktop? Das gibt es für +10 €.",
@@ -611,7 +611,8 @@
         {
           "h": "5. Kontakt per E-Mail oder Telegram",
           "p": [
-            "Wenn Sie uns schreiben, verarbeiten wir Ihre Nachricht und Kontaktdaten, um Ihnen zu antworten (Art. 6 Abs. 1 lit. b oder f DSGVO). Telegram wird von Telegram Messenger Inc. betrieben; für Nachrichten dort gilt dessen eigene Datenschutzerklärung."
+            "Wenn Sie uns schreiben, verarbeiten wir Ihre Nachricht und Kontaktdaten, um Ihnen zu antworten (Art. 6 Abs. 1 lit. b oder f DSGVO). Telegram wird von Telegram Messenger Inc. betrieben; für Nachrichten dort gilt dessen eigene Datenschutzerklärung.",
+            "Für Entwürfe unserer Antworten nutzen wir den KI-Assistenten Claude (Anthropic Ireland, Limited). Dafür wird Ihre Nachricht an Anthropic übermittelt. Jede Antwort wird vor dem Versand von einem Menschen geprüft. Nachrichten aus Telegram werden dafür bis zu 48 Stunden bei unserem Hosting-Anbieter Netlify, Inc. (USA) gespeichert und dann gelöscht."
           ]
         },
         {
