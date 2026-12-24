@@ -418,7 +418,7 @@
         {
           "h": "2. Our service",
           "p": [
-            "We provide a virtual dedicated server (VDS) with the vCPU, RAM and storage of the chosen plan, reserved for you alone, at the chosen location (Germany, New York or London). The server runs Windows Server 2022 or 2025, as chosen at checkout. You connect through an encrypted VPN; direct Remote Desktop with a dedicated IP is available as an add-on.",
+            "We provide a virtual dedicated server (VDS) with the vCPU, RAM and storage of the chosen plan, reserved for you alone, at the chosen location (Germany, New York or London). The server runs Windows Server 2022 or 2025, as chosen at checkout. You connect through an encrypted VPN; direct Remote Desktop without VPN is available as an add-on.",
             "Optional add-ons (direct RDP without VPN, daily backups, extra storage) are part of your subscription and billed monthly with it.",
             "We provide infrastructure only. We do not give trading or investment advice and do not guarantee any trading result."
           ]

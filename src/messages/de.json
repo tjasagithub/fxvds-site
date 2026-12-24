@@ -418,7 +418,7 @@
         {
           "h": "2. Unsere Leistung",
           "p": [
-            "Wir stellen einen virtuellen dedizierten Server (VDS) mit den vCPU, dem RAM und dem Speicher des gewählten Pakets bereit, nur für Sie reserviert, am gewählten Standort (Deutschland, New York oder London). Auf dem Server läuft Windows Server 2022 oder 2025, wie beim Bestellen gewählt. Sie verbinden sich über ein verschlüsseltes VPN; direktes Remotedesktop mit eigener IP ist als Zusatzoption buchbar.",
+            "Wir stellen einen virtuellen dedizierten Server (VDS) mit den vCPU, dem RAM und dem Speicher des gewählten Pakets bereit, nur für Sie reserviert, am gewählten Standort (Deutschland, New York oder London). Auf dem Server läuft Windows Server 2022 oder 2025, wie beim Bestellen gewählt. Sie verbinden sich über ein verschlüsseltes VPN; direktes Remotedesktop ohne VPN ist als Zusatzoption buchbar.",
             "Zusatzoptionen (direktes RDP ohne VPN, tägliche Backups, zusätzlicher Speicher) sind Teil Ihres Abos und werden monatlich mit abgerechnet.",
             "Wir stellen ausschließlich Infrastruktur bereit. Wir geben keine Trading- oder Anlageberatung und garantieren keine Handelsergebnisse."
           ]
