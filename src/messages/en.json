@@ -227,7 +227,7 @@
       },
       {
         "q": "What happens if a payment fails?",
-        "a": "Your server is paused until the payment is made."
+        "a": "You get an email with a Pay button. Your server keeps running for 2 more days; if it's still unpaid by then, we pause it until you pay – then it starts again by itself."
       }
     ]
   },
@@ -446,7 +446,7 @@
           "p": [
             "The prices shown at checkout apply; they are final prices. Fees are charged monthly in advance through Stripe with the payment method you choose.",
             "Your price does not increase for as long as your subscription runs without interruption.",
-            "If a payment fails, we may pause your server until the outstanding amount has been paid. Your data stays on the server during the pause."
+            "If a payment fails, you get an email with a link to pay. Your server keeps running for 2 more days (until the end of the second day, Berlin time); if the amount is still outstanding by then, we pause your server until it is paid, after which it starts again automatically. Your data stays on the server during the pause."
           ]
         },
         {
