@@ -227,7 +227,7 @@
       },
       {
         "q": "Was passiert, wenn eine Zahlung fehlschlägt?",
-        "a": "Ihr Server wird pausiert, bis die Zahlung eingegangen ist."
+        "a": "Sie erhalten eine E-Mail mit einem Zahlen-Button. Ihr Server läuft noch 2 weitere Tage weiter; ist die Zahlung bis dahin nicht eingegangen, pausieren wir ihn, bis Sie bezahlt haben – danach startet er von selbst wieder."
       }
     ]
   },
@@ -446,7 +446,7 @@
           "p": [
             "Es gelten die beim Bestellen angezeigten Preise; es handelt sich um Endpreise. Die Entgelte werden monatlich im Voraus über Stripe mit der von Ihnen gewählten Zahlungsart eingezogen.",
             "Ihr Preis erhöht sich nicht, solange Ihr Abo ohne Unterbrechung läuft.",
-            "Schlägt eine Zahlung fehl, können wir Ihren Server pausieren, bis der offene Betrag bezahlt ist. Ihre Daten bleiben während der Pause auf dem Server."
+            "Schlägt eine Zahlung fehl, erhalten Sie eine E-Mail mit einem Link zum Bezahlen. Ihr Server läuft noch 2 weitere Tage weiter (bis zum Ende des zweiten Tages, deutsche Zeit); ist der offene Betrag bis dahin nicht bezahlt, pausieren wir Ihren Server, bis die Zahlung eingegangen ist; danach startet er automatisch wieder. Ihre Daten bleiben während der Pause auf dem Server."
           ]
         },
         {
