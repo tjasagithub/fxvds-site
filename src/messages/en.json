@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "FXVDS – Dedicated Windows servers for Forex traders",
-    "description": "Virtual dedicated servers for MT4 and MT5 with 100% reserved vCPU and RAM. Germany, New York and London. From €30 a month, 7 days free."
+    "title": "FXVDS – Fast Windows servers for Forex traders",
+    "description": "Fast Windows servers for MT4 and MT5 with 3.6 GHz processors and encrypted access. Germany, New York and London. From €30 a month, 7 days free."
   },
   "nav": {
     "login": "Log in",
@@ -14,41 +14,41 @@
     "skip": "Skip to content"
   },
   "hero": {
-    "eyebrow": "Dedicated server for a dedicated trader.",
+    "eyebrow": "Dedicated to dedicated traders.",
     "title1": "Full power.",
-    "title2": "All yours.",
-    "lead": "Every core and every gigabyte is reserved for you.",
+    "title2": "Day and night.",
+    "lead": "Your own fast Windows server for MT4 and MT5.",
     "sub": "From €30 a month. 7 days free.",
     "cta": "Start free trial",
     "plans": "See plans ›",
-    "chipTop": "DEDICATED",
+    "chipTop": "FLAGSHIP",
     "chipName": "FXVDS 8",
-    "chipSub": "100% dedicated · 3.6 GHz",
+    "chipSub": "8 vCPU · 3.6 GHz",
     "chipLink": "See FXVDS 8 ›"
   },
   "dedicated": {
     "eyebrow": "Tired of a slow VPS?",
-    "title": "No neighbours. No slowdowns.",
-    "text": "Many VPS providers quietly oversell their servers. Your FXVDS is dedicated to you alone. Nobody else uses its vCPU or RAM.",
+    "title": "Never overcrowded.",
+    "text": "A VPS gets slow when too many customers share one machine. We set a fixed limit for every machine and watch its load, so your EAs have room when the market moves.",
     "stats": [
       {
-        "n": "100%",
-        "l": "of your vCPU and RAM, reserved for you"
-      },
-      {
         "n": "3.6 GHz",
-        "l": "per dedicated vCPU"
+        "l": "base clock, boost above 4 GHz"
       },
       {
         "n": "1 Gbit/s",
         "l": "network on every server"
+      },
+      {
+        "n": "7 days",
+        "l": "free on every plan"
       }
     ]
   },
   "features": {
     "copyEyebrow": "Copy trading",
     "copyTitle": "Built for copy trading.",
-    "copyText": "Mirror Trading Manager and other trade copiers get reserved CPU. Every copied trade goes out right away.",
+    "copyText": "Fast processors for Mirror Trading Manager and other trade copiers, so your copied trades go out right away.",
     "cards": [
       {
         "t": "Back on after every restart.",
@@ -83,13 +83,13 @@
     "flagship": "Flagship",
     "perMonth": "/mo.",
     "vcpu": "vCPU",
-    "dedicated": "dedicated · 3.6 GHz",
+    "dedicated": "from 3.6 GHz",
     "ram": "RAM",
     "nvme": "NVMe",
     "cta": "Start free trial",
     "includedTitle": "Included with every server",
     "included": [
-      "100% reserved vCPU and RAM",
+      "Never overcrowded: a fixed limit for every machine",
       "Fast CPU for scalping and fast EAs: 3.6–3.7 GHz base clock, boost above 4 GHz",
       "Encrypted VPN access",
       "Firewall in front of every server",
@@ -108,7 +108,7 @@
     "pilotLink": "Join the test pilot list ›",
     "pilotSubject": "Test pilot",
     "addons": "Add at checkout: Direct RDP (no VPN) +€10 · Daily backups +€10 · Extra storage +€10 per 100 GB (up to +200 GB) · Crypto payments on request",
-    "cheaper": "Found dedicated resources cheaper?",
+    "cheaper": "Found the same server cheaper?",
     "cheaperLink": "Write to us for an offer ›",
     "cheaperSubject": "Price offer"
   },
@@ -191,8 +191,8 @@
     "title": "Questions.",
     "items": [
       {
-        "q": "VDS or VPS – what is the difference?",
-        "a": "A VPS often shares its CPU with other servers on the same machine. A VDS (virtual dedicated server) has its vCPU and RAM reserved for you alone, like a dedicated server, at a fraction of the price. We never sell the same capacity twice."
+        "q": "What does VDS mean?",
+        "a": "VDS stands for virtual dedicated server: your own Windows server with its own disk space and a fixed address. The processors of a machine are shared with other clients, but with a fixed limit: never more than 2 vCPU for each processor thread. We watch the load and never fill a machine beyond that limit."
       },
       {
         "q": "Which server size do I need?",
@@ -204,7 +204,7 @@
       },
       {
         "q": "Is it fast enough for scalping and high-frequency (HFT) EAs?",
-        "a": "Yes. Every plan runs on high-clock CPUs at no extra cost: 3.6 GHz base clock in Germany and 3.7 GHz in New York and London, with boost above 4 GHz, and your vCPU are reserved for you alone. That suits MT4 and MT5 well, because each terminal mostly runs on one core at full speed. For the fastest order execution, choose the location closest to your broker's trade server. Please also check your broker's terms: some brokers restrict high-frequency strategies."
+        "a": "Yes. Every plan runs on high-clock CPUs at no extra cost: 3.6 GHz base clock in Germany and 3.7 GHz in New York and London, with boost above 4 GHz. That suits MT4 and MT5 well, because each terminal mostly uses one core. For the fastest order execution, choose the location closest to your broker's trade server. Please also check your broker's terms: some brokers restrict high-frequency strategies."
       },
       {
         "q": "Which platforms and brokers work?",
@@ -278,10 +278,10 @@
     "germany": {
       "slug": "forex-vps-germany",
       "metaTitle": "Forex VPS Germany – MT4 & MT5 server from €30/month | FXVDS",
-      "metaDescription": "Forex VPS in a German data centre for MT4, MT5 and Expert Advisors. vCPU and RAM reserved for you, German company, 7 days free. From €30 a month.",
+      "metaDescription": "Forex VPS in a German data centre for MT4, MT5 and Expert Advisors. Fast 3.6 GHz processors, German company, 7 days free. From €30 a month.",
       "eyebrow": "Forex VPS Germany",
       "title": "Your forex VPS in Germany.",
-      "lead": "Run MT4, MT5 and your Expert Advisors 24/7 on a Windows server in a German data centre, with vCPU and RAM reserved for you alone.",
+      "lead": "Run MT4, MT5 and your Expert Advisors 24/7 on a Windows server in a German data centre, on fast 3.6 GHz processors.",
       "cta": "Start free trial",
       "plansLink": "See plans",
       "pointsTitle": "Why a server in Germany?",
@@ -295,8 +295,8 @@
           "d": "A central location with short distances to many broker servers in Europe. Is your broker's trade server in London or New York? Then choose that location instead."
         },
         {
-          "t": "Not shared",
-          "d": "Your vCPU and RAM are yours alone. No neighbours slowing down your EAs."
+          "t": "Never overcrowded",
+          "d": "We set a fixed limit for every machine and watch its load, so your EAs have room."
         },
         {
           "t": "Safe access",
@@ -395,7 +395,7 @@
         {
           "h": "What we do",
           "p": [
-            "FXVDS is a brand of T.art UG (haftungsbeschränkt). We provide virtual dedicated servers for trading software. We do not provide financial services, investment advice or brokerage."
+            "FXVDS is a brand of T.art UG (haftungsbeschränkt). We provide virtual servers for trading software. We do not provide financial services, investment advice or brokerage."
           ]
         },
         {
@@ -424,7 +424,8 @@
         {
           "h": "2. Our service",
           "p": [
-            "We provide a virtual dedicated server (VDS) with the vCPU, RAM and storage of the chosen plan, reserved for you alone, at the chosen location (Germany, New York or London). The server runs Windows Server 2022 or 2025, as chosen at checkout. You connect through an encrypted VPN; direct Remote Desktop with a dedicated IP is available as an add-on.",
+            "We provide a virtual server (VDS) with the vCPU, RAM and storage of the chosen plan at the chosen location (Germany, New York or London). The server runs Windows Server 2022 or 2025, as chosen at checkout. You connect through an encrypted VPN; direct Remote Desktop with a dedicated IP is available as an add-on.",
+            "The processors of a machine are shared with other customers. We assign at most 2 vCPU for each processor thread. If a machine is full, the usable RAM of plans with 8 GB or more can for a time be slightly lower: at least 7 of 8 GB, 14 of 16 GB or 28 of 32 GB.",
             "Optional add-ons (direct RDP without VPN, daily backups, extra storage) are part of your subscription and billed monthly with it.",
             "We provide infrastructure only. We do not give trading or investment advice and do not guarantee any trading result."
           ]

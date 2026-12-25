@@ -50,7 +50,7 @@ export const orderConfirmationHtmlDe = `<!DOCTYPE html>
         </td>
         <td valign="top" style="padding-bottom:18px;">
           <div style="font-size:15px; font-weight:bold; color:#0B0E14;">Wir richten Ihren Server ein</div>
-          <div style="font-size:14px; line-height:1.7; color:#4A5364; padding-top:4px;">Ihr Server ist nur für Sie reserviert. Deshalb richten wir ihn einzeln ein: Windows und Sicherheit.</div>
+          <div style="font-size:14px; line-height:1.7; color:#4A5364; padding-top:4px;">Wir richten Ihren Server einzeln ein: Windows und Sicherheit.</div>
         </td>
       </tr>
       <tr>

@@ -8,7 +8,7 @@ import Footer from '@/components/site/Footer';
 import Giveaway from '@/components/site/Giveaway';
 import GiveawayBar from '@/components/site/GiveawayBar';
 import { GIVEAWAY_ON } from '@/lib/giveaway';
-import { Compare, Contact, Dedicated, Faq, Features, Security, Steps } from '@/components/site/Sections';
+import { Contact, Dedicated, Faq, Features, Security, Steps } from '@/components/site/Sections';
 
 export default async function Home({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
@@ -25,7 +25,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         <Features d={d.features} />
         <Plans d={d.plans} lang={lang} />
         <Steps d={d.steps} />
-        <Compare d={d.compare} lang={lang} />
         <Security d={d.security} />
         {GIVEAWAY_ON && <Giveaway d={d.giveaway} lang={lang} />}
         <Faq d={d.faq} />

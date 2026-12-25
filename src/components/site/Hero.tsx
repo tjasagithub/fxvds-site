@@ -18,7 +18,7 @@ export default function Hero({ d }: { d: Dictionary['hero'] }) {
         </p>
         <h1 className="f-h m-0 text-[44px] font-extrabold leading-none text-navy sm:text-[56px] lg:text-[64px]">
           {d.title1}
-          <span className="f-gold-text mt-1 block leading-[1.05]">{d.title2}</span>
+          <span className="f-gold-text -mb-[0.14em] mt-1 block pb-[0.14em] leading-[1.05]">{d.title2}</span>
         </h1>
         <p className="mx-auto mt-7 max-w-[620px] text-[18px] leading-[1.4] text-navy md:text-[19px]">{d.lead}</p>
         <p className="mt-3 text-[17px] text-[#5B6275]">{d.sub}</p>

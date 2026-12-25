@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "FXVDS – Dedizierte Windows-Server für Forex-Trader",
-    "description": "Virtuelle dedizierte Server für MT4 und MT5 mit 100 % reservierten vCPU und RAM. Deutschland, New York und London. Ab 30 € im Monat, 7 Tage kostenlos."
+    "title": "FXVDS – Schnelle Windows-Server für Forex-Trader",
+    "description": "Schnelle Windows-Server für MT4 und MT5 mit 3,6-GHz-Prozessoren und verschlüsseltem Zugang. Deutschland, New York und London. Ab 30 € im Monat, 7 Tage kostenlos."
   },
   "nav": {
     "login": "Login",
@@ -14,41 +14,41 @@
     "skip": "Zum Inhalt springen"
   },
   "hero": {
-    "eyebrow": "Dedizierter Server für dedizierte Trader.",
+    "eyebrow": "Für Trader, die es ernst meinen.",
     "title1": "Volle Leistung.",
-    "title2": "Nur für Sie.",
-    "lead": "Jeder Kern und jedes Gigabyte ist für Sie reserviert.",
+    "title2": "Tag und Nacht.",
+    "lead": "Ihr eigener schneller Windows-Server für MT4 und MT5.",
     "sub": "Ab 30 € im Monat. 7 Tage kostenlos.",
     "cta": "Kostenlos testen",
     "plans": "Pakete ansehen ›",
-    "chipTop": "DEDIZIERT",
+    "chipTop": "FLAGGSCHIFF",
     "chipName": "FXVDS 8",
-    "chipSub": "100 % dediziert · 3,6 GHz",
+    "chipSub": "8 vCPU · 3,6 GHz",
     "chipLink": "FXVDS 8 ansehen ›"
   },
   "dedicated": {
     "eyebrow": "Genug von langsamen VPS?",
-    "title": "Keine Nachbarn. Keine Bremse.",
-    "text": "Viele VPS-Anbieter verkaufen ihre Server stillschweigend mehrfach. Ihr FXVDS gehört nur Ihnen. Niemand sonst nutzt seine vCPU oder seinen RAM.",
+    "title": "Nie überfüllt.",
+    "text": "Ein VPS wird langsam, wenn sich zu viele Kunden eine Maschine teilen. Wir haben für jede Maschine eine feste Grenze und behalten die Auslastung im Blick, damit Ihre EAs Platz haben, wenn der Markt sich bewegt.",
     "stats": [
       {
-        "n": "100 %",
-        "l": "Ihrer vCPU und Ihres RAM, nur für Sie reserviert"
-      },
-      {
         "n": "3,6 GHz",
-        "l": "pro dedizierter vCPU"
+        "l": "Basistakt, Boost über 4 GHz"
       },
       {
         "n": "1 Gbit/s",
         "l": "Netzwerk bei jedem Server"
+      },
+      {
+        "n": "7 Tage",
+        "l": "kostenlos bei jedem Paket"
       }
     ]
   },
   "features": {
     "copyEyebrow": "Copy-Trading",
     "copyTitle": "Gemacht für Copy-Trading.",
-    "copyText": "Mirror Trading Manager und andere Trade-Copier bekommen reservierte CPU. Jeder kopierte Trade geht sofort raus.",
+    "copyText": "Schnelle Prozessoren für Mirror Trading Manager und andere Trade-Copier, damit Ihre kopierten Trades sofort rausgehen.",
     "cards": [
       {
         "t": "Nach jedem Neustart wieder da.",
@@ -83,13 +83,13 @@
     "flagship": "Flaggschiff",
     "perMonth": "/Mon.",
     "vcpu": "vCPU",
-    "dedicated": "dediziert · 3,6 GHz",
+    "dedicated": "ab 3,6 GHz",
     "ram": "RAM",
     "nvme": "NVMe",
     "cta": "Kostenlos testen",
     "includedTitle": "Bei jedem Server inklusive",
     "included": [
-      "100 % reservierte vCPU und RAM",
+      "Nie überfüllt: feste Grenze für jede Maschine",
       "Schnelle CPU für Scalping und schnelle EAs: 3,6–3,7 GHz Basistakt, Boost über 4 GHz",
       "Verschlüsselter VPN-Zugang",
       "Firewall vor jedem Server",
@@ -108,7 +108,7 @@
     "pilotLink": "Auf die Testpilot-Liste ›",
     "pilotSubject": "Testpilot",
     "addons": "Beim Bestellen wählbar: Direktes RDP (ohne VPN) +10 € · Tägliche Backups +10 € · Zusätzlicher Speicher +10 € je 100 GB (bis +200 GB) · Krypto-Zahlung auf Anfrage",
-    "cheaper": "Dedizierte Ressourcen günstiger gefunden?",
+    "cheaper": "Den gleichen Server günstiger gefunden?",
     "cheaperLink": "Schreiben Sie uns für ein Angebot ›",
     "cheaperSubject": "Preisangebot"
   },
@@ -191,8 +191,8 @@
     "title": "Fragen.",
     "items": [
       {
-        "q": "VDS oder VPS – was ist der Unterschied?",
-        "a": "Ein VPS teilt seine CPU oft mit anderen Servern auf derselben Maschine. Bei einem VDS (virtueller dedizierter Server) sind vCPU und RAM nur für Sie reserviert, wie bei einem dedizierten Server, zu einem Bruchteil des Preises. Wir verkaufen dieselbe Kapazität nie zweimal."
+        "q": "Was bedeutet VDS?",
+        "a": "VDS steht für virtueller dedizierter Server: Ihr eigener Windows-Server mit eigenem Speicherplatz und fester Adresse. Die Prozessoren einer Maschine teilen Sie sich mit anderen Kunden, aber mit fester Grenze: nie mehr als 2 vCPU pro Prozessor-Thread. Wir behalten die Auslastung im Blick und belegen keine Maschine über diese Grenze hinaus."
       },
       {
         "q": "Welche Servergröße brauche ich?",
@@ -204,7 +204,7 @@
       },
       {
         "q": "Ist es schnell genug für Scalping und Hochfrequenz-EAs (HFT)?",
-        "a": "Ja. Jedes Paket läuft ohne Aufpreis auf hochgetakteten CPUs: 3,6 GHz Basistakt in Deutschland und 3,7 GHz in New York und London, mit Boost über 4 GHz – und Ihre vCPU sind nur für Sie reserviert. Das passt gut zu MT4 und MT5, weil jedes Terminal meist auf einem Kern mit voller Geschwindigkeit läuft. Für die schnellste Orderausführung wählen Sie den Standort, der dem Handelsserver Ihres Brokers am nächsten ist. Prüfen Sie bitte auch die Bedingungen Ihres Brokers: Manche Broker schränken Hochfrequenz-Strategien ein."
+        "a": "Ja. Jedes Paket läuft ohne Aufpreis auf hochgetakteten CPUs: 3,6 GHz Basistakt in Deutschland und 3,7 GHz in New York und London, mit Boost über 4 GHz. Das passt gut zu MT4 und MT5, weil jedes Terminal meist nur einen Kern nutzt. Für die schnellste Orderausführung wählen Sie den Standort, der dem Handelsserver Ihres Brokers am nächsten ist. Prüfen Sie bitte auch die Bedingungen Ihres Brokers: Manche Broker schränken Hochfrequenz-Strategien ein."
       },
       {
         "q": "Welche Plattformen und Broker funktionieren?",
@@ -278,10 +278,10 @@
     "germany": {
       "slug": "forex-vps-deutschland",
       "metaTitle": "Forex VPS Deutschland – MT4- & MT5-Server ab 30 €/Monat | FXVDS",
-      "metaDescription": "Forex VPS im deutschen Rechenzentrum für MT4, MT5 und Expert Advisors. vCPU und RAM nur für Sie, deutsches Unternehmen, 7 Tage kostenlos. Ab 30 € im Monat.",
+      "metaDescription": "Forex VPS im deutschen Rechenzentrum für MT4, MT5 und Expert Advisors. Schnelle 3,6-GHz-Prozessoren, deutsches Unternehmen, 7 Tage kostenlos. Ab 30 € im Monat.",
       "eyebrow": "Forex VPS Deutschland",
       "title": "Ihr Forex VPS in Deutschland.",
-      "lead": "Betreiben Sie MT4, MT5 und Ihre Expert Advisors rund um die Uhr auf einem Windows-Server in einem deutschen Rechenzentrum – mit vCPU und RAM nur für Sie.",
+      "lead": "Betreiben Sie MT4, MT5 und Ihre Expert Advisors rund um die Uhr auf einem Windows-Server in einem deutschen Rechenzentrum, auf schnellen 3,6-GHz-Prozessoren.",
       "cta": "Kostenlos testen",
       "plansLink": "Pakete ansehen",
       "pointsTitle": "Warum ein Server in Deutschland?",
@@ -295,8 +295,8 @@
           "d": "Ein zentraler Standort mit kurzen Wegen zu vielen Broker-Servern in Europa. Steht der Handelsserver Ihres Brokers in London oder New York? Dann wählen Sie diesen Standort."
         },
         {
-          "t": "Nicht geteilt",
-          "d": "Ihre vCPU und Ihr RAM gehören nur Ihnen. Keine Nachbarn, die Ihre EAs ausbremsen."
+          "t": "Nie überfüllt",
+          "d": "Wir haben für jede Maschine eine feste Grenze und behalten die Auslastung im Blick, damit Ihre EAs Platz haben."
         },
         {
           "t": "Sicherer Zugang",
@@ -395,7 +395,7 @@
         {
           "h": "Was wir anbieten",
           "p": [
-            "FXVDS ist eine Marke der T.art UG (haftungsbeschränkt). Wir stellen virtuelle dedizierte Server für Trading-Software bereit. Wir erbringen keine Finanzdienstleistungen, keine Anlageberatung und keine Brokerdienste."
+            "FXVDS ist eine Marke der T.art UG (haftungsbeschränkt). Wir stellen virtuelle Server für Trading-Software bereit. Wir erbringen keine Finanzdienstleistungen, keine Anlageberatung und keine Brokerdienste."
           ]
         },
         {
@@ -424,7 +424,8 @@
         {
           "h": "2. Unsere Leistung",
           "p": [
-            "Wir stellen einen virtuellen dedizierten Server (VDS) mit den vCPU, dem RAM und dem Speicher des gewählten Pakets bereit, nur für Sie reserviert, am gewählten Standort (Deutschland, New York oder London). Auf dem Server läuft Windows Server 2022 oder 2025, wie beim Bestellen gewählt. Sie verbinden sich über ein verschlüsseltes VPN; direktes Remotedesktop mit eigener IP ist als Zusatzoption buchbar.",
+            "Wir stellen einen virtuellen Server (VDS) mit den vCPU, dem RAM und dem Speicher des gewählten Pakets am gewählten Standort bereit (Deutschland, New York oder London). Auf dem Server läuft Windows Server 2022 oder 2025, wie beim Bestellen gewählt. Sie verbinden sich über ein verschlüsseltes VPN; direktes Remotedesktop mit eigener IP ist als Zusatzoption buchbar.",
+            "Die Prozessoren einer Maschine werden mit anderen Kunden geteilt. Wir vergeben höchstens 2 vCPU pro Prozessor-Thread. Ist eine Maschine voll belegt, kann der nutzbare RAM bei Paketen ab 8 GB zeitweise etwas geringer sein: mindestens 7 von 8 GB, 14 von 16 GB oder 28 von 32 GB.",
             "Zusatzoptionen (direktes RDP ohne VPN, tägliche Backups, zusätzlicher Speicher) sind Teil Ihres Abos und werden monatlich mit abgerechnet.",
             "Wir stellen ausschließlich Infrastruktur bereit. Wir geben keine Trading- oder Anlageberatung und garantieren keine Handelsergebnisse."
           ]
