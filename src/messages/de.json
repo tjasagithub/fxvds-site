@@ -612,7 +612,7 @@
           "h": "5. Kontakt per E-Mail oder Telegram",
           "p": [
             "Wenn Sie uns schreiben, verarbeiten wir Ihre Nachricht und Kontaktdaten, um Ihnen zu antworten (Art. 6 Abs. 1 lit. b oder f DSGVO). Telegram wird von Telegram Messenger Inc. betrieben; für Nachrichten dort gilt dessen eigene Datenschutzerklärung.",
-            "Für Entwürfe unserer Antworten und um einige einfache, allgemeine Fragen auf Telegram automatisch zu beantworten, nutzen wir den KI-Assistenten Claude (Anthropic Ireland, Limited). Dafür wird Ihre Nachricht an Anthropic übermittelt. Bei automatischen Antworten steht dabei, dass sie von einer KI kommen. Jede andere Antwort wird vor dem Versand von einem Menschen geprüft. Nachrichten aus Telegram werden dafür bis zu 48 Stunden bei unserem Hosting-Anbieter Netlify, Inc. (USA) gespeichert und dann gelöscht."
+            "Für Entwürfe unserer Antworten nutzen wir den KI-Assistenten Claude (Anthropic Ireland, Limited). Dafür wird Ihre Nachricht an Anthropic übermittelt. Jede Antwort wird vor dem Versand von einem Menschen geprüft. Nachrichten aus Telegram werden dafür bis zu 48 Stunden bei unserem Hosting-Anbieter Netlify, Inc. (USA) gespeichert und dann gelöscht."
           ]
         },
         {
