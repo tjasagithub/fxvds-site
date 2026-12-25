@@ -218,6 +218,10 @@
         "a": "Nach 7 Tagen läuft das Paket monatlich zu seinem Preis weiter, sofern Sie nicht vorher kündigen. Sie können jederzeit kündigen."
       },
       {
+        "q": "Was passiert mit meinem Server, wenn mein Abo endet?",
+        "a": "Wenn Ihr Abo endet, schalten wir Ihren Server aus und behalten ihn noch 14 Tage. Etwa 3 Tage vor Ablauf dieser Zeit erinnern wir Sie per E-Mail. Danach löschen wir den Server. Eine Sicherungskopie behalten wir noch 2 Monate, falls Sie zurückkommen, und löschen sie dann endgültig. Auf Ihren Wunsch löschen wir alles früher."
+      },
+      {
         "q": "Kann ich einen Server länger testen?",
         "a": "Ja. Wenn wir ein neues Rechenzentrum eröffnen, können die ersten Kunden dort ihren Server als Testpilot 3 Monate kostenlos testen, im Gegenzug für ein kurzes Feedback. Schreiben Sie uns, dann setzen wir Sie auf die Liste."
       },
@@ -473,7 +477,8 @@
         {
           "h": "10. Daten und Backups",
           "p": [
-            "Für die Sicherung Ihrer Daten sind Sie selbst verantwortlich. Haben Sie tägliche Backups gebucht, speichern wir täglich Kopien Ihres Servers; wir empfehlen trotzdem, wichtige Daten zusätzlich selbst zu sichern."
+            "Für die Sicherung Ihrer Daten sind Sie selbst verantwortlich. Haben Sie tägliche Backups gebucht, speichern wir täglich Kopien Ihres Servers; wir empfehlen trotzdem, wichtige Daten zusätzlich selbst zu sichern.",
+            "Wenn Ihr Abo endet, schalten wir Ihren Server aus und behalten ihn noch 14 Tage. Etwa 3 Tage vor Ablauf dieser Zeit erinnern wir Sie per E-Mail. Danach löschen wir den Server. Eine Sicherungskopie behalten wir noch 2 Monate, falls Sie zurückkommen, und löschen sie dann endgültig. Auf Ihren Wunsch löschen wir alles früher."
           ]
         },
         {
@@ -618,7 +623,7 @@
         {
           "h": "6. Speicherdauer",
           "p": [
-            "Wir löschen personenbezogene Daten, sobald sie für den Zweck nicht mehr nötig sind. Rechnungen und andere Unterlagen, die wir nach Steuer- und Handelsrecht aufbewahren müssen (§ 147 AO, § 257 HGB), bewahren wir bis zu 10 Jahre auf."
+            "Wir löschen personenbezogene Daten, sobald sie für den Zweck nicht mehr nötig sind. Rechnungen und andere Unterlagen, die wir nach Steuer- und Handelsrecht aufbewahren müssen (§ 147 AO, § 257 HGB), bewahren wir bis zu 10 Jahre auf. Endet Ihr Abo, löschen wir Ihren Server nach 14 Tagen und unsere Sicherungskopie davon nach weiteren 2 Monaten, auf Ihren Wunsch auch früher."
           ]
         },
         {

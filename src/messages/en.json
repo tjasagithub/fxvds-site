@@ -218,6 +218,10 @@
         "a": "After 7 days the plan continues monthly at its price, unless you cancel before. You can cancel anytime."
       },
       {
+        "q": "What happens to my server when my subscription ends?",
+        "a": "When your subscription ends, we switch your server off and keep it for 14 more days. About 3 days before this time is over, we remind you by email. Then we delete the server. We keep a backup copy for 2 more months in case you come back, and then delete it for good. If you ask us, we delete everything earlier."
+      },
+      {
         "q": "Can I test a server for longer?",
         "a": "Yes. When we open a new data centre, the first clients there can test their server free for 3 months as test pilots, in return for short feedback. Write to us and we put you on the list."
       },
@@ -473,7 +477,8 @@
         {
           "h": "10. Data and backups",
           "p": [
-            "You are responsible for backing up your data. If you have booked daily backups, we keep daily copies of your server; we nevertheless recommend keeping your own copies of important data."
+            "You are responsible for backing up your data. If you have booked daily backups, we keep daily copies of your server; we nevertheless recommend keeping your own copies of important data.",
+            "When your subscription ends, we switch your server off and keep it for 14 more days. About 3 days before this time is over, we remind you by email. Then we delete the server. We keep a backup copy for 2 more months in case you come back, and then delete it for good. If you ask us, we delete everything earlier."
           ]
         },
         {
@@ -618,7 +623,7 @@
         {
           "h": "6. How long we keep data",
           "p": [
-            "We delete personal data when it is no longer needed for the purpose. Invoices and other records that we must keep under tax and commercial law (§ 147 AO, § 257 HGB) are kept for up to 10 years."
+            "We delete personal data when it is no longer needed for the purpose. Invoices and other records that we must keep under tax and commercial law (§ 147 AO, § 257 HGB) are kept for up to 10 years. When your subscription ends, we delete your server after 14 days and our backup copy of it after 2 more months, or earlier if you ask us."
           ]
         },
         {
