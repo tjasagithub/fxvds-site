@@ -93,6 +93,7 @@
     "included": [
       "100% reserved vCPU and RAM",
       "Fast CPU for scalping and fast EAs: 3.6–3.7 GHz base clock, boost above 4 GHz",
+      "Your own control panel: start and restart your server yourself",
       "Encrypted VPN access",
       "Firewall in front of every server",
       "Fixed IP address",
@@ -559,7 +560,7 @@
           "h": "7. Term, cancellation, plan changes",
           "p": [
             "The subscription runs month by month. You can cancel at any time with effect at the end of the current billing month: with the \"Cancel contract\" button on our website, in your billing portal or by email to info@fxvds.com. There is no refund for the rest of a month that has started.",
-            "You can upgrade to a bigger plan at any time; write to us. A move to a smaller plan is possible on request.",
+            "You can upgrade to a bigger plan at any time, in your control panel or by writing to us. A move to a smaller plan is possible on request.",
             "Both sides may terminate for good cause without notice."
           ]
         },
