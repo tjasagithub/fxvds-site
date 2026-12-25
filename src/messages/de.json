@@ -274,6 +274,114 @@
       "Ihr FXVDS-Team"
     ]
   },
+  "win": {
+    "metaTitle": "Trading-Server gewinnen, ein Jahr kostenlos – FXVDS",
+    "metaDescription": "Tragen Sie bis zum {last} Namen und E-Mail-Adresse ein. Am {draw} losen wir einen Gewinner aus.",
+    "eyebrow": "Kostenlos mitmachen · bis {last}",
+    "title1": "Trading-Server gewinnen.",
+    "title2": "Ein Jahr kostenlos.",
+    "text": "Einer von Ihnen bekommt unseren {prize}: Ihr eigener Windows-Server für MT4 und MT5, der Tag und Nacht läuft. Im Wert von {worth}.",
+    "name": "Ihr Name",
+    "email": "Ihre E-Mail-Adresse",
+    "button": "Jetzt mitmachen",
+    "sending": "Wird gesendet…",
+    "successTitle": "Sie sind dabei. Viel Glück!",
+    "success": "Wir haben Ihnen eine kurze Bestätigung geschickt. Am {draw} losen wir den Gewinner aus.",
+    "error": "Das hat nicht geklappt. Bitte prüfen Sie Name und E-Mail-Adresse und versuchen Sie es erneut.",
+    "closedTitle": "Diese Verlosung ist beendet.",
+    "closed": "Danke an alle, die mitgemacht haben. Der Gewinner bekommt eine E-Mail von uns.",
+    "fine": "Kein Kauf, kein Newsletter. Ab 18. Eine Teilnahme pro Person.",
+    "termsLink": "Teilnahmebedingungen",
+    "privacyLink": "Datenschutz",
+    "chipTop": "1 JAHR GRATIS",
+    "chipName": "{prize}",
+    "chipSub": "{cores} vCPU · {ram} GB RAM",
+    "steps": {
+      "title": "So funktioniert es.",
+      "items": [
+        {
+          "n": "1",
+          "t": "Eintragen.",
+          "d": "Tragen Sie bis zum {last} Ihren Namen und Ihre E-Mail-Adresse ein."
+        },
+        {
+          "n": "2",
+          "t": "Wir losen aus.",
+          "d": "Am {draw} ziehen wir einen Gewinner per Zufall."
+        },
+        {
+          "n": "3",
+          "t": "Sie traden.",
+          "d": "Der Gewinner bekommt eine E-Mail von uns, wählt einen Standort und nutzt den Server ein Jahr kostenlos."
+        }
+      ]
+    },
+    "tryTitle": "Sie möchten nicht warten?",
+    "tryText": "Testen Sie jeden FXVDS-Server 7 Tage kostenlos.",
+    "tryLink": "Pakete ansehen ›",
+    "rules": {
+      "title": "Teilnahmebedingungen",
+      "blocks": [
+        {
+          "h": "Veranstalter",
+          "p": [
+            "T.art UG (haftungsbeschränkt), Obentrautstraße 45, 10963 Berlin (FXVDS). Kontakt: info@fxvds.com. Personen oder Kanäle, die diese Seite teilen, sind nicht Veranstalter. Die Verlosung steht in keiner Verbindung zu Telegram."
+          ]
+        },
+        {
+          "h": "Zeitraum",
+          "p": [
+            "Sie können bis zum {last} 2027, 23:59 Uhr (Berliner Zeit) teilnehmen. Spätere Teilnahmen zählen nicht."
+          ]
+        },
+        {
+          "h": "Teilnahme",
+          "p": [
+            "Teilnehmen kann jede Person ab 18 Jahren. Pro Person zählt eine Teilnahme; mehrfaches Eintragen erhöht die Chance nicht. Die Teilnahme ist kostenlos und hängt weder von einem Kauf noch von einer Newsletter-Anmeldung ab."
+          ]
+        },
+        {
+          "h": "Gewinn",
+          "p": [
+            "Ein {prizeDash}-Server ({cores} vCPU, {ram} GB RAM, {disk} GB NVMe) für 12 Monate kostenlos, an einem Standort nach Wahl (Deutschland, New York oder London). Die 12 Monate beginnen an dem Tag, an dem der Gewinner die Zugangsdaten bekommt. Für den Server gelten unsere AGB. Eine Barauszahlung oder ein Umtausch ist nicht möglich. Nach den 12 Monaten endet der Server automatisch, außer der Gewinner möchte ihn zum normalen Preis behalten."
+          ]
+        },
+        {
+          "h": "Auslosung und Benachrichtigung",
+          "p": [
+            "Am {draw} 2027 losen wir unter allen gültigen Teilnahmen einen Gewinner aus und benachrichtigen ihn per E-Mail. Meldet sich der Gewinner nicht innerhalb von 14 Tagen, losen wir neu aus.",
+            "Wir geben den Gewinner nur mit Vornamen bekannt, in dem Kanal oder der Gruppe, in der diese Seite geteilt wurde."
+          ]
+        },
+        {
+          "h": "Ihre Daten",
+          "p": [
+            "Wir nutzen Ihren Namen und Ihre E-Mail-Adresse nur, um diese Verlosung durchzuführen, Ihnen eine kurze Bestätigung zu senden und den Gewinner zu benachrichtigen und bekannt zu geben (Art. 6 Abs. 1 lit. b DSGVO). Ihre Teilnahme wird an unser Postfach bei Zoho (EU) gesendet. Ihre E-Mail-Adresse geben wir nicht an die Personen weiter, die diese Seite geteilt haben. Alle Teilnahmen löschen wir bis zum {delete}, außer den Daten des Gewinners, die wir für den Gewinn brauchen. Ihre Rechte und unsere Kontaktdaten stehen in unserer Datenschutzerklärung."
+          ]
+        },
+        {
+          "h": "Sonstiges",
+          "p": [
+            "Wir können die Verlosung vorzeitig beenden oder ändern, wenn sie aus technischen oder rechtlichen Gründen nicht ordnungsgemäß durchgeführt werden kann."
+          ]
+        }
+      ]
+    },
+    "mailSubject": "Sie sind dabei: FXVDS-Server gewinnen",
+    "mailBody": [
+      "Hallo,",
+      "",
+      "Sie sind bei der Verlosung dabei: ein Jahr unser {prizeDash}-Server, kostenlos.",
+      "",
+      "Am {draw} 2027 losen wir einen Gewinner aus und benachrichtigen ihn per E-Mail.",
+      "Teilnahmebedingungen: https://fxvds.com/de/win#rules",
+      "",
+      "Sie haben sich nicht eingetragen? Dann antworten Sie einfach auf diese E-Mail, und wir löschen Ihre Teilnahme.",
+      "",
+      "Viel Glück,",
+      "Ihr FXVDS-Team"
+    ]
+  },
   "seo": {
     "germany": {
       "slug": "forex-vps-deutschland",

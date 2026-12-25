@@ -274,6 +274,114 @@
       "The FXVDS Team"
     ]
   },
+  "win": {
+    "metaTitle": "Win a trading server, free for one year – FXVDS",
+    "metaDescription": "Enter your name and email by {last}. We draw one winner on {draw}.",
+    "eyebrow": "Free to enter · until {last}",
+    "title1": "Win a trading server.",
+    "title2": "Free for a year.",
+    "text": "One of you gets our {prize}: your own Windows server for MT4 and MT5, running day and night. Worth {worth}.",
+    "name": "Your name",
+    "email": "Your email",
+    "button": "Join the draw",
+    "sending": "Sending…",
+    "successTitle": "You're in. Good luck!",
+    "success": "We've sent you a short confirmation. We draw the winner on {draw}.",
+    "error": "That didn't work. Please check your name and email and try again.",
+    "closedTitle": "This draw is closed.",
+    "closed": "Thank you to everyone who took part. The winner gets an email from us.",
+    "fine": "No purchase, no newsletter. 18+. One entry per person.",
+    "termsLink": "Rules",
+    "privacyLink": "Privacy",
+    "chipTop": "1 YEAR FREE",
+    "chipName": "{prize}",
+    "chipSub": "{cores} vCPU · {ram} GB RAM",
+    "steps": {
+      "title": "How it works.",
+      "items": [
+        {
+          "n": "1",
+          "t": "Sign up.",
+          "d": "Enter your name and your email by {last}."
+        },
+        {
+          "n": "2",
+          "t": "We draw.",
+          "d": "On {draw} we pick one winner at random."
+        },
+        {
+          "n": "3",
+          "t": "You trade.",
+          "d": "The winner gets an email from us, picks a location and gets the server free for one year."
+        }
+      ]
+    },
+    "tryTitle": "Don't want to wait?",
+    "tryText": "Try any FXVDS server free for 7 days.",
+    "tryLink": "See plans ›",
+    "rules": {
+      "title": "Rules of the draw",
+      "blocks": [
+        {
+          "h": "Organizer",
+          "p": [
+            "T.art UG (haftungsbeschränkt), Obentrautstraße 45, 10963 Berlin, Germany (FXVDS). Contact: info@fxvds.com. People or channels that share this page are not the organizer. The draw is not connected to Telegram."
+          ]
+        },
+        {
+          "h": "Period",
+          "p": [
+            "You can enter until {last} 2027, 23:59 (Berlin time). Entries after that do not count."
+          ]
+        },
+        {
+          "h": "Who can take part",
+          "p": [
+            "Anyone aged 18 or over. One entry per person; entering several times does not raise the chance. Taking part is free and does not depend on buying anything or on signing up for a newsletter."
+          ]
+        },
+        {
+          "h": "Prize",
+          "p": [
+            "One {prize} server ({cores} vCPU, {ram} GB RAM, {disk} GB NVMe) free of charge for 12 months, at a location of the winner's choice (Germany, New York or London). The 12 months start on the day the winner gets the login. Our terms of service apply to the server. The prize cannot be paid out in cash or exchanged. After the 12 months the server ends automatically, unless the winner tells us they want to keep it at the normal price."
+          ]
+        },
+        {
+          "h": "Draw and notification",
+          "p": [
+            "On {draw} 2027 we draw one winner at random from all valid entries and tell them by email. If the winner does not reply within 14 days, we draw a new winner.",
+            "We announce the winner by first name only, in the channel or group where this page was shared."
+          ]
+        },
+        {
+          "h": "Your data",
+          "p": [
+            "We use your name and email address only to run this draw, to send you a short confirmation and to contact and announce the winner (Art. 6 (1) (b) GDPR). Your entry is sent to our mailbox at Zoho (EU). We do not pass your email address on to the people who shared this page. We delete all entries by {delete}, except the winner's details, which we need to provide the prize. Your rights and our contact details are in our privacy policy."
+          ]
+        },
+        {
+          "h": "Other",
+          "p": [
+            "We may end or change the draw early if it cannot be run properly for technical or legal reasons."
+          ]
+        }
+      ]
+    },
+    "mailSubject": "You're in: win a free FXVDS server",
+    "mailBody": [
+      "Hi,",
+      "",
+      "you're in the draw for one year of our {prize} server, free.",
+      "",
+      "We draw one winner on {draw} 2027 and tell them by email.",
+      "Rules of the draw: https://fxvds.com/en/win#rules",
+      "",
+      "You didn't sign up? Then just reply to this email and we delete your entry.",
+      "",
+      "Good luck,",
+      "The FXVDS Team"
+    ]
+  },
   "seo": {
     "germany": {
       "slug": "forex-vps-germany",
