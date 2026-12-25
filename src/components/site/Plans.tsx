@@ -3,16 +3,16 @@
 import { useEffect, useState } from 'react';
 import type { Dictionary } from '@/lib/dictionary';
 import { checkoutUrl, locations, plans, type LocationId } from '@/lib/plans';
-import { pilotOpen } from '@/lib/giveaway';
+import { friendBoxOpen } from '@/lib/giveaway';
 
 const eur = (n: number, lang: string) => (lang === 'de' ? `${n} €` : `€${n}`);
 const mail = (subject: string) => `mailto:info@fxvds.com?subject=${encodeURIComponent(subject)}`;
 
 export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: string }) {
   const [loc, setLoc] = useState<LocationId>('germany');
-  // The test-pilot box returns once the winter giveaway is over (6 Jan 2027), so the two offers never show together.
-  const [pilotOn, setPilotOn] = useState(false);
-  useEffect(() => setPilotOn(pilotOpen()), []);
+  // The bring-a-friend box shows once the winter giveaway is over (6 Jan 2027), so the two offers never show together.
+  const [friendOn, setFriendOn] = useState(false);
+  useEffect(() => setFriendOn(friendBoxOpen()), []);
   const surcharge = locations.find((l) => l.id === loc)?.surcharge ?? 0;
   const locName = d.locations[loc];
 
@@ -109,7 +109,7 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
         </ul>
       </div>
 
-      <div className={`mx-auto mt-5 grid max-w-[1080px] grid-cols-1 gap-5 ${pilotOn ? 'md:grid-cols-2' : ''}`}>
+      <div className={`mx-auto mt-5 grid max-w-[1080px] grid-cols-1 gap-5 ${friendOn ? 'md:grid-cols-2' : ''}`}>
         <div className="flex flex-col justify-between gap-6 rounded-[22px] bg-white p-7 md:p-8">
           <div>
             <div className="text-[22px] font-extrabold tracking-[-0.03em]">{d.customTitle}</div>
@@ -119,16 +119,15 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
             {d.customLink}
           </a>
         </div>
-        {pilotOn && (
+        {friendOn && (
           <div className="flex flex-col justify-between gap-6 rounded-[22px] bg-ink p-7 text-white md:p-8">
             <div>
-              <div className="text-[12px] font-semibold uppercase tracking-[0.04em] text-[#A1A1A6]">{d.pilotEyebrow}</div>
-              <div className="mt-[6px] text-[22px] font-extrabold tracking-[-0.03em]">{d.pilotTitle}</div>
-              <p className="mt-[10px] text-[17px] leading-[1.5] text-[#C7CCD6]">{d.pilotText}</p>
-              <p className="mt-2 text-[13px] leading-[1.5] text-[#8E95A3]">{d.pilotNote}</p>
+              <div className="text-[12px] font-semibold uppercase tracking-[0.04em] text-[#A1A1A6]">{d.friendEyebrow}</div>
+              <div className="mt-[6px] text-[22px] font-extrabold tracking-[-0.03em]">{d.friendTitle}</div>
+              <p className="mt-[10px] text-[17px] leading-[1.5] text-[#C7CCD6]">{d.friendText}</p>
             </div>
-            <a href={mail(d.pilotSubject)} className="text-[17px] text-emerald-mint">
-              {d.pilotLink}
+            <a href={mail(d.friendSubject)} className="text-[17px] text-emerald-mint">
+              {d.friendLink}
             </a>
           </div>
         )}

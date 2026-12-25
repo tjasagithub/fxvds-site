@@ -103,12 +103,11 @@
     "customText": "Mehr als 16 vCPU oder 32 GB, mehr Speicher oder eine andere Windows-Version? Wir bauen ihn für Sie.",
     "customLink": "Preis anfragen ›",
     "customSubject": "Individueller Server",
-    "pilotEyebrow": "Neue Standorte",
-    "pilotTitle": "Werden Sie Testpilot.",
-    "pilotText": "Wenn wir ein neues Rechenzentrum eröffnen, bekommen die ersten Kunden dort ihren Server 3 Monate kostenlos.",
-    "pilotNote": "Nach 3 Monaten läuft das Paket zum normalen Preis weiter, sofern Sie nicht kündigen. Zum Schluss schicken wir Ihnen eine kurze Umfrage zu Ihren Erfahrungen.",
-    "pilotLink": "Auf die Testpilot-Liste ›",
-    "pilotSubject": "Testpilot",
+    "friendEyebrow": "Für unsere Kunden",
+    "friendTitle": "Freunde mitbringen.",
+    "friendText": "Kennen Sie noch einen Trader? Empfehlen Sie ihm FXVDS, und Sie beide bekommen 1 Monat gratis.",
+    "friendLink": "Schreiben Sie uns ›",
+    "friendSubject": "Freund empfehlen",
     "addons": "Beim Bestellen wählbar: Direktes RDP (ohne VPN) +10 € · Tägliche Backups +10 € · Zusätzlicher Speicher +10 € je 100 GB (bis +200 GB) · Krypto-Zahlung auf Anfrage",
     "cheaper": "Dedizierte Ressourcen günstiger gefunden?",
     "cheaperLink": "Schreiben Sie uns für ein Angebot ›",
@@ -223,10 +222,6 @@
       {
         "q": "Was passiert mit meinem Server, wenn mein Abo endet?",
         "a": "Wenn Ihr Abo endet, schalten wir Ihren Server aus und behalten ihn noch 14 Tage. Etwa 3 Tage vor Ablauf dieser Zeit erinnern wir Sie per E-Mail. Danach löschen wir den Server. Eine Sicherungskopie behalten wir noch 2 Monate, falls Sie zurückkommen, und löschen sie dann endgültig. Auf Ihren Wunsch löschen wir alles früher."
-      },
-      {
-        "q": "Kann ich einen Server länger testen?",
-        "a": "Ja. Wenn wir ein neues Rechenzentrum eröffnen, können die ersten Kunden dort ihren Server als Testpilot 3 Monate kostenlos testen, im Gegenzug für ein kurzes Feedback. Schreiben Sie uns, dann setzen wir Sie auf die Liste."
       },
       {
         "q": "Gibt es ein Empfehlungsangebot?",

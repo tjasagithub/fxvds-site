@@ -3,8 +3,8 @@ export const GIVEAWAY_END = Date.parse('2027-01-06T00:00:00+01:00');
 /** true = bar, form, terms and entries are shown; false = everything about it is hidden. */
 export const GIVEAWAY_ON: boolean = true;
 export const giveawayOpen = (now = Date.now()) => GIVEAWAY_ON && now < GIVEAWAY_END;
-/** The test-pilot box comes back when the giveaway is over. */
-export const pilotOpen = (now = Date.now()) => now >= GIVEAWAY_END;
+/** The bring-a-friend box under the plans shows when the giveaway is over (it replaced the test-pilot box; Tjasa, 25 Dec 2026). */
+export const friendBoxOpen = (now = Date.now()) => now >= GIVEAWAY_END;
 
 /** Same giveaway, seasonal name: Christmas until 26 Dec, New Year 27 Dec – 2 Jan, then winter. */
 export type Season = 'christmas' | 'newyear' | 'winter';
