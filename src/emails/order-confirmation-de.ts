@@ -61,6 +61,7 @@ export const orderConfirmationHtmlDe = `<!DOCTYPE html>
         <td valign="top" style="padding-bottom:18px;">
           <div style="font-size:15px; font-weight:bold; color:#0B0E14;">Sie erhalten Ihre Zugangsdaten</div>
           <div style="font-size:14px; line-height:1.7; color:#4A5364; padding-top:4px;">Innerhalb von 48 Stunden erhalten Sie per E-Mail alles, was Sie zum Verbinden brauchen, mit einer kurzen Schritt-für-Schritt-Anleitung. Das dauert etwa fünf Minuten.</div>
+          <div style="font-size:14px; line-height:1.7; color:#4A5364; padding-top:4px;">Sie erhalten eine zweite E-Mail von uns, um Ihr Passwort für das Kundenpanel festzulegen. Ihr Login ist die E-Mail-Adresse, mit der Sie bestellt haben.</div>
         </td>
       </tr>
       <tr>

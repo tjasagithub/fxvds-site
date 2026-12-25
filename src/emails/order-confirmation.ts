@@ -68,6 +68,7 @@ export const orderConfirmationHtml = `<!DOCTYPE html>
         <td valign="top" style="padding-bottom:18px;">
           <div style="font-size:15px; font-weight:bold; color:#0B0E14;">You get your access details</div>
           <div style="font-size:14px; line-height:1.7; color:#4A5364; padding-top:4px;">Within 48 hours we email you everything you need to connect, with a short step-by-step guide. It takes about five minutes.</div>
+          <div style="font-size:14px; line-height:1.7; color:#4A5364; padding-top:4px;">You will get a second email from us to set your password for the control panel. Your login is the email you ordered with.</div>
         </td>
       </tr>
       <tr>
