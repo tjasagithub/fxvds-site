@@ -41,7 +41,6 @@ export const orderConfirmationHtml = `<!DOCTYPE html>
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:14px; line-height:1.6;">
           <tr><td style="color:#8A93A3; width:110px; padding:3px 0;">Server</td><td style="color:#0B0E14; font-weight:bold; padding:3px 0;">{plan} · {location}</td></tr>
           <tr><td style="color:#8A93A3; padding:3px 0;">Add-ons</td><td style="color:#0B0E14; padding:3px 0;">{addons}</td></tr>
-          <tr><td style="color:#8A93A3; padding:3px 0;">Ready</td><td style="color:#0B0E14; padding:3px 0;">within 48 hours</td></tr>
         </table>
       </td></tr>
     </table>
@@ -67,7 +66,7 @@ export const orderConfirmationHtml = `<!DOCTYPE html>
         </td>
         <td valign="top" style="padding-bottom:18px;">
           <div style="font-size:15px; font-weight:bold; color:#0B0E14;">You get your access details</div>
-          <div style="font-size:14px; line-height:1.7; color:#4A5364; padding-top:4px;">Within 48 hours we email you everything you need to connect, with a short step-by-step guide. It takes about five minutes.</div>
+          <div style="font-size:14px; line-height:1.7; color:#4A5364; padding-top:4px;">We email you as soon as your server is ready, within 48 hours at the latest. You get everything you need to connect, with a short step-by-step guide.</div>
           <div style="font-size:14px; line-height:1.7; color:#4A5364; padding-top:4px;">You will get a second email from us to set your password for the control panel. Your login is the email you ordered with.</div>
         </td>
       </tr>

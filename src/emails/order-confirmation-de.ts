@@ -34,7 +34,6 @@ export const orderConfirmationHtmlDe = `<!DOCTYPE html>
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:14px; line-height:1.6;">
           <tr><td style="color:#8A93A3; width:110px; padding:3px 0;">Server</td><td style="color:#0B0E14; font-weight:bold; padding:3px 0;">{plan} · {location}</td></tr>
           <tr><td style="color:#8A93A3; padding:3px 0;">Zusätze</td><td style="color:#0B0E14; padding:3px 0;">{addons}</td></tr>
-          <tr><td style="color:#8A93A3; padding:3px 0;">Bereit</td><td style="color:#0B0E14; padding:3px 0;">innerhalb von 48 Stunden</td></tr>
         </table>
       </td></tr>
     </table>
@@ -60,7 +59,7 @@ export const orderConfirmationHtmlDe = `<!DOCTYPE html>
         </td>
         <td valign="top" style="padding-bottom:18px;">
           <div style="font-size:15px; font-weight:bold; color:#0B0E14;">Sie erhalten Ihre Zugangsdaten</div>
-          <div style="font-size:14px; line-height:1.7; color:#4A5364; padding-top:4px;">Innerhalb von 48 Stunden erhalten Sie per E-Mail alles, was Sie zum Verbinden brauchen, mit einer kurzen Schritt-für-Schritt-Anleitung. Das dauert etwa fünf Minuten.</div>
+          <div style="font-size:14px; line-height:1.7; color:#4A5364; padding-top:4px;">Sobald Ihr Server bereit ist, spätestens nach 48 Stunden, erhalten Sie eine E-Mail mit allem, was Sie zum Verbinden brauchen, und einer kurzen Schritt-für-Schritt-Anleitung.</div>
           <div style="font-size:14px; line-height:1.7; color:#4A5364; padding-top:4px;">Sie erhalten eine zweite E-Mail von uns, um Ihr Passwort für das Kundenpanel festzulegen. Ihr Login ist die E-Mail-Adresse, mit der Sie bestellt haben.</div>
         </td>
       </tr>
