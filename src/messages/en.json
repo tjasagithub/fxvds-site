@@ -612,7 +612,7 @@
           "h": "5. Contact by email or Telegram",
           "p": [
             "If you write to us, we process your message and contact details to answer you (Art. 6 (1) (b) or (f) GDPR). Telegram is operated by Telegram Messenger Inc.; its own privacy policy applies to messages sent there.",
-            "We use the AI assistant Claude (Anthropic Ireland, Limited) to prepare drafts of our replies. Your message is sent to Anthropic for this. A person on our team checks every reply before it is sent. Messages from Telegram are kept for up to 48 hours by our hosting provider Netlify, Inc. (USA) for this purpose and then deleted."
+            "We use the AI assistant Claude (Anthropic Ireland, Limited) to prepare drafts of our replies and to answer a few simple, general questions on Telegram automatically. Your message is sent to Anthropic for this. Automatic answers say that they come from an AI. A person on our team checks every other reply before it is sent. Messages from Telegram are kept for up to 48 hours by our hosting provider Netlify, Inc. (USA) for this purpose and then deleted."
           ]
         },
         {
