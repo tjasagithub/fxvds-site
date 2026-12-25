@@ -198,7 +198,7 @@
       },
       {
         "q": "Which server size do I need?",
-        "a": "It depends on your EAs and how many terminals you run. The easiest way to find out: try FXVDS 2, 4 or 8 free for 7 days. Need more power later? You can upgrade anytime."
+        "a": "It depends on your EAs and how many terminals you run. The easiest way to find out: try FXVDS 2, 4 or 8 free for 7 days. Need more power later? After your first payment you can upgrade anytime."
       },
       {
         "q": "Which location should I choose?",
@@ -539,7 +539,7 @@
         {
           "h": "4. Setup",
           "p": [
-            "We set up your server individually. It is usually ready within 48 hours after your order. We send your access details by email."
+            "We set up your server individually. It is usually ready within 48 hours after your order. We email you as soon as it is ready. You find your access details in your control panel."
           ]
         },
         {
@@ -560,7 +560,7 @@
           "h": "7. Term, cancellation, plan changes",
           "p": [
             "The subscription runs month by month. You can cancel at any time with effect at the end of the current billing month: with the \"Cancel contract\" button on our website, in your billing portal or by email to info@fxvds.com. There is no refund for the rest of a month that has started.",
-            "You can upgrade to a bigger plan at any time, in your control panel or by writing to us. A move to a smaller plan is possible on request.",
+            "After your first payment you can upgrade to a bigger plan at any time, in your control panel or by writing to us. A move to a smaller plan is possible on request.",
             "Both sides may terminate for good cause without notice."
           ]
         },
@@ -713,7 +713,8 @@
         {
           "h": "4. Providing your server",
           "p": [
-            "To set up and run your server, we process your name, email address, the access details of your server and the IP addresses used for VPN and Remote Desktop connections (Art. 6 (1) (b) GDPR). What you store on your server is yours. We do not look at it, except at your request or where needed to fix a fault or stop misuse."
+            "To set up and run your server, we process your name, email address, the access details of your server and the IP addresses used for VPN and Remote Desktop connections (Art. 6 (1) (b) GDPR). What you store on your server is yours. We do not look at it, except at your request or where needed to fix a fault or stop misuse.",
+            "You manage your server in our control panel (panel.fxvds.com). For this we store your password (only in unreadable form), your language, your last sign-in, and for every start or restart the time and your IP address (Art. 6 (1) (b) and (f) GDPR). The panel runs on a server of Hetzner Online GmbH in Germany. It only sets cookies that are needed for signing in, security and your language."
           ]
         },
         {
