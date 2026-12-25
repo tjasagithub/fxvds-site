@@ -249,10 +249,10 @@
     },
     "bar": "{name}: win 6 months of our FXVDS 8 server for free.",
     "barLink": "Join now ›",
-    "eyebrow": "{name} · until 6 January",
+    "eyebrow": "{name} · until 3 January",
     "title1": "Win 6 months of FXVDS 8.",
     "title2": "Free.",
-    "text": "Our flagship server: 8 vCPU, 100% yours, 16 GB RAM. Worth €720. Enter your email by 6 January. We draw one winner on 7 January and tell them by email.",
+    "text": "Our flagship server: 8 vCPU, 100% yours, 16 GB RAM. Worth €720. Enter your email by 3 January. We draw one winner on 6 January and tell them by email.",
     "placeholder": "Your email",
     "button": "Join the giveaway",
     "sending": "Sending…",
@@ -267,7 +267,7 @@
       "",
       "thank you for joining the FXVDS giveaway. You're in the draw for 6 months of our FXVDS 8 server, free.",
       "",
-      "We draw one winner on 7 January 2027 and tell them by email.",
+      "We draw one winner on 6 January 2027 and tell them by email.",
       "Terms of participation: https://fxvds.com/en/legal#giveaway",
       "",
       "Good luck,",
@@ -660,7 +660,7 @@
         {
           "h": "Period",
           "p": [
-            "The giveaway runs from 18 December 2026 until 6 January 2027, 23:59 (Berlin time). Entries after that do not count.",
+            "The giveaway runs from 18 December 2026 until 3 January 2027, 23:59 (Berlin time). Entries after that do not count.",
             "The giveaway is shown on our website as Christmas giveaway, New Year giveaway and winter giveaway, depending on the date. It is one single giveaway with one draw."
           ]
         },
@@ -679,7 +679,7 @@
         {
           "h": "Draw and notification",
           "p": [
-            "On 7 January 2027 we draw one winner at random from all valid entries and tell them by email. If the winner does not reply within 14 days, we draw a new winner."
+            "On 6 January 2027 we draw one winner at random from all valid entries and tell them by email. If the winner does not reply within 14 days, we draw a new winner."
           ]
         },
         {

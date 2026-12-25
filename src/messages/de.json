@@ -249,10 +249,10 @@
     },
     "bar": "{name}: Gewinnen Sie 6 Monate unseren FXVDS-8-Server kostenlos.",
     "barLink": "Jetzt mitmachen ›",
-    "eyebrow": "{name} · bis 6. Januar",
+    "eyebrow": "{name} · bis 3. Januar",
     "title1": "Gewinnen Sie 6 Monate FXVDS 8.",
     "title2": "Kostenlos.",
-    "text": "Unser Flaggschiff: 8 vCPU, 100 % Ihre, 16 GB RAM. Im Wert von 720 €. Tragen Sie bis zum 6. Januar Ihre E-Mail-Adresse ein. Am 7. Januar losen wir einen Gewinner aus und benachrichtigen ihn per E-Mail.",
+    "text": "Unser Flaggschiff: 8 vCPU, 100 % Ihre, 16 GB RAM. Im Wert von 720 €. Tragen Sie bis zum 3. Januar Ihre E-Mail-Adresse ein. Am 6. Januar losen wir einen Gewinner aus und benachrichtigen ihn per E-Mail.",
     "placeholder": "Ihre E-Mail-Adresse",
     "button": "Am Gewinnspiel teilnehmen",
     "sending": "Wird gesendet…",
@@ -267,7 +267,7 @@
       "",
       "danke für Ihre Teilnahme am FXVDS-Gewinnspiel. Sie sind bei der Verlosung von 6 Monaten unseres FXVDS-8-Servers dabei – kostenlos.",
       "",
-      "Am 7. Januar 2027 losen wir einen Gewinner aus und benachrichtigen ihn per E-Mail.",
+      "Am 6. Januar 2027 losen wir einen Gewinner aus und benachrichtigen ihn per E-Mail.",
       "Teilnahmebedingungen: https://fxvds.com/de/legal#giveaway",
       "",
       "Viel Glück,",
@@ -660,7 +660,7 @@
         {
           "h": "Zeitraum",
           "p": [
-            "Das Gewinnspiel läuft vom 18. Dezember 2026 bis zum 6. Januar 2027, 23:59 Uhr (Berliner Zeit). Spätere Teilnahmen zählen nicht.",
+            "Das Gewinnspiel läuft vom 18. Dezember 2026 bis zum 3. Januar 2027, 23:59 Uhr (Berliner Zeit). Spätere Teilnahmen zählen nicht.",
             "Das Gewinnspiel erscheint auf unserer Website je nach Datum als Weihnachts-, Neujahrs- oder Wintergewinnspiel. Es ist ein einziges Gewinnspiel mit einer Auslosung."
           ]
         },
@@ -679,7 +679,7 @@
         {
           "h": "Auslosung und Benachrichtigung",
           "p": [
-            "Am 7. Januar 2027 losen wir unter allen gültigen Teilnahmen einen Gewinner aus und benachrichtigen ihn per E-Mail. Meldet sich der Gewinner nicht innerhalb von 14 Tagen, losen wir neu aus."
+            "Am 6. Januar 2027 losen wir unter allen gültigen Teilnahmen einen Gewinner aus und benachrichtigen ihn per E-Mail. Meldet sich der Gewinner nicht innerhalb von 14 Tagen, losen wir neu aus."
           ]
         },
         {
