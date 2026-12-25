@@ -70,7 +70,7 @@
   },
   "plans": {
     "title": "Welcher Server passt zu Ihnen?",
-    "sub": "Unsicher bei der Größe? Testen Sie jedes Paket 7 Tage kostenlos.",
+    "sub": "Unsicher bei der Größe? Testen Sie FXVDS 2, 4 oder 8 sieben Tage kostenlos.",
     "locationLabel": "1. Standort wählen",
     "locations": {
       "germany": "Deutschland",
@@ -87,6 +87,8 @@
     "ram": "RAM",
     "nvme": "NVMe",
     "cta": "Kostenlos testen",
+    "ctaNoTrial": "Jetzt abonnieren",
+    "noTrialNote": "Für diese Größe gibt es keinen kostenlosen Test. Testen Sie zuerst einen kleineren Server kostenlos und wechseln Sie nach der ersten Zahlung, oder abonnieren Sie direkt.",
     "includedTitle": "Bei jedem Server inklusive",
     "included": [
       "100 % reservierte vCPU und RAM",
@@ -95,7 +97,7 @@
       "Firewall vor jedem Server",
       "Feste IP-Adresse",
       "Windows Server 2022 oder 2025 mit MT4/MT5-Autostart",
-      "7 Tage kostenlos, jederzeit kündbar"
+      "Jederzeit kündbar. FXVDS 2, 4 und 8: 7 Tage kostenlos"
     ],
     "customTitle": "Individuell.",
     "customText": "Mehr als 16 vCPU oder 32 GB, mehr Speicher oder eine andere Windows-Version? Wir bauen ihn für Sie.",
@@ -118,7 +120,7 @@
       {
         "n": "1",
         "t": "Paket wählen.",
-        "d": "Wählen Sie Paket und Standort und starten Sie Ihre 7 kostenlosen Tage."
+        "d": "Wählen Sie Paket und Standort. FXVDS 2, 4 und 8 starten mit 7 kostenlosen Tagen."
       },
       {
         "n": "2",
@@ -196,7 +198,7 @@
       },
       {
         "q": "Welche Servergröße brauche ich?",
-        "a": "Das hängt von Ihren EAs und der Zahl Ihrer Terminals ab. Am einfachsten finden Sie es heraus, indem Sie ein Paket 7 Tage kostenlos testen. Später mehr Leistung nötig? Sie können jederzeit upgraden."
+        "a": "Das hängt von Ihren EAs und der Zahl Ihrer Terminals ab. Am einfachsten finden Sie es heraus, indem Sie FXVDS 2, 4 oder 8 sieben Tage kostenlos testen. Später mehr Leistung nötig? Sie können jederzeit upgraden."
       },
       {
         "q": "Welchen Standort soll ich wählen?",
@@ -216,7 +218,7 @@
       },
       {
         "q": "Was passiert nach dem kostenlosen Test?",
-        "a": "Nach 7 Tagen läuft das Paket monatlich zu seinem Preis weiter, sofern Sie nicht vorher kündigen. Sie können jederzeit kündigen."
+        "a": "Nach 7 Tagen läuft das Paket monatlich zu seinem Preis weiter, sofern Sie nicht vorher kündigen. Sie können jederzeit kündigen. FXVDS 16 hat keinen kostenlosen Test und ist ab dem ersten Tag kostenpflichtig."
       },
       {
         "q": "Was passiert mit meinem Server, wenn mein Abo endet?",
@@ -317,7 +319,7 @@
       ]
     },
     "tryTitle": "Sie möchten nicht warten?",
-    "tryText": "Testen Sie jeden FXVDS-Server 7 Tage kostenlos.",
+    "tryText": "Testen Sie FXVDS 2, 4 oder 8 sieben Tage kostenlos.",
     "tryLink": "Pakete ansehen ›",
     "rules": {
       "title": "Teilnahmebedingungen",
@@ -418,7 +420,7 @@
         },
         {
           "q": "Kann ich vorher testen?",
-          "a": "Ja. Jedes Paket ist 7 Tage kostenlos, und Sie können jederzeit vor Ende des Tests kündigen."
+          "a": "Ja. FXVDS 2, 4 und 8 sind 7 Tage kostenlos, und Sie können jederzeit vor Ende des Tests kündigen. Für FXVDS 16 gibt es keinen kostenlosen Test."
         },
         {
           "q": "Was kostet es?",
@@ -440,7 +442,7 @@
   },
   "legal": {
     "title": "Rechtliches",
-    "updated": "Stand: Dezember 2026",
+    "updated": "Stand: 25. Dezember 2026",
     "backHome": "‹ Zurück zu fxvds.com",
     "toc": {
       "imprint": "Impressum",
@@ -547,7 +549,7 @@
         {
           "h": "5. Kostenloser Test",
           "p": [
-            "Neukunden können ein Paket kostenlos testen. Der Testzeitraum dauert mindestens 7 Tage; das genaue Ende wird beim Bestellen angezeigt. Kündigen Sie nicht vor Ende des Testzeitraums, läuft das Abo als kostenpflichtiges Monatsabo zum Preis des gewählten Pakets weiter."
+            "Neukunden können die Pakete FXVDS 2, FXVDS 4 und FXVDS 8 kostenlos testen. Für das Paket FXVDS 16 gibt es keinen kostenlosen Test; es ist ab dem Tag der Bestellung kostenpflichtig. Der Testzeitraum dauert mindestens 7 Tage; das genaue Ende wird beim Bestellen angezeigt. Kündigen Sie nicht vor Ende des Testzeitraums, läuft das Abo als kostenpflichtiges Monatsabo zum Preis des gewählten Pakets weiter."
           ]
         },
         {

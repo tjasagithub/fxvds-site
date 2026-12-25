@@ -70,7 +70,7 @@
   },
   "plans": {
     "title": "Which server is right for you?",
-    "sub": "Not sure which size? Try any plan free for 7 days.",
+    "sub": "Not sure which size? Try FXVDS 2, 4 or 8 free for 7 days.",
     "locationLabel": "1. Choose your location",
     "locations": {
       "germany": "Germany",
@@ -87,6 +87,8 @@
     "ram": "RAM",
     "nvme": "NVMe",
     "cta": "Start free trial",
+    "ctaNoTrial": "Subscribe",
+    "noTrialNote": "No free trial for this size. Try a smaller server free first and upgrade after your first payment, or subscribe directly.",
     "includedTitle": "Included with every server",
     "included": [
       "100% reserved vCPU and RAM",
@@ -95,7 +97,7 @@
       "Firewall in front of every server",
       "Fixed IP address",
       "Windows Server 2022 or 2025 with MT4/MT5 auto-start",
-      "7 days free, cancel anytime"
+      "Cancel anytime. FXVDS 2, 4 and 8: 7 days free"
     ],
     "customTitle": "Custom.",
     "customText": "Need more than 16 vCPU or 32 GB, more storage or another Windows version? We build it for you.",
@@ -118,7 +120,7 @@
       {
         "n": "1",
         "t": "Pick a plan.",
-        "d": "Choose a plan and a location, and start your 7 days free."
+        "d": "Choose a plan and a location. FXVDS 2, 4 and 8 start with 7 days free."
       },
       {
         "n": "2",
@@ -196,7 +198,7 @@
       },
       {
         "q": "Which server size do I need?",
-        "a": "It depends on your EAs and how many terminals you run. The easiest way to find out: try a plan free for 7 days. Need more power later? You can upgrade anytime."
+        "a": "It depends on your EAs and how many terminals you run. The easiest way to find out: try FXVDS 2, 4 or 8 free for 7 days. Need more power later? You can upgrade anytime."
       },
       {
         "q": "Which location should I choose?",
@@ -216,7 +218,7 @@
       },
       {
         "q": "What happens after the free trial?",
-        "a": "After 7 days the plan continues monthly at its price, unless you cancel before. You can cancel anytime."
+        "a": "After 7 days the plan continues monthly at its price, unless you cancel before. You can cancel anytime. FXVDS 16 has no free trial, it is paid from the first day."
       },
       {
         "q": "What happens to my server when my subscription ends?",
@@ -317,7 +319,7 @@
       ]
     },
     "tryTitle": "Don't want to wait?",
-    "tryText": "Try any FXVDS server free for 7 days.",
+    "tryText": "Try FXVDS 2, 4 or 8 free for 7 days.",
     "tryLink": "See plans ›",
     "rules": {
       "title": "Rules of the draw",
@@ -418,7 +420,7 @@
         },
         {
           "q": "Can I try it first?",
-          "a": "Yes. Every plan is free for 7 days, and you can cancel anytime before the trial ends."
+          "a": "Yes. FXVDS 2, 4 and 8 are free for 7 days, and you can cancel anytime before the trial ends. FXVDS 16 has no free trial."
         },
         {
           "q": "How much does it cost?",
@@ -440,7 +442,7 @@
   },
   "legal": {
     "title": "Legal information",
-    "updated": "As of December 2026",
+    "updated": "As of 25 December 2026",
     "backHome": "‹ Back to fxvds.com",
     "toc": {
       "imprint": "Imprint",
@@ -547,7 +549,7 @@
         {
           "h": "5. Free trial",
           "p": [
-            "New customers can test a plan free of charge. The trial lasts at least 7 days; the exact end is shown at checkout. If you do not cancel before the trial ends, the subscription continues as a paid monthly subscription at the price of the chosen plan."
+            "New customers can test the plans FXVDS 2, FXVDS 4 and FXVDS 8 free of charge. The plan FXVDS 16 has no free trial; it is charged from the day of the order. The trial lasts at least 7 days; the exact end is shown at checkout. If you do not cancel before the trial ends, the subscription continues as a paid monthly subscription at the price of the chosen plan."
           ]
         },
         {

@@ -19,13 +19,14 @@ export type Plan = {
   diskGb: number;
   price: number; // EUR per month in Germany
   flagship?: boolean;
+  noTrial?: boolean; // paid from the first day (Tjasa, 25 Dec 2026); its Stripe links have no trial either
 };
 
 export const plans: Plan[] = [
   { id: 'fxvds_2', name: 'FXVDS 2', cores: 2, ramGb: 4, diskGb: 60, price: 30 },
   { id: 'fxvds_4', name: 'FXVDS 4', cores: 4, ramGb: 8, diskGb: 60, price: 60 },
   { id: 'fxvds_8', name: 'FXVDS 8', cores: 8, ramGb: 16, diskGb: 120, price: 120, flagship: true },
-  { id: 'fxvds_16', name: 'FXVDS 16', cores: 16, ramGb: 32, diskGb: 200, price: 240 },
+  { id: 'fxvds_16', name: 'FXVDS 16', cores: 16, ramGb: 32, diskGb: 200, price: 240, noTrial: true },
 ];
 
 export const locations: { id: LocationId; surcharge: number }[] = [

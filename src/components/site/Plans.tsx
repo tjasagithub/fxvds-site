@@ -88,8 +88,9 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
               data-href-new_york={checkoutUrl(p.id, 'new_york', lang)}
               data-href-london={checkoutUrl(p.id, 'london', lang)}
             >
-              {d.cta}
+              {p.noTrial ? d.ctaNoTrial : d.cta}
             </a>
+            {p.noTrial && <p className="mb-0 mt-3 text-[13px] leading-[1.45] text-mute">{d.noTrialNote}</p>}
           </div>
         ))}
       </div>
