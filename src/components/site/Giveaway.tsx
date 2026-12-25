@@ -11,9 +11,11 @@ export default function Giveaway({ d, lang }: { d: Dictionary['giveaway']; lang:
   const [open, setOpen] = useState(true);
   const [state, setState] = useState<State>('idle');
   const [season, setSeason] = useState<Season>(giveawaySeason());
+  const [mounted, setMounted] = useState(false); // new key after loading: replaces the season name from the day of the build
   useEffect(() => {
     setOpen(giveawayOpen());
     setSeason(giveawaySeason());
+    setMounted(true);
   }, []);
   if (!open) return null;
 
@@ -36,7 +38,7 @@ export default function Giveaway({ d, lang }: { d: Dictionary['giveaway']; lang:
   return (
     <section id="giveaway" className="scroll-mt-16 px-6 py-[72px] text-center">
       <div className="mx-auto max-w-[760px] rounded-[28px] bg-ink px-6 py-12 text-white md:px-14">
-        <p className="m-0 text-[15px] font-semibold text-gold-light" suppressHydrationWarning>
+        <p key={String(mounted)} className="m-0 text-[15px] font-semibold text-gold-light" suppressHydrationWarning>
           {seasonEmoji[season]} {d.eyebrow.replace('{name}', d.names[season])}
         </p>
         <h2 className="m-0 mt-3 text-[32px] font-extrabold leading-[1.07] tracking-[-0.04em] md:text-[40px]">

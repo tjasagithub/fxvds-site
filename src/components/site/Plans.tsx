@@ -10,7 +10,7 @@ const mail = (subject: string) => `mailto:info@fxvds.com?subject=${encodeURIComp
 
 export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: string }) {
   const [loc, setLoc] = useState<LocationId>('germany');
-  // The test-pilot box returns once the winter giveaway is over (16 Jan 2027), so the two offers never show together.
+  // The test-pilot box returns once the winter giveaway is over (7 Jan 2027), so the two offers never show together.
   const [pilotOn, setPilotOn] = useState(false);
   useEffect(() => setPilotOn(pilotOpen()), []);
   const surcharge = locations.find((l) => l.id === loc)?.surcharge ?? 0;

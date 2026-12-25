@@ -249,10 +249,10 @@
     },
     "bar": "{name}: win 6 months of our FXVDS 8 server for free.",
     "barLink": "Join now ›",
-    "eyebrow": "{name} · until 15 January",
+    "eyebrow": "{name} · until 6 January",
     "title1": "Win 6 months of FXVDS 8.",
     "title2": "Free.",
-    "text": "Our flagship server: 8 vCPU, 100% yours, 16 GB RAM. Worth €720. Enter your email by 15 January. We draw one winner on 16 January and tell them by email.",
+    "text": "Our flagship server: 8 vCPU, 100% yours, 16 GB RAM. Worth €720. Enter your email by 6 January. We draw one winner on 7 January and tell them by email.",
     "placeholder": "Your email",
     "button": "Join the giveaway",
     "sending": "Sending…",
@@ -267,7 +267,7 @@
       "",
       "thank you for joining the FXVDS giveaway. You're in the draw for 6 months of our FXVDS 8 server, free.",
       "",
-      "We draw one winner on 16 January 2027 and tell them by email.",
+      "We draw one winner on 7 January 2027 and tell them by email.",
       "Terms of participation: https://fxvds.com/en/legal#giveaway",
       "",
       "Good luck,",
@@ -276,11 +276,11 @@
   },
   "win": {
     "metaTitle": "Win a trading server, free for one year – FXVDS",
-    "metaDescription": "Enter your name and email by {last}. We draw one winner on {draw}.",
-    "eyebrow": "Free to enter · until {last}",
+    "metaDescription": "For Mirror Trading Manager users: enter your name and email by {last}. We draw one winner on {draw}.",
+    "eyebrow": "For Mirror users · until {last}",
     "title1": "Win a trading server.",
     "title2": "Free for a year.",
-    "text": "One of you gets our {prize}: your own Windows server for MT4 and MT5, running day and night. Worth {worth}.",
+    "text": "One of you gets our {prize}: your own Windows server for MT4 and MT5, running day and night. Worth {worth}. You need a valid Mirror Trading Manager licence.",
     "name": "Your name",
     "email": "Your email",
     "button": "Join the draw",
@@ -290,7 +290,7 @@
     "error": "That didn't work. Please check your name and email and try again.",
     "closedTitle": "This draw is closed.",
     "closed": "Thank you to everyone who took part. The winner gets an email from us.",
-    "fine": "No purchase, no newsletter. 18+. One entry per person.",
+    "fine": "Free to enter, no newsletter. 18+. One entry per person.",
     "termsLink": "Rules",
     "privacyLink": "Privacy",
     "chipTop": "1 YEAR FREE",
@@ -312,7 +312,7 @@
         {
           "n": "3",
           "t": "You trade.",
-          "d": "The winner gets an email from us, picks a location and gets the server free for one year."
+          "d": "We check the winner's Mirror licence. Then the winner picks a location and gets the server free for one year."
         }
       ]
     },
@@ -325,7 +325,7 @@
         {
           "h": "Organizer",
           "p": [
-            "T.art UG (haftungsbeschränkt), Obentrautstraße 45, 10963 Berlin, Germany (FXVDS). Contact: info@fxvds.com. People or channels that share this page are not the organizer. The draw is not connected to Telegram."
+            "T.art UG (haftungsbeschränkt), Obentrautstraße 45, 10963 Berlin, Germany (FXVDS). Contact: info@fxvds.com. People or channels that share this page are not the organizer. Mirror Trading Manager is not our product. The draw is not connected to Telegram."
           ]
         },
         {
@@ -337,7 +337,7 @@
         {
           "h": "Who can take part",
           "p": [
-            "Anyone aged 18 or over. One entry per person; entering several times does not raise the chance. Taking part is free and does not depend on buying anything or on signing up for a newsletter."
+            "Anyone aged 18 or over who has a valid licence for Mirror Trading Manager on the day of the draw. One entry per person; entering several times does not raise the chance. Taking part is free. You don't have to buy anything from us or sign up for a newsletter."
           ]
         },
         {
@@ -349,14 +349,14 @@
         {
           "h": "Draw and notification",
           "p": [
-            "On {draw} 2027 we draw one winner at random from all valid entries and tell them by email. If the winner does not reply within 14 days, we draw a new winner.",
+            "On {draw} 2027 we draw one winner at random from all entries. Then we check with the provider of Mirror Trading Manager whether the winner has a valid licence. If not, we draw a new winner. We tell the winner by email. If the winner does not reply within 14 days, we draw a new winner.",
             "We announce the winner by first name only, in the channel or group where this page was shared."
           ]
         },
         {
           "h": "Your data",
           "p": [
-            "We use your name and email address only to run this draw, to send you a short confirmation and to contact and announce the winner (Art. 6 (1) (b) GDPR). Your entry is sent to our mailbox at Zoho (EU). We do not pass your email address on to the people who shared this page. We delete all entries by {delete}, except the winner's details, which we need to provide the prize. Your rights and our contact details are in our privacy policy."
+            "We use your name and email address only to run this draw, to send you a short confirmation and to contact and announce the winner (Art. 6 (1) (b) GDPR). Your entry is sent to our mailbox at Zoho (EU). For the licence check we give the name and email address of the person drawn to the provider of Mirror Trading Manager. We pass on no other entries. We delete all entries by {delete}, except the winner's details, which we need to provide the prize. Your rights and our contact details are in our privacy policy."
           ]
         },
         {
@@ -374,6 +374,7 @@
       "you're in the draw for one year of our {prize} server, free.",
       "",
       "We draw one winner on {draw} 2027 and tell them by email.",
+      "You need a valid Mirror Trading Manager licence. If you are drawn, we check it with the provider.",
       "Rules of the draw: https://fxvds.com/en/win#rules",
       "",
       "You didn't sign up? Then just reply to this email and we delete your entry.",
@@ -659,7 +660,7 @@
         {
           "h": "Period",
           "p": [
-            "The giveaway runs from 18 December 2026 until 15 January 2027, 23:59 (Berlin time). Entries after that do not count.",
+            "The giveaway runs from 18 December 2026 until 6 January 2027, 23:59 (Berlin time). Entries after that do not count.",
             "The giveaway is shown on our website as Christmas giveaway, New Year giveaway and winter giveaway, depending on the date. It is one single giveaway with one draw."
           ]
         },
@@ -678,7 +679,7 @@
         {
           "h": "Draw and notification",
           "p": [
-            "On 16 January 2027 we draw one winner at random from all valid entries and tell them by email. If the winner does not reply within 14 days, we draw a new winner."
+            "On 7 January 2027 we draw one winner at random from all valid entries and tell them by email. If the winner does not reply within 14 days, we draw a new winner."
           ]
         },
         {

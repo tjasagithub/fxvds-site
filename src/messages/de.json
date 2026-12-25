@@ -249,10 +249,10 @@
     },
     "bar": "{name}: Gewinnen Sie 6 Monate unseren FXVDS-8-Server kostenlos.",
     "barLink": "Jetzt mitmachen ›",
-    "eyebrow": "{name} · bis 15. Januar",
+    "eyebrow": "{name} · bis 6. Januar",
     "title1": "Gewinnen Sie 6 Monate FXVDS 8.",
     "title2": "Kostenlos.",
-    "text": "Unser Flaggschiff: 8 vCPU, 100 % Ihre, 16 GB RAM. Im Wert von 720 €. Tragen Sie bis zum 15. Januar Ihre E-Mail-Adresse ein. Am 16. Januar losen wir einen Gewinner aus und benachrichtigen ihn per E-Mail.",
+    "text": "Unser Flaggschiff: 8 vCPU, 100 % Ihre, 16 GB RAM. Im Wert von 720 €. Tragen Sie bis zum 6. Januar Ihre E-Mail-Adresse ein. Am 7. Januar losen wir einen Gewinner aus und benachrichtigen ihn per E-Mail.",
     "placeholder": "Ihre E-Mail-Adresse",
     "button": "Am Gewinnspiel teilnehmen",
     "sending": "Wird gesendet…",
@@ -267,7 +267,7 @@
       "",
       "danke für Ihre Teilnahme am FXVDS-Gewinnspiel. Sie sind bei der Verlosung von 6 Monaten unseres FXVDS-8-Servers dabei – kostenlos.",
       "",
-      "Am 16. Januar 2027 losen wir einen Gewinner aus und benachrichtigen ihn per E-Mail.",
+      "Am 7. Januar 2027 losen wir einen Gewinner aus und benachrichtigen ihn per E-Mail.",
       "Teilnahmebedingungen: https://fxvds.com/de/legal#giveaway",
       "",
       "Viel Glück,",
@@ -276,11 +276,11 @@
   },
   "win": {
     "metaTitle": "Trading-Server gewinnen, ein Jahr kostenlos – FXVDS",
-    "metaDescription": "Tragen Sie bis zum {last} Namen und E-Mail-Adresse ein. Am {draw} losen wir einen Gewinner aus.",
-    "eyebrow": "Kostenlos mitmachen · bis {last}",
+    "metaDescription": "Für Nutzer von Mirror Trading Manager: Tragen Sie bis zum {last} Namen und E-Mail-Adresse ein. Am {draw} losen wir einen Gewinner aus.",
+    "eyebrow": "Für Mirror-Nutzer · bis {last}",
     "title1": "Trading-Server gewinnen.",
     "title2": "Ein Jahr kostenlos.",
-    "text": "Einer von Ihnen bekommt unseren {prize}: Ihr eigener Windows-Server für MT4 und MT5, der Tag und Nacht läuft. Im Wert von {worth}.",
+    "text": "Einer von Ihnen bekommt unseren {prize}: Ihr eigener Windows-Server für MT4 und MT5, der Tag und Nacht läuft. Im Wert von {worth}. Sie brauchen eine gültige Lizenz für Mirror Trading Manager.",
     "name": "Ihr Name",
     "email": "Ihre E-Mail-Adresse",
     "button": "Jetzt mitmachen",
@@ -290,7 +290,7 @@
     "error": "Das hat nicht geklappt. Bitte prüfen Sie Name und E-Mail-Adresse und versuchen Sie es erneut.",
     "closedTitle": "Diese Verlosung ist beendet.",
     "closed": "Danke an alle, die mitgemacht haben. Der Gewinner bekommt eine E-Mail von uns.",
-    "fine": "Kein Kauf, kein Newsletter. Ab 18. Eine Teilnahme pro Person.",
+    "fine": "Kostenlos, kein Newsletter. Ab 18. Eine Teilnahme pro Person.",
     "termsLink": "Teilnahmebedingungen",
     "privacyLink": "Datenschutz",
     "chipTop": "1 JAHR GRATIS",
@@ -312,7 +312,7 @@
         {
           "n": "3",
           "t": "Sie traden.",
-          "d": "Der Gewinner bekommt eine E-Mail von uns, wählt einen Standort und nutzt den Server ein Jahr kostenlos."
+          "d": "Wir prüfen die Mirror-Lizenz des Gewinners. Dann wählt er einen Standort und nutzt den Server ein Jahr kostenlos."
         }
       ]
     },
@@ -325,7 +325,7 @@
         {
           "h": "Veranstalter",
           "p": [
-            "T.art UG (haftungsbeschränkt), Obentrautstraße 45, 10963 Berlin (FXVDS). Kontakt: info@fxvds.com. Personen oder Kanäle, die diese Seite teilen, sind nicht Veranstalter. Die Verlosung steht in keiner Verbindung zu Telegram."
+            "T.art UG (haftungsbeschränkt), Obentrautstraße 45, 10963 Berlin (FXVDS). Kontakt: info@fxvds.com. Personen oder Kanäle, die diese Seite teilen, sind nicht Veranstalter. Mirror Trading Manager ist nicht unser Produkt. Die Verlosung steht in keiner Verbindung zu Telegram."
           ]
         },
         {
@@ -337,7 +337,7 @@
         {
           "h": "Teilnahme",
           "p": [
-            "Teilnehmen kann jede Person ab 18 Jahren. Pro Person zählt eine Teilnahme; mehrfaches Eintragen erhöht die Chance nicht. Die Teilnahme ist kostenlos und hängt weder von einem Kauf noch von einer Newsletter-Anmeldung ab."
+            "Teilnehmen kann jede Person ab 18 Jahren, die am Tag der Auslosung eine gültige Lizenz für Mirror Trading Manager hat. Pro Person zählt eine Teilnahme; mehrfaches Eintragen erhöht die Chance nicht. Die Teilnahme ist kostenlos. Sie müssen nichts bei uns kaufen und keinen Newsletter bestellen."
           ]
         },
         {
@@ -349,14 +349,14 @@
         {
           "h": "Auslosung und Benachrichtigung",
           "p": [
-            "Am {draw} 2027 losen wir unter allen gültigen Teilnahmen einen Gewinner aus und benachrichtigen ihn per E-Mail. Meldet sich der Gewinner nicht innerhalb von 14 Tagen, losen wir neu aus.",
+            "Am {draw} 2027 losen wir unter allen Teilnahmen einen Gewinner aus. Danach prüfen wir beim Anbieter von Mirror Trading Manager, ob der Gewinner eine gültige Lizenz hat. Wenn nicht, losen wir neu aus. Den Gewinner benachrichtigen wir per E-Mail. Meldet er sich nicht innerhalb von 14 Tagen, losen wir neu aus.",
             "Wir geben den Gewinner nur mit Vornamen bekannt, in dem Kanal oder der Gruppe, in der diese Seite geteilt wurde."
           ]
         },
         {
           "h": "Ihre Daten",
           "p": [
-            "Wir nutzen Ihren Namen und Ihre E-Mail-Adresse nur, um diese Verlosung durchzuführen, Ihnen eine kurze Bestätigung zu senden und den Gewinner zu benachrichtigen und bekannt zu geben (Art. 6 Abs. 1 lit. b DSGVO). Ihre Teilnahme wird an unser Postfach bei Zoho (EU) gesendet. Ihre E-Mail-Adresse geben wir nicht an die Personen weiter, die diese Seite geteilt haben. Alle Teilnahmen löschen wir bis zum {delete}, außer den Daten des Gewinners, die wir für den Gewinn brauchen. Ihre Rechte und unsere Kontaktdaten stehen in unserer Datenschutzerklärung."
+            "Wir nutzen Ihren Namen und Ihre E-Mail-Adresse nur, um diese Verlosung durchzuführen, Ihnen eine kurze Bestätigung zu senden und den Gewinner zu benachrichtigen und bekannt zu geben (Art. 6 Abs. 1 lit. b DSGVO). Ihre Teilnahme wird an unser Postfach bei Zoho (EU) gesendet. Für die Lizenzprüfung geben wir Namen und E-Mail-Adresse der gezogenen Person an den Anbieter von Mirror Trading Manager. Andere Teilnahmen geben wir nicht weiter. Alle Teilnahmen löschen wir bis zum {delete}, außer den Daten des Gewinners, die wir für den Gewinn brauchen. Ihre Rechte und unsere Kontaktdaten stehen in unserer Datenschutzerklärung."
           ]
         },
         {
@@ -374,6 +374,7 @@
       "Sie sind bei der Verlosung dabei: ein Jahr unser {prizeDash}-Server, kostenlos.",
       "",
       "Am {draw} 2027 losen wir einen Gewinner aus und benachrichtigen ihn per E-Mail.",
+      "Sie brauchen eine gültige Lizenz für Mirror Trading Manager. Wenn Sie gezogen werden, prüfen wir sie beim Anbieter.",
       "Teilnahmebedingungen: https://fxvds.com/de/win#rules",
       "",
       "Sie haben sich nicht eingetragen? Dann antworten Sie einfach auf diese E-Mail, und wir löschen Ihre Teilnahme.",
@@ -659,7 +660,7 @@
         {
           "h": "Zeitraum",
           "p": [
-            "Das Gewinnspiel läuft vom 18. Dezember 2026 bis zum 15. Januar 2027, 23:59 Uhr (Berliner Zeit). Spätere Teilnahmen zählen nicht.",
+            "Das Gewinnspiel läuft vom 18. Dezember 2026 bis zum 6. Januar 2027, 23:59 Uhr (Berliner Zeit). Spätere Teilnahmen zählen nicht.",
             "Das Gewinnspiel erscheint auf unserer Website je nach Datum als Weihnachts-, Neujahrs- oder Wintergewinnspiel. Es ist ein einziges Gewinnspiel mit einer Auslosung."
           ]
         },
@@ -678,7 +679,7 @@
         {
           "h": "Auslosung und Benachrichtigung",
           "p": [
-            "Am 16. Januar 2027 losen wir unter allen gültigen Teilnahmen einen Gewinner aus und benachrichtigen ihn per E-Mail. Meldet sich der Gewinner nicht innerhalb von 14 Tagen, losen wir neu aus."
+            "Am 7. Januar 2027 losen wir unter allen gültigen Teilnahmen einen Gewinner aus und benachrichtigen ihn per E-Mail. Meldet sich der Gewinner nicht innerhalb von 14 Tagen, losen wir neu aus."
           ]
         },
         {
