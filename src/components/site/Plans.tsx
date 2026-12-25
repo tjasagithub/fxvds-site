@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import type { Dictionary } from '@/lib/dictionary';
 import { checkoutUrl, locations, plans, type LocationId } from '@/lib/plans';
-import { giveawayOpen } from '@/lib/giveaway';
+import { pilotOpen } from '@/lib/giveaway';
 
 const eur = (n: number, lang: string) => (lang === 'de' ? `${n} €` : `€${n}`);
 const mail = (subject: string) => `mailto:info@fxvds.com?subject=${encodeURIComponent(subject)}`;
@@ -12,7 +12,7 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
   const [loc, setLoc] = useState<LocationId>('germany');
   // The test-pilot box returns once the winter giveaway is over (16 Jan 2027), so the two offers never show together.
   const [pilotOn, setPilotOn] = useState(false);
-  useEffect(() => setPilotOn(!giveawayOpen()), []);
+  useEffect(() => setPilotOn(pilotOpen()), []);
   const surcharge = locations.find((l) => l.id === loc)?.surcharge ?? 0;
   const locName = d.locations[loc];
 

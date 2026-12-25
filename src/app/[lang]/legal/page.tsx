@@ -4,6 +4,7 @@ import { isLocale } from '@/i18n.config';
 import { getDictionary } from '@/lib/get-dictionary';
 import Nav from '@/components/site/Nav';
 import Footer from '@/components/site/Footer';
+import { GIVEAWAY_ON } from '@/lib/giveaway';
 
 type Block = { h?: string; p?: string[]; lines?: boolean };
 type Part = { title: string; blocks: Block[] };
@@ -48,7 +49,16 @@ export default async function LegalPage({ params }: { params: Promise<{ lang: st
   if (!isLocale(lang)) notFound();
   const d = await getDictionary(lang);
   const L = d.legal;
-  const order = ['imprint', 'terms', 'withdrawal', 'giveaway', 'privacy', 'cookies'] as const;
+  // While the giveaway is off, its terms and its privacy entry are not shown (texts stay in the dictionaries).
+  const order = (['imprint', 'terms', 'withdrawal', 'giveaway', 'privacy', 'cookies'] as const).filter((k) => GIVEAWAY_ON || k !== 'giveaway');
+  const part = (k: (typeof order)[number]): Part => {
+    const p = L[k] as Part;
+    if (GIVEAWAY_ON || k !== 'privacy') return p;
+    const blocks = p.blocks
+      .filter((b) => !/giveaway|gewinnspiel/i.test(b.h ?? ''))
+      .map((b, i) => (/^\d+\. /.test(b.h ?? '') ? { ...b, h: (b.h ?? '').replace(/^\d+/, String(i + 1)) } : b));
+    return { ...p, blocks };
+  };
 
   return (
     <>
@@ -69,7 +79,7 @@ export default async function LegalPage({ params }: { params: Promise<{ lang: st
         {L.germanPrevails && <p className="mt-4 text-[14px] text-mute">{L.germanPrevails}</p>}
         <div className="mt-10 flex flex-col gap-12">
           {order.map((k) => (
-            <PartView key={k} id={k} part={L[k] as Part} />
+            <PartView key={k} id={k} part={part(k)} />
           ))}
         </div>
       </main>

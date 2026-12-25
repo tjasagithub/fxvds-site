@@ -7,6 +7,7 @@ import Plans from '@/components/site/Plans';
 import Footer from '@/components/site/Footer';
 import Giveaway from '@/components/site/Giveaway';
 import GiveawayBar from '@/components/site/GiveawayBar';
+import { GIVEAWAY_ON } from '@/lib/giveaway';
 import { Compare, Contact, Dedicated, Faq, Features, Security, Steps } from '@/components/site/Sections';
 
 export default async function Home({ params }: { params: Promise<{ lang: string }> }) {
@@ -16,7 +17,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
 
   return (
     <>
-      <GiveawayBar d={d.giveaway} />
+      {GIVEAWAY_ON && <GiveawayBar d={d.giveaway} />}
       <Nav d={d.nav} lang={lang} />
       <main id="main">
         <Hero d={d.hero} />
@@ -26,7 +27,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         <Steps d={d.steps} />
         <Compare d={d.compare} lang={lang} />
         <Security d={d.security} />
-        <Giveaway d={d.giveaway} lang={lang} />
+        {GIVEAWAY_ON && <Giveaway d={d.giveaway} lang={lang} />}
         <Faq d={d.faq} />
         <Contact d={d.contact} />
       </main>
