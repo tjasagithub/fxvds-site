@@ -4,6 +4,7 @@
     "description": "Virtuelle dedizierte Server für MT4 und MT5 mit 100 % reservierten vCPU und RAM. Deutschland, New York und London. Ab 30 € im Monat, 7 Tage kostenlos."
   },
   "nav": {
+    "login": "Login",
     "plans": "Pakete",
     "copy": "Copy-Trading",
     "security": "Sicherheit",
@@ -325,6 +326,7 @@
     }
   },
   "footer": {
+    "login": "Kunden-Login",
     "risk": "Risikohinweis: Der Handel mit gehebelten Produkten birgt ein hohes Verlustrisiko. Wir stellen Server und Softwareverbindungen bereit, keine Anlageberatung und keine garantierten Ergebnisse.",
     "copyright": "© FXVDS · Berlin, Deutschland",
     "privacy": "Datenschutz",
@@ -616,8 +618,7 @@
         {
           "h": "5. Kontakt per E-Mail oder Telegram",
           "p": [
-            "Wenn Sie uns schreiben, verarbeiten wir Ihre Nachricht und Kontaktdaten, um Ihnen zu antworten (Art. 6 Abs. 1 lit. b oder f DSGVO). Telegram wird von Telegram Messenger Inc. betrieben; für Nachrichten dort gilt dessen eigene Datenschutzerklärung.",
-            "Für Entwürfe unserer Antworten nutzen wir den KI-Assistenten Claude (Anthropic Ireland, Limited). Dafür wird Ihre Nachricht an Anthropic übermittelt. Jede Antwort wird vor dem Versand von einem Menschen geprüft. Nachrichten aus Telegram werden dafür bis zu 48 Stunden bei unserem Hosting-Anbieter Netlify, Inc. (USA) gespeichert und dann gelöscht."
+            "Wenn Sie uns schreiben, verarbeiten wir Ihre Nachricht und Kontaktdaten, um Ihnen zu antworten (Art. 6 Abs. 1 lit. b oder f DSGVO). Telegram wird von Telegram Messenger Inc. betrieben; für Nachrichten dort gilt dessen eigene Datenschutzerklärung."
           ]
         },
         {

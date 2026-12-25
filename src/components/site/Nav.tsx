@@ -32,6 +32,7 @@ export default function Nav({
         </span>
         <span className="flex items-center gap-4">
           <LangSwitch lang={lang} suffix={suffix ?? (home ? '' : '/legal')} />
+          <a href="https://panel.fxvds.com" className="whitespace-nowrap text-navy max-[359px]:hidden">{d.login}</a>
           <a href={h('plans')} className="f-btn rounded-full bg-emerald px-[15px] py-[7px] text-[12px] font-semibold text-white">
             {d.cta}
           </a>

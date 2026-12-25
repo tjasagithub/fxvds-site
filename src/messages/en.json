@@ -4,6 +4,7 @@
     "description": "Virtual dedicated servers for MT4 and MT5 with 100% reserved vCPU and RAM. Germany, New York and London. From €30 a month, 7 days free."
   },
   "nav": {
+    "login": "Log in",
     "plans": "Plans",
     "copy": "Copy trading",
     "security": "Security",
@@ -325,6 +326,7 @@
     }
   },
   "footer": {
+    "login": "Client login",
     "risk": "Risk warning: trading leveraged products carries a high risk of loss. We provide servers and software connections, not trading advice or guaranteed results.",
     "copyright": "© FXVDS · Berlin, Germany",
     "privacy": "Privacy",
@@ -616,8 +618,7 @@
         {
           "h": "5. Contact by email or Telegram",
           "p": [
-            "If you write to us, we process your message and contact details to answer you (Art. 6 (1) (b) or (f) GDPR). Telegram is operated by Telegram Messenger Inc.; its own privacy policy applies to messages sent there.",
-            "We use the AI assistant Claude (Anthropic Ireland, Limited) to prepare drafts of our replies. Your message is sent to Anthropic for this. A person on our team checks every reply before it is sent. Messages from Telegram are kept for up to 48 hours by our hosting provider Netlify, Inc. (USA) for this purpose and then deleted."
+            "If you write to us, we process your message and contact details to answer you (Art. 6 (1) (b) or (f) GDPR). Telegram is operated by Telegram Messenger Inc.; its own privacy policy applies to messages sent there."
           ]
         },
         {

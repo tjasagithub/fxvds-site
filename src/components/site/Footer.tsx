@@ -15,6 +15,7 @@ export default function Footer({ d, lang, seo }: { d: Dictionary['footer']; lang
                 {seo.germany.footerLink}
               </a>
             )}
+            <a href="https://panel.fxvds.com" className="text-[#424245]">{d.login}</a>
             <a href={l('privacy')} className="text-[#424245]">{d.privacy}</a>
             <a href={l('terms')} className="text-[#424245]">{d.terms}</a>
             <a href={l('cookies')} className="text-[#424245]">{d.cookies}</a>
