@@ -714,7 +714,7 @@
           "h": "4. Providing your server",
           "p": [
             "To set up and run your server, we process your name, email address, the access details of your server and the IP addresses used for VPN and Remote Desktop connections (Art. 6 (1) (b) GDPR). What you store on your server is yours. We do not look at it, except at your request or where needed to fix a fault or stop misuse.",
-            "You manage your server in our control panel (panel.fxvds.com). For this we store your password (only in unreadable form), your language, your last sign-in, and for every start or restart the time and your IP address (Art. 6 (1) (b) and (f) GDPR). The panel runs on a server of Hetzner Online GmbH in Germany. It only sets cookies that are needed for signing in, security and your language."
+            "You manage your server in our control panel (panel.fxvds.com). For this we store your password (only in unreadable form), your language, your last sign-in, and for every start or restart the time and your IP address (Art. 6 (1) (b) and (f) GDPR). The panel runs on a server in Germany. It only sets cookies that are needed for signing in, security and your language."
           ]
         },
         {
