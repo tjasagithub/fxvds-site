@@ -332,6 +332,8 @@
         }
       ]
     },
+    "noLicence": "Keine Lizenz?",
+    "noLicenceLink": "30 % Rabatt für 3 Monate ›",
     "tryTitle": "Sie möchten nicht warten?",
     "tryText": "30 % Rabatt in den ersten 3 Monaten, für neue Kunden. Der Code {code} ist schon eingetragen.",
     "tryLink": "Pakete ansehen ›",

@@ -37,12 +37,12 @@ export default async function WinPage({ params }: { params: Promise<{ lang: stri
   const w = fillWin(d.win, lang);
   return (
     <>
-      {/* No green line here: this page is about the draw. The 30% comes after signing up and in the box below (Tjasa, 26 Dec, 15:04). */}
+      {/* No green line here: this page is about the draw. The 30% stands small under the text, after signing up and in the box below (Tjasa, 26 Dec, 15:04). */}
       <KeepDiscountCode fixed={WIN_CODE} />
       <Nav d={d.nav} lang={lang} home={false} suffix="/win" />
       <main id="main">
         <section
-          className="overflow-hidden px-6 pb-16 pt-12 md:pt-16"
+          className="overflow-hidden px-6 pb-16 pt-8 md:pt-16"
           style={{
             background:
               'radial-gradient(55% 45% at 15% 5%,#F3EBD7 0%,rgba(243,235,215,0) 70%),radial-gradient(45% 45% at 90% 10%,#EEF5F0 0%,rgba(238,245,240,0) 70%),radial-gradient(60% 50% at 50% 100%,#E3F0E8 0%,rgba(227,240,232,0) 70%),#fff',
@@ -58,6 +58,13 @@ export default async function WinPage({ params }: { params: Promise<{ lang: stri
                 <span className="f-gold-text block pb-[0.12em]">{w.title2}</span>
               </h1>
               <p className="mx-auto mb-0 mt-4 max-w-[500px] text-[18px] leading-[1.5] text-navy lg:mx-0">{w.text}</p>
+              {/* One small line for people who can't join: without it they would just leave (Tjasa, 26 Dec, 15:30). */}
+              <p className="mb-0 mt-2 text-[15px] leading-[1.5] text-[#5B6275]">
+                {w.noLicence}{' '}
+                <a href={`/${lang}?code=${WIN_CODE}#plans`} className="whitespace-nowrap font-medium text-emerald">
+                  {w.noLicenceLink}
+                </a>
+              </p>
               <WinForm d={w} lang={lang} />
             </div>
             <div aria-hidden="true" className="relative mx-auto h-[260px] w-[260px] lg:h-[320px] lg:w-[320px]">
