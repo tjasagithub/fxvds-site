@@ -1,5 +1,7 @@
 import { orderConfirmationHtml } from '@/emails/order-confirmation';
 import { orderConfirmationHtmlDe } from '@/emails/order-confirmation-de';
+import type { Offer } from '@/lib/discount-code';
+import { legalHtml, legalText } from '@/lib/order-legal';
 
 /** What we know about one order, taken from the Stripe checkout session. */
 export type Order = {
@@ -19,6 +21,9 @@ export type Order = {
   promo: string;
   trialEnd: string; // ISO date or ""
   lang: 'en' | 'de'; // language of the client's email
+  monthly: number; // price of a month in cents with all add-ons, before the discount; 0 = unknown
+  offer: Offer | null; // what the code gives: 25% for 3 months
+  firstPayment: number; // when the free trial ends (Stripe time in seconds); 0 = no trial, paid with the order
 };
 
 const PLAN_NAMES: Record<string, string> = {
@@ -33,7 +38,7 @@ const WINDOWS: Record<string, string> = { ws2022: 'Windows Server 2022', ws2025:
 export type LineItemLike = {
   quantity: number | null;
   description?: string | null;
-  price?: { product?: unknown } | null;
+  price?: { product?: unknown; unit_amount?: number | null; currency?: string } | null;
 };
 
 type ProductLike = { name?: string; metadata?: Record<string, string> };
@@ -66,6 +71,16 @@ export function readItems(items: LineItemLike[]) {
   };
 }
 
+/** What a month costs, in cents, before a discount. 0 when Stripe names no price or another currency: then the email leaves it out. */
+export function monthlyPrice(items: LineItemLike[]) {
+  let sum = 0;
+  for (const item of items) {
+    if (typeof item.price?.unit_amount !== 'number' || item.price.currency !== 'eur') return 0;
+    sum += item.price.unit_amount * (item.quantity ?? 1);
+  }
+  return sum;
+}
+
 export function windowsName(value: string | null | undefined) {
   return value ? WINDOWS[value] ?? value : 'Windows Server 2025';
 }
@@ -96,6 +111,31 @@ export function escapeHtml(s: string) {
   return s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 }
 
+/** What the client has agreed to: price, discount, first payment. */
+function contractRows(order: Order): [string, string][] {
+  const de = order.lang === 'de';
+  const rows: [string, string][] = [];
+  if (order.monthly > 0) {
+    const n = order.monthly / 100;
+    const digits = { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2 };
+    rows.push(de ? ['Preis', `${n.toLocaleString('de-DE', digits)} € pro Monat`] : ['Price', `€${n.toLocaleString('en-US', digits)} per month`]);
+  }
+  if (order.offer) {
+    const { percent, months } = order.offer;
+    const code = order.promo ? ` (${order.promo})` : '';
+    rows.push(de ? ['Rabatt', `${percent} % in den ersten ${months} Monaten${code}`] : ['Discount', `${percent}% off your first ${months} months${code}`]);
+  } else if (order.promo) {
+    rows.push(['Code', order.promo]);
+  }
+  if (order.firstPayment > 0) {
+    const day = new Date(order.firstPayment * 1000).toLocaleDateString(de ? 'de-DE' : 'en-GB', { timeZone: 'Europe/Berlin', dateStyle: 'long' });
+    rows.push(de ? ['Erste Zahlung', `${day}, nach dem kostenlosen Test`] : ['First payment', `${day}, after your free trial`]);
+  } else {
+    rows.push(de ? ['Erste Zahlung', 'am Tag Ihrer Bestellung'] : ['First payment', 'on the day of your order']);
+  }
+  return rows;
+}
+
 /** The client's order confirmation email (HTML). */
 export function renderOrderEmail(order: Order, billingPortalUrl: string) {
   const de = order.lang === 'de';
@@ -111,8 +151,12 @@ export function renderOrderEmail(order: Order, billingPortalUrl: string) {
     location: escapeHtml(de ? inGerman(order.location) : order.location),
     addons: escapeHtml((de ? order.addons.map(inGerman) : order.addons).join(', ')),
     billing_portal_url: escapeHtml(billingPortalUrl),
+    contract_rows: contractRows(order)
+      .map(([k, v]) => `<tr><td style="color:#8A93A3; padding:3px 0;" valign="top">${escapeHtml(k)}</td><td style="color:#0B0E14; padding:3px 0;">${escapeHtml(v)}</td></tr>`)
+      .join('\n          '),
+    legal: legalHtml(order.lang),
   };
-  return html.replace(/\{(first_name|name|plan|location|addons|billing_portal_url)\}/g, (_, k: string) => values[k]);
+  return html.replace(/\{(first_name|name|plan|location|addons|billing_portal_url|contract_rows|legal)\}/g, (_, k: string) => values[k]);
 }
 
 /** Plain-text version of the client email (for mail apps without HTML). */
@@ -125,6 +169,7 @@ export function renderOrderText(order: Order, billingPortalUrl: string) {
       '',
       `Server: ${order.plan} · ${inGerman(order.location)}`,
       ...(order.addons.length ? [`Zusätze: ${order.addons.map(inGerman).join(', ')}`] : []),
+      ...contractRows(order).map(([k, v]) => `${k}: ${v}`),
       '',
       'Sobald Ihr Server bereit ist, spätestens nach 48 Stunden, erhalten Sie eine E-Mail mit allem, was Sie zum Verbinden brauchen, und einer kurzen Schritt-für-Schritt-Anleitung.',
       'Sie erhalten eine zweite E-Mail von uns, um Ihr Passwort für das Kundenpanel festzulegen. Ihr Login ist die E-Mail-Adresse, mit der Sie bestellt haben.',
@@ -135,6 +180,7 @@ export function renderOrderText(order: Order, billingPortalUrl: string) {
       '',
       'Freundliche Grüße',
       'Ihr FXVDS-Team',
+      ...legalText('de'),
     ].join('\n');
   }
   return [
@@ -144,6 +190,7 @@ export function renderOrderText(order: Order, billingPortalUrl: string) {
     '',
     `Server: ${order.plan} · ${order.location}`,
     ...(order.addons.length ? [`Add-ons: ${order.addons.join(', ')}`] : []),
+    ...contractRows(order).map(([k, v]) => `${k}: ${v}`),
     '',
     'We email you as soon as your server is ready, within 48 hours at the latest. You get everything you need to connect, with a short step-by-step guide.',
     'You will get a second email from us to set your password for the control panel. Your login is the email you ordered with.',
@@ -154,6 +201,7 @@ export function renderOrderText(order: Order, billingPortalUrl: string) {
     '',
     'Happy trading,',
     'The FXVDS Team',
+    ...legalText('en'),
   ].join('\n');
 }
 

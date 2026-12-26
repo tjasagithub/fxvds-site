@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { cleanCode, KNOWN_COUPONS, type Offer } from '@/lib/discount-code';
+import { cleanCode, toOffer, type Coupon } from '@/lib/discount-code';
 
 /**
  * What is a code from a link worth? (fxvds.com/go/marco20 → "20% off your first 3 months")
@@ -10,15 +10,7 @@ import { cleanCode, KNOWN_COUPONS, type Offer } from '@/lib/discount-code';
  *   502                             Stripe not reached: the page shows the line without the discount
  * Nothing about the visitor is sent or stored.
  */
-type Coupon = string | { id: string; percent_off: number | null; duration: string; duration_in_months: number | null };
 type PromotionCode = { active: boolean; coupon?: Coupon; promotion?: { coupon?: Coupon } };
-
-const toOffer = (c: Coupon | undefined): Offer | null => {
-  if (!c) return null;
-  if (typeof c === 'string') return KNOWN_COUPONS[c] ?? null;
-  if (c.percent_off && c.duration === 'repeating' && c.duration_in_months) return { percent: c.percent_off, months: c.duration_in_months };
-  return KNOWN_COUPONS[c.id] ?? null;
-};
 
 export async function GET(request: Request) {
   const code = cleanCode(new URL(request.url).searchParams.get('code'));
