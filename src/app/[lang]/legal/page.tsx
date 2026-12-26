@@ -7,7 +7,7 @@ import Footer from '@/components/site/Footer';
 import { GIVEAWAY_ON } from '@/lib/giveaway';
 import { ownAddress } from '@/lib/own-address';
 
-type Block = { h?: string; p?: string[]; lines?: boolean };
+type Block = { h?: string; p?: string[]; lines?: boolean; link?: { t: string; to: string } };
 type Part = { title: string; blocks: Block[] };
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
@@ -39,6 +39,12 @@ function PartView({ id, part }: { id: string; part: Part }) {
                 {t}
               </p>
             ))
+          )}
+          {/* Link to the withdraw form (§ 356a BGB) in the right of withdrawal. */}
+          {b.link && (
+            <p className="mt-3 text-[16px] font-semibold">
+              <a href={b.link.to}>{b.link.t}</a>
+            </p>
           )}
         </div>
       ))}

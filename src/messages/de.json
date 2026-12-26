@@ -683,8 +683,10 @@
           "p": [
             "Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsabschlusses.",
             "Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (T.art UG (haftungsbeschränkt), FXVDS, Obentrautstraße 45, 10963 Berlin, E-Mail: info@fxvds.com) mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist.",
+            "Sie können Ihr Widerrufsrecht auch online unter fxvds.com/de/withdraw ausüben. Wenn Sie diese Online-Funktion nutzen, übermitteln wir Ihnen auf einem dauerhaften Datenträger (z. B. durch eine E-Mail) unverzüglich eine Eingangsbestätigung mit Informationen zum Inhalt der Widerrufserklärung sowie dem Datum und der Uhrzeit ihres Eingangs.",
             "Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden."
-          ]
+          ],
+          "link": { "t": "Vertrag widerrufen ›", "to": "/de/withdraw" }
         },
         {
           "h": "Folgen des Widerrufs",
@@ -790,7 +792,8 @@
         {
           "h": "5. Kontakt per E-Mail oder Telegram",
           "p": [
-            "Wenn Sie uns schreiben, verarbeiten wir Ihre Nachricht und Kontaktdaten, um Ihnen zu antworten (Art. 6 Abs. 1 lit. b oder f DSGVO). Telegram wird von Telegram Messenger Inc. betrieben; für Nachrichten dort gilt dessen eigene Datenschutzerklärung."
+            "Wenn Sie uns schreiben, verarbeiten wir Ihre Nachricht und Kontaktdaten, um Ihnen zu antworten (Art. 6 Abs. 1 lit. b oder f DSGVO). Telegram wird von Telegram Messenger Inc. betrieben; für Nachrichten dort gilt dessen eigene Datenschutzerklärung.",
+            "Wenn Sie auf unserer Website das Formular „Verträge hier kündigen“ oder „Vertrag widerrufen“ nutzen, verarbeiten wir Ihren Namen, Ihre E-Mail-Adresse und Ihre Angaben zum Vertrag, um Ihr Anliegen zu bearbeiten und Ihnen den Eingang per E-Mail zu bestätigen (Art. 6 Abs. 1 lit. b und c DSGVO)."
           ]
         },
         {
@@ -860,5 +863,21 @@
     "required": "Bitte Name, E-Mail und Server angeben.",
     "earliest": "nächstmöglicher Zeitpunkt",
     "received": "Eingegangen"
+  },
+  "withdraw": {
+    "title": "Vertrag widerrufen",
+    "intro": "Als Verbraucher können Sie Ihren Vertrag innerhalb von 14 Tagen nach der Bestellung widerrufen. Einen Grund brauchen Sie nicht. Den Eingang bestätigen wir Ihnen sofort per E-Mail.",
+    "notThis": "Sie möchten nur Ihr Abo beenden?",
+    "notThisLink": "Vertrag kündigen ›",
+    "name": "Vor- und Nachname",
+    "email": "E-Mail-Adresse für die Bestätigung",
+    "contract": "Welcher Server? (z. B. FXVDS 4 · London)",
+    "statement": "Hiermit widerrufe ich meinen Vertrag über diesen Server.",
+    "submit": "Widerruf bestätigen",
+    "sending": "Wird gesendet …",
+    "doneTitle": "Ihr Widerruf ist eingegangen",
+    "doneText": "Eingegangen am {time} (Berliner Zeit). Eine Bestätigung haben wir an {email} gesendet. Bitte bewahren Sie diese Seite oder die E-Mail für Ihre Unterlagen auf.",
+    "error": "Etwas ist schiefgelaufen. Bitte schreiben Sie an info@fxvds.com – ein Widerruf per E-Mail ist ebenso gültig.",
+    "required": "Bitte Name, E-Mail und Server angeben."
   }
 }
