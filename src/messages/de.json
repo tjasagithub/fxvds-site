@@ -82,6 +82,7 @@
     "plansLabel": "2. Server wählen",
     "flagship": "Flaggschiff",
     "perMonth": "/Mon.",
+    "priceThen": "{months} Monate lang, danach {price}",
     "vcpu": "vCPU",
     "dedicated": "dediziert · 3,6 GHz",
     "ram": "RAM",
@@ -245,6 +246,22 @@
     "barOffer": "mit dem Code {code}, bei der Bestellung schon eingetragen.",
     "link": "Pakete ansehen ›"
   },
+  "winterOffer": {
+    "lead": "Sie möchten nicht warten?",
+    "leadPlans": "Neu bei uns?",
+    "link": "25 % Rabatt in den ersten 3 Monaten ›",
+    "long": {
+      "days": "Für neue Kunden, die bis zum 5. Januar bestellen (noch {n} Tage).",
+      "tomorrow": "Für neue Kunden, die bis zum 5. Januar bestellen (endet morgen).",
+      "today": "Für neue Kunden, die heute bis Mitternacht bestellen."
+    },
+    "short": {
+      "days": "Bestellen Sie bis zum 5. Januar, noch {n} Tage.",
+      "tomorrow": "Bestellen Sie bis zum 5. Januar, das Angebot endet morgen.",
+      "today": "Das Angebot endet heute um Mitternacht."
+    },
+    "win": "Wenn Sie gewinnen, kommen Ihre 6 Gratismonate dazu."
+  },
   "giveaway": {
     "names": {
       "christmas": "Weihnachtsgewinnspiel",
@@ -327,7 +344,7 @@
     "eyebrow": "Für Mirror-Nutzer · bis {last}",
     "title1": "Trading-Server gewinnen.",
     "title2": "Ein Jahr kostenlos.",
-    "text": "Einer von Ihnen bekommt unseren {prize}: Ihr eigener Windows-Server für den Forex-Handel, der Tag und Nacht läuft. Im Wert von {worth}. Sie brauchen bis zum {draw} eine gültige Lizenz für Mirror Trading Manager.",
+    "text": "Einer von Ihnen bekommt unseren {prize}: einen eigenen Windows-Server für den Forex-Handel, der Tag und Nacht läuft. Im Wert von {worth}. Sie brauchen bis zum {draw} eine gültige Lizenz für Mirror Trading Manager.",
     "name": "Ihr Name",
     "email": "Ihre E-Mail-Adresse",
     "button": "Jetzt mitmachen",

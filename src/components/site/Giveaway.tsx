@@ -2,12 +2,13 @@
 
 import { useEffect, useState } from 'react';
 import type { Dictionary } from '@/lib/dictionary';
+import WinterOffer from '@/components/site/WinterOffer';
 import { giveawayOpen, giveawaySeason, seasonEmoji, type Season } from '@/lib/giveaway';
 
 type State = 'idle' | 'sending' | 'done' | 'error';
 
 /** Winter giveaway section with an email field; hides itself after the giveaway ends. */
-export default function Giveaway({ d, lang }: { d: Dictionary['giveaway']; lang: string }) {
+export default function Giveaway({ d, offer, lang }: { d: Dictionary['giveaway']; offer: Dictionary['winterOffer']; lang: string }) {
   const [open, setOpen] = useState(true);
   const [state, setState] = useState<State>('idle');
   const [season, setSeason] = useState<Season>(giveawaySeason());
@@ -91,6 +92,7 @@ export default function Giveaway({ d, lang }: { d: Dictionary['giveaway']; lang:
             {d.privacyLink}
           </a>
         </p>
+        <WinterOffer d={offer} place="giveaway" />
       </div>
     </section>
   );

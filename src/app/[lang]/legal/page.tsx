@@ -5,20 +5,22 @@ import { getDictionary } from '@/lib/get-dictionary';
 import Nav from '@/components/site/Nav';
 import Footer from '@/components/site/Footer';
 import { GIVEAWAY_ON } from '@/lib/giveaway';
+import { ownAddress } from '@/lib/own-address';
 
 type Block = { h?: string; p?: string[]; lines?: boolean };
 type Part = { title: string; blocks: Block[] };
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang: raw } = await params;
-  const d = await getDictionary(isLocale(raw) ? raw : 'en');
-  return { title: `${d.legal.title} – FXVDS`, robots: { index: true, follow: true } };
+  const lang = isLocale(raw) ? raw : 'en';
+  const d = await getDictionary(lang);
+  return { title: `${d.legal.title} – FXVDS`, robots: { index: true, follow: true }, alternates: ownAddress(lang, '/legal') };
 }
 
 function PartView({ id, part }: { id: string; part: Part }) {
   return (
     <section id={id} className="scroll-mt-20 border-t border-[#E5E5EA] pt-10">
-      <h2 className="m-0 text-[28px] font-extrabold tracking-[-0.03em] md:text-[34px]">{part.title}</h2>
+      <h2 className="m-0 hyphens-auto break-words text-[28px] font-extrabold tracking-[-0.03em] md:text-[34px]">{part.title}</h2>
       {part.blocks.map((b, i) => (
         <div key={i} className="mt-5">
           {b.h && <h3 className="m-0 text-[17px] font-semibold text-ink">{b.h}</h3>}

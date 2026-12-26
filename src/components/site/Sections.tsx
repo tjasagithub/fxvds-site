@@ -112,7 +112,7 @@ export function Compare({ d, lang }: { d: Dictionary['compare']; lang: string })
       <p className="mx-auto mt-7 max-w-[600px] text-[17px] leading-[1.5] text-ink">
         {d.line} <strong className="font-semibold">{d.lineBold}</strong>
       </p>
-      <p className="mt-5 text-[12px] text-[#86868B]">
+      <p className="mt-5 text-[12px] text-mute">
         {d.source.split('{month}')[0]}
         <MonthYear lang={lang} />
         {d.source.split('{month}')[1]}

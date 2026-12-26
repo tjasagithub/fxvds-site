@@ -82,6 +82,7 @@
     "plansLabel": "2. Choose your server",
     "flagship": "Flagship",
     "perMonth": "/mo.",
+    "priceThen": "for {months} months, then {price}",
     "vcpu": "vCPU",
     "dedicated": "dedicated · 3.6 GHz",
     "ram": "RAM",
@@ -244,6 +245,22 @@
     "offer": "{percent}% off your first {months} months",
     "barOffer": "with code {code}, already filled in at checkout.",
     "link": "See plans ›"
+  },
+  "winterOffer": {
+    "lead": "Don't want to wait?",
+    "leadPlans": "New here?",
+    "link": "Get 25% off your first 3 months ›",
+    "long": {
+      "days": "For new clients who order by 5 January ({n} days left).",
+      "tomorrow": "For new clients who order by 5 January (it ends tomorrow).",
+      "today": "For new clients who order today, until midnight (Berlin time)."
+    },
+    "short": {
+      "days": "Order by 5 January, {n} days left.",
+      "tomorrow": "Order by 5 January, it ends tomorrow.",
+      "today": "It ends today at midnight (Berlin time)."
+    },
+    "win": "If you win, your 6 free months come on top."
   },
   "giveaway": {
     "names": {

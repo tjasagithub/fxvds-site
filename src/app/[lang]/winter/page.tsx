@@ -15,6 +15,8 @@ import NextDraws from '@/components/site/NextDraws';
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://fxvds.com';
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
+  // Before the draw the page doesn't exist yet, and the browser tab must not say that the giveaway is over.
+  if (!GIVEAWAY_RESULT) return { title: 'Page not found – FXVDS', robots: { index: false } };
   const { lang: raw } = await params;
   const lang = isLocale(raw) ? raw : 'en';
   const w = (await getDictionary(lang)).winner;
