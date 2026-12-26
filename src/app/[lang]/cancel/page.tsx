@@ -5,11 +5,13 @@ import { getDictionary } from '@/lib/get-dictionary';
 import Nav from '@/components/site/Nav';
 import Footer from '@/components/site/Footer';
 import CancelForm from '@/components/site/CancelForm';
+import { ownAddress } from '@/lib/own-address';
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
-  const { lang } = await params;
-  const d = await getDictionary(isLocale(lang) ? lang : 'en');
-  return { title: `${d.cancel.title} – FXVDS`, robots: { index: false } };
+  const { lang: raw } = await params;
+  const lang = isLocale(raw) ? raw : 'en';
+  const d = await getDictionary(lang);
+  return { title: `${d.cancel.title} – FXVDS`, robots: { index: false }, alternates: ownAddress(lang, '/cancel') };
 }
 
 export default async function CancelPage({ params }: { params: Promise<{ lang: string }> }) {
