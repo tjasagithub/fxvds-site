@@ -22,7 +22,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
       {GIVEAWAY_ON && <GiveawayBar d={d.giveaway} />}
       <Nav d={d.nav} lang={lang} />
       <main id="main">
-        <Hero d={d.hero} />
+        <Hero d={d.hero} winter={GIVEAWAY_ON ? d.winterOffer : undefined} />
         <Dedicated d={d.dedicated} />
         <Features d={d.features} />
         <Plans d={d.plans} c={d.code} winter={d.winterOffer} lang={lang} />
