@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import type { Dictionary } from '@/lib/dictionary';
-import { winOpen } from '@/lib/win';
+import { WIN_CODE, winOpen } from '@/lib/win';
 
 type State = 'idle' | 'sending' | 'done' | 'error';
 
@@ -34,6 +34,15 @@ export default function WinForm({ d, lang }: { d: Dictionary['win']; lang: strin
       <div className={box} role="status">
         <p className="m-0 text-[22px] font-bold tracking-[-0.02em] text-navy">{open ? d.successTitle : d.closedTitle}</p>
         <p className="mb-0 mt-2 text-[17px] leading-[1.5] text-[#5B6275]">{open ? d.success : d.closed}</p>
+        <div className="mt-5 border-t border-[#E5E5EA] pt-4">
+          <p className="m-0 text-[17px] font-bold tracking-[-0.01em] text-navy">{d.afterTitle}</p>
+          <p className="mb-0 mt-1 text-[16px] leading-[1.5] text-[#5B6275]">
+            {d.tryText}{' '}
+            <a href={`/${lang}?code=${WIN_CODE}#plans`} className="whitespace-nowrap font-semibold text-emerald">
+              {d.tryLink}
+            </a>
+          </p>
+        </div>
       </div>
     );
   }

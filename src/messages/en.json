@@ -305,6 +305,7 @@
     "error": "That didn't work. Please check your name and email and try again.",
     "closedTitle": "This draw is closed.",
     "closed": "Thank you to everyone who took part. The winner gets an email from us.",
+    "afterTitle": "Want to start right away?",
     "fine": "Free to enter, no newsletter. 18+. One entry per person.",
     "termsLink": "Rules",
     "privacyLink": "Privacy",
@@ -371,7 +372,7 @@
         {
           "h": "Your data",
           "p": [
-            "We use your name and email address only to run this draw, to send you a short confirmation and to contact and announce the winner (Art. 6 (1) (b) GDPR). Your entry is sent to our mailbox at Zoho (EU). For the licence check we give the name and email address of the person drawn to the provider of Mirror Trading Manager. We pass on no other entries. We delete all entries by {delete}, except the winner's details, which we need to provide the prize. Your rights and our contact details are in our privacy policy."
+            "We use your name and email address only for this draw: to confirm your entry and to contact and announce the winner (Art. 6 (1) (b) GDPR). Our email provider stores your entry in the EU. Only the name and email address of the person drawn go to the provider of Mirror Trading Manager, to check the licence. We delete all entries by {delete}, except the winner's details. Your rights and our contact details are in our privacy policy."
           ]
         }
       ]
@@ -762,7 +763,7 @@
         {
           "h": "9. Winter giveaway",
           "p": [
-            "If you enter our winter giveaway, we process your email address to run the giveaway, to send you a short confirmation and to contact you if you win (Art. 6 (1) (b) GDPR). Your entry is sent to our mailbox at Zoho (EU). We delete all entries by 31 January 2027, except the winner's details, which we need to provide the prize."
+            "If you enter our winter giveaway, we process your email address to run the giveaway, to send you a short confirmation and to contact you if you win (Art. 6 (1) (b) GDPR). Our email provider stores your entry in the EU. We delete all entries by 31 January 2027, except the winner's details, which we need to provide the prize."
           ]
         }
       ]

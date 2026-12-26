@@ -305,6 +305,7 @@
     "error": "Das hat nicht geklappt. Bitte prüfen Sie Name und E-Mail-Adresse und versuchen Sie es erneut.",
     "closedTitle": "Diese Verlosung ist beendet.",
     "closed": "Danke an alle, die mitgemacht haben. Der Gewinner bekommt eine E-Mail von uns.",
+    "afterTitle": "Möchten Sie gleich loslegen?",
     "fine": "Kostenlos, kein Newsletter. Ab 18. Eine Teilnahme pro Person.",
     "termsLink": "Teilnahmebedingungen",
     "privacyLink": "Datenschutz",
@@ -371,7 +372,7 @@
         {
           "h": "Ihre Daten",
           "p": [
-            "Wir nutzen Ihren Namen und Ihre E-Mail-Adresse nur, um diese Verlosung durchzuführen, Ihnen eine kurze Bestätigung zu senden und den Gewinner zu benachrichtigen und bekannt zu geben (Art. 6 Abs. 1 lit. b DSGVO). Ihre Teilnahme wird an unser Postfach bei Zoho (EU) gesendet. Für die Lizenzprüfung geben wir Namen und E-Mail-Adresse der gezogenen Person an den Anbieter von Mirror Trading Manager. Andere Teilnahmen geben wir nicht weiter. Alle Teilnahmen löschen wir bis zum {delete}, außer den Daten des Gewinners, die wir für den Gewinn brauchen. Ihre Rechte und unsere Kontaktdaten stehen in unserer Datenschutzerklärung."
+            "Wir nutzen Ihren Namen und Ihre E-Mail-Adresse nur für diese Verlosung: um Ihre Teilnahme zu bestätigen und den Gewinner zu benachrichtigen und bekannt zu geben (Art. 6 Abs. 1 lit. b DSGVO). Unser E-Mail-Anbieter speichert Ihre Teilnahme in der EU. Nur Name und E-Mail-Adresse der gezogenen Person gehen an den Anbieter von Mirror Trading Manager, um die Lizenz zu prüfen. Alle Teilnahmen löschen wir bis zum {delete}, außer den Daten des Gewinners. Ihre Rechte und unsere Kontaktdaten stehen in unserer Datenschutzerklärung."
           ]
         }
       ]
@@ -762,7 +763,7 @@
         {
           "h": "9. Wintergewinnspiel",
           "p": [
-            "Wenn Sie an unserem Wintergewinnspiel teilnehmen, verarbeiten wir Ihre E-Mail-Adresse, um das Gewinnspiel durchzuführen, Ihnen eine kurze Bestätigung zu senden und Sie im Gewinnfall zu benachrichtigen (Art. 6 Abs. 1 lit. b DSGVO). Ihre Teilnahme wird an unser Postfach bei Zoho (EU) gesendet. Alle Teilnahmen löschen wir bis zum 31. Januar 2027, außer den Daten des Gewinners, die wir für den Gewinn brauchen."
+            "Wenn Sie an unserem Wintergewinnspiel teilnehmen, verarbeiten wir Ihre E-Mail-Adresse, um das Gewinnspiel durchzuführen, Ihnen eine kurze Bestätigung zu senden und Sie im Gewinnfall zu benachrichtigen (Art. 6 Abs. 1 lit. b DSGVO). Unser E-Mail-Anbieter speichert Ihre Teilnahme in der EU. Alle Teilnahmen löschen wir bis zum 31. Januar 2027, außer den Daten des Gewinners, die wir für den Gewinn brauchen."
           ]
         }
       ]

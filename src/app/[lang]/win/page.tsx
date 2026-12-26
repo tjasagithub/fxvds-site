@@ -7,7 +7,7 @@ import Nav from '@/components/site/Nav';
 import Footer from '@/components/site/Footer';
 import WinForm from '@/components/site/WinForm';
 import { Steps } from '@/components/site/Sections';
-import { DiscountCodeBar, KeepDiscountCode } from '@/components/site/DiscountCode';
+import { KeepDiscountCode } from '@/components/site/DiscountCode';
 
 /** Free yearly server for a trading community. Reached by link only (fxvds.com/win): not in the menu, not on Google. */
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://fxvds.com';
@@ -36,8 +36,8 @@ export default async function WinPage({ params }: { params: Promise<{ lang: stri
   const w = fillWin(d.win, lang);
   return (
     <>
+      {/* No green line here: this page is about the draw. The 30% comes after signing up and in the box below (Tjasa, 26 Dec, 15:04). */}
       <KeepDiscountCode fixed={WIN_CODE} />
-      <DiscountCodeBar d={d.code} fixed={WIN_CODE} href={`/${lang}?code=${WIN_CODE}#plans`} />
       <Nav d={d.nav} lang={lang} home={false} suffix="/win" />
       <main id="main">
         <section

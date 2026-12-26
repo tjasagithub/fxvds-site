@@ -34,9 +34,9 @@ export function KeepDiscountCode({ fixed }: { fixed?: string }) {
   return null;
 }
 
-/** Thin bar at the top, only for visitors who come through a link with a code, or on a page with its own code (`fixed`). */
-export function DiscountCodeBar({ d, fixed, href = '#plans' }: { d: Dictionary['code']; fixed?: string; href?: string }) {
-  const code = useDiscountCode() ?? fixed;
+/** Thin bar at the top, only for visitors who come through a link with a code. */
+export function DiscountCodeBar({ d }: { d: Dictionary['code'] }) {
+  const code = useDiscountCode();
   const known = code ? KNOWN_CODES[code] : undefined;
   // undefined = still asking Stripe, null = the code works but we can't say what it gives, false = there is no such code
   const [asked, setAsked] = useState<Offer | null | false | undefined>(undefined);
@@ -62,7 +62,7 @@ export function DiscountCodeBar({ d, fixed, href = '#plans' }: { d: Dictionary['
       {before}
       <strong className="font-bold">{code}</strong>
       {after}{' '}
-      <a href={href} className="whitespace-nowrap font-semibold text-white underline">
+      <a href="#plans" className="whitespace-nowrap font-semibold text-white underline">
         {d.link}
       </a>
     </div>
