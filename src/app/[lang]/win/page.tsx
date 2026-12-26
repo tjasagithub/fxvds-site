@@ -6,8 +6,9 @@ import { fillWin, WIN_CODE } from '@/lib/win';
 import Nav from '@/components/site/Nav';
 import Footer from '@/components/site/Footer';
 import WinForm from '@/components/site/WinForm';
+import Rules from '@/components/site/Rules';
 import { Steps } from '@/components/site/Sections';
-import { DiscountCodeBar, KeepDiscountCode } from '@/components/site/DiscountCode';
+import { KeepDiscountCode } from '@/components/site/DiscountCode';
 
 /** Free yearly server for a trading community. Reached by link only (fxvds.com/win): not in the menu, not on Google. */
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://fxvds.com';
@@ -36,8 +37,8 @@ export default async function WinPage({ params }: { params: Promise<{ lang: stri
   const w = fillWin(d.win, lang);
   return (
     <>
+      {/* No green line here: this page is about the draw. The 30% comes after signing up and in the box below (Tjasa, 26 Dec, 15:04). */}
       <KeepDiscountCode fixed={WIN_CODE} />
-      <DiscountCodeBar d={d.code} fixed={WIN_CODE} href={`/${lang}?code=${WIN_CODE}#plans`} />
       <Nav d={d.nav} lang={lang} home={false} suffix="/win" />
       <main id="main">
         <section
@@ -95,20 +96,8 @@ export default async function WinPage({ params }: { params: Promise<{ lang: stri
           </div>
         </section>
 
-        <section id="rules" className="scroll-mt-20 px-6 pb-20">
-          <div className="mx-auto max-w-[760px] border-t border-[#E5E5EA] pt-10">
-            <h2 className="m-0 text-[24px] font-extrabold tracking-[-0.03em]">{w.rules.title}</h2>
-            {w.rules.blocks.map((b) => (
-              <div key={b.h} className="mt-4">
-                <h3 className="m-0 text-[15px] font-semibold text-ink">{b.h}</h3>
-                {b.p.map((t) => (
-                  <p key={t} className="mb-0 mt-1 text-[15px] leading-[1.6] text-[#424245]">
-                    {t}
-                  </p>
-                ))}
-              </div>
-            ))}
-          </div>
+        <section className="px-6 pb-12">
+          <Rules d={w.rules} />
         </section>
       </main>
       <Footer d={d.footer} lang={lang} seo={d.seo} />
