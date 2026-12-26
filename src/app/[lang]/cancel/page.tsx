@@ -25,7 +25,7 @@ export default async function CancelPage({ params }: { params: Promise<{ lang: s
         <a href={`/${lang}`} className="text-[15px]">
           {d.legal.backHome}
         </a>
-        <h1 className="mt-6 text-[40px] font-extrabold tracking-[-0.04em] md:text-[48px]">{d.cancel.title}</h1>
+        <h1 className="mt-6 text-[40px] font-extrabold leading-[1.1] tracking-[-0.04em] md:text-[48px]">{d.cancel.title}</h1>
         <p className="mt-3 text-[17px] leading-[1.55] text-mute">{d.cancel.intro}</p>
         <CancelForm d={d.cancel} lang={lang} />
       </main>

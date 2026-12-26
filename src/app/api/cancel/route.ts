@@ -69,7 +69,10 @@ export async function POST(req: Request) {
         'The FXVDS Team',
       ];
 
+  // First the owner, so that no cancellation gets lost, then the confirmation for the client.
+  // If one of the two can't be sent, the page asks the client to write an email instead.
   try {
+    await notifyOwner(`Cancellation: ${contract}`, ['Cancellation received (website form)', ...lines.slice(2, -4)].join('\n'));
     await sendMail({
       to: email,
       subject: de ? 'Ihre Kündigung – FXVDS' : 'Your cancellation – FXVDS',
@@ -78,11 +81,6 @@ export async function POST(req: Request) {
   } catch (e) {
     console.error('Cancellation email failed', (e as Error).message);
     return json({ error: 'mail failed' }, 500);
-  }
-  try {
-    await notifyOwner(`Cancellation: ${contract}`, ['Cancellation received (website form)', ...lines.slice(2, -4)].join('\n'));
-  } catch (e) {
-    console.error('Owner note failed', (e as Error).message);
   }
   return json({ ok: true, receivedAt: when });
 }

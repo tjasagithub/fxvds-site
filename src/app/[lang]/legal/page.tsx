@@ -17,6 +17,10 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   return { title: `${d.legal.title} – FXVDS`, robots: { index: true, follow: true }, alternates: ownAddress(lang, '/legal') };
 }
 
+/** Our own addresses in the texts can be clicked. */
+const linked = (t: string) =>
+  t.split(/(fxvds\.com\/(?:en|de)\/[a-z]+)/).map((s, i) => (i % 2 ? <a key={i} href={`https://${s}`}>{s}</a> : s));
+
 function PartView({ id, part }: { id: string; part: Part }) {
   return (
     <section id={id} className="scroll-mt-20 border-t border-[#E5E5EA] pt-10">
@@ -36,7 +40,7 @@ function PartView({ id, part }: { id: string; part: Part }) {
           ) : (
             (b.p ?? []).map((t, j) => (
               <p key={j} className="mt-1 text-[16px] leading-[1.6] text-[#424245]">
-                {t}
+                {linked(t)}
               </p>
             ))
           )}

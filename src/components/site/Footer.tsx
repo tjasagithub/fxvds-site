@@ -20,8 +20,18 @@ export default function Footer({ d, lang, seo }: { d: Dictionary['footer']; lang
             <a href={l('terms')} className="text-[#424245]">{d.terms}</a>
             <a href={l('cookies')} className="text-[#424245]">{d.cookies}</a>
             <a href={l('imprint')} className="text-[#424245]">{d.imprint}</a>
-            <a href={`/${lang}/cancel`} className="font-semibold text-[#424245]">{d.cancel}</a>
           </span>
+        </div>
+        {/* Both buttons have to be easy to find on every page: § 312k BGB (cancel) and § 356a BGB (withdraw). */}
+        <div className="mt-4 flex flex-wrap gap-2 md:justify-end">
+          {[
+            ['/cancel', d.cancel],
+            ['/withdraw', d.withdraw],
+          ].map(([path, label]) => (
+            <a key={path} href={`/${lang}${path}`} className="rounded-full border border-[#86868B] bg-white px-[14px] py-[6px] font-semibold text-ink hover:no-underline">
+              {label}
+            </a>
+          ))}
         </div>
       </div>
     </footer>
