@@ -21,7 +21,8 @@
  *   ORDER_NOTIFY_EMAIL      who gets the order note, comma-separated (default info@fxvds.com)
  */
 import Stripe from 'stripe';
-import { firstNameOf, orderLang, orderSubject, readItems, renderOrderEmail, renderOrderText, renderOwnerNote, windowsName, type Order } from '@/lib/order';
+import { toOffer, type Coupon } from '@/lib/discount-code';
+import { firstNameOf, monthlyPrice, orderLang, orderSubject, readItems, renderOrderEmail, renderOrderText, renderOwnerNote, windowsName, type Order } from '@/lib/order';
 import { notifyOwner, sendMail } from '@/lib/mail';
 
 export const runtime = 'nodejs';
@@ -51,10 +52,14 @@ export async function POST(req: Request) {
 
   const subscriptionId = typeof session.subscription === 'string' ? session.subscription : session.subscription?.id ?? null;
   let trialEnd = '';
+  let firstPayment = 0;
   if (subscriptionId) {
     const sub = await stripe.subscriptions.retrieve(subscriptionId);
     if (sub.metadata?.fxvds_order_email_sent) return json({ duplicate: true }); // Stripe retried: already sent
-    if (sub.trial_end) trialEnd = new Date(sub.trial_end * 1000).toISOString().slice(0, 10);
+    if (sub.trial_end) {
+      trialEnd = new Date(sub.trial_end * 1000).toISOString().slice(0, 10);
+      firstPayment = sub.trial_end;
+    }
   }
 
   const field = (k: string) => {
@@ -66,7 +71,10 @@ export async function POST(req: Request) {
     .filter(Boolean)
     .join(', ');
   const name = session.customer_details?.name ?? '';
-  const items = readItems((session.line_items?.data ?? []) as unknown as Parameters<typeof readItems>[0]);
+  const lines = (session.line_items?.data ?? []) as unknown as Parameters<typeof readItems>[0];
+  const items = readItems(lines);
+  const used = (session.discounts ?? [])[0] as unknown as { coupon?: Coupon | null; promotion_code?: { coupon?: Coupon; promotion?: { coupon?: Coupon } } | string | null } | undefined;
+  const usedCode = typeof used?.promotion_code === 'object' ? used.promotion_code : null;
 
   const order: Order = {
     livemode: session.livemode,
@@ -85,6 +93,9 @@ export async function POST(req: Request) {
     promo,
     trialEnd,
     lang: orderLang(session.locale, session.customer_details?.address?.country ?? ''),
+    monthly: monthlyPrice(lines),
+    offer: toOffer(usedCode?.coupon ?? usedCode?.promotion?.coupon ?? used?.coupon),
+    firstPayment,
   };
 
   const portal = process.env.BILLING_PORTAL_URL || 'https://fxvds.com';

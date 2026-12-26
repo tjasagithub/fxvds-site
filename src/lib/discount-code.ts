@@ -33,3 +33,13 @@ export const KNOWN_CODES: Record<string, Offer> = { ANTONNEL30: { percent: 30, m
 
 /** Coupons in Stripe by id, in case Stripe names only the id: partner codes, Anton's code and the winter offer (until 5 Jan 2027). */
 export const KNOWN_COUPONS: Record<string, Offer> = { udl4IEz5: { percent: 20, months: 3 }, NoxKBBQ2: { percent: 30, months: 3 }, WINTER25: { percent: 25, months: 3 } };
+
+/** A coupon as Stripe sends it: with its details, or only the id. */
+export type Coupon = string | { id: string; percent_off: number | null; duration: string; duration_in_months: number | null };
+
+export function toOffer(c: Coupon | null | undefined): Offer | null {
+  if (!c) return null;
+  if (typeof c === 'string') return KNOWN_COUPONS[c] ?? null;
+  if (c.percent_off && c.duration === 'repeating' && c.duration_in_months) return { percent: c.percent_off, months: c.duration_in_months };
+  return KNOWN_COUPONS[c.id] ?? null;
+}

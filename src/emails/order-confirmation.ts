@@ -41,6 +41,7 @@ export const orderConfirmationHtml = `<!DOCTYPE html>
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:14px; line-height:1.6;">
           <tr><td style="color:#8A93A3; width:110px; padding:3px 0;">Server</td><td style="color:#0B0E14; font-weight:bold; padding:3px 0;">{plan} · {location}</td></tr>
           <tr><td style="color:#8A93A3; padding:3px 0;">Add-ons</td><td style="color:#0B0E14; padding:3px 0;">{addons}</td></tr>
+          {contract_rows}
         </table>
       </td></tr>
     </table>
@@ -126,7 +127,7 @@ export const orderConfirmationHtml = `<!DOCTYPE html>
   </td></tr>
 
 </table>
-
+{legal}
 </td></tr>
 </table>
 </body>
