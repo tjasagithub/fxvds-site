@@ -241,12 +241,8 @@
   },
   "code": {
     "bar": "Ihr Code {code} ist bei der Bestellung schon eingetragen.",
-    "offers": {
-      "ANTONNEL30": [
-        "30 % Rabatt in den ersten 3 Monaten",
-        "mit dem Code {code}, bei der Bestellung schon eingetragen."
-      ]
-    },
+    "offer": "{percent} % Rabatt in den ersten {months} Monaten",
+    "barOffer": "mit dem Code {code}, bei der Bestellung schon eingetragen.",
     "link": "Pakete ansehen ›"
   },
   "giveaway": {

@@ -241,12 +241,8 @@
   },
   "code": {
     "bar": "Your code {code} is already filled in at checkout.",
-    "offers": {
-      "ANTONNEL30": [
-        "30% off your first 3 months",
-        "with code {code}, already filled in at checkout."
-      ]
-    },
+    "offer": "{percent}% off your first {months} months",
+    "barOffer": "with code {code}, already filled in at checkout.",
     "link": "See plans ›"
   },
   "giveaway": {
