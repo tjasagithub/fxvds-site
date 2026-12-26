@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { isLocale } from '@/i18n.config';
 import { getDictionary } from '@/lib/get-dictionary';
+import { GIVEAWAY_RESULT } from '@/lib/giveaway';
 import Nav from '@/components/site/Nav';
 import Footer from '@/components/site/Footer';
 
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
 
 export default async function WinnerPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
-  if (!isLocale(lang)) notFound();
+  if (!isLocale(lang) || !GIVEAWAY_RESULT) notFound();
   const d = await getDictionary(lang);
   const w = d.winner;
   const name = process.env.GIVEAWAY_WINNER?.trim();
