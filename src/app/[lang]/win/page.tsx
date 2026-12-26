@@ -54,7 +54,7 @@ export default async function WinPage({ params }: { params: Promise<{ lang: stri
                 <span className="f-gold-text block pb-[0.12em]">{w.title2}</span>
               </h1>
               <p className="mx-auto mb-0 mt-4 max-w-[500px] text-[18px] leading-[1.5] text-navy lg:mx-0">{w.text}</p>
-              <WinForm d={w} lang={lang} />
+              <WinForm d={w} next={d.next} lang={lang} />
             </div>
             <div aria-hidden="true" className="relative mx-auto h-[260px] w-[260px] lg:h-[320px] lg:w-[320px]">
               <div className="absolute inset-[10px] rounded-[64px] opacity-75 blur-[28px]" style={{ background: ring }} />

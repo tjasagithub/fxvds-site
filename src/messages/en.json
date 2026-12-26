@@ -287,6 +287,50 @@
     "offerText": "You can still get your server for free: get your own FXVDS code and share it with other traders. They get 20% off for 3 months, and you get 1 free month for every new client who stays for at least 1 paid month.",
     "button": "Write \"Partner\" to us on Telegram"
   },
+  "next": {
+    "title": "Join our next draws",
+    "text": "Leave your email and you're in automatically.",
+    "placeholder": "Your email",
+    "consent": "Yes, let me join the next draws automatically and send me your offers by email. I can unsubscribe anytime.",
+    "button": "Sign me up",
+    "sending": "Sending…",
+    "doneTitle": "Almost done!",
+    "done": "Please click the button in the email we've just sent you. Then you're in.",
+    "error": "That didn't work. Please check your email address and try again.",
+    "fine": "Emails from FXVDS about our draws and servers. Free, 18+.",
+    "privacyLink": "Privacy",
+    "mailSubject": "Please confirm: next FXVDS draws",
+    "mailBody": [
+      "Hi,",
+      "please confirm that you want to join our next draws automatically and get our offers by email:",
+      "{link}",
+      "The link works for 7 days. If this wasn't you, just ignore this email and nothing happens.",
+      "FXVDS"
+    ],
+    "mailButton": "Yes, sign me up",
+    "confirm": {
+      "metaTitle": "Next draws – FXVDS",
+      "wait": "One moment…",
+      "okTitle": "You're in!",
+      "ok": "You'll join our next draws automatically and get our offers by email. You can unsubscribe anytime with the link in every email.",
+      "oldTitle": "This link doesn't work any more.",
+      "old": "Just sign up again:",
+      "failTitle": "That didn't work.",
+      "fail": "Please try again in a moment, or write to info@fxvds.com.",
+      "retry": "Try again",
+      "noscript": "Please turn on JavaScript in your browser, or write to info@fxvds.com."
+    },
+    "stop": {
+      "metaTitle": "Unsubscribe – FXVDS",
+      "title": "Unsubscribe",
+      "text": "You won't get any more offers from us, and you won't be in our next draws.",
+      "button": "Unsubscribe",
+      "sending": "Sending…",
+      "doneTitle": "You're unsubscribed.",
+      "done": "We won't send you any more emails about draws and offers. If you have a server with us, you still get the emails about your server.",
+      "error": "That didn't work. Please try again or write to info@fxvds.com."
+    }
+  },
   "win": {
     "metaTitle": "Win a trading server, free for one year – FXVDS",
     "metaDescription": "For Mirror Trading Manager users: enter your name and email by {last}. We draw one winner on {draw}.",
@@ -453,7 +497,7 @@
   },
   "legal": {
     "title": "Legal information",
-    "updated": "As of 25 December 2026",
+    "updated": "As of 6 January 2027",
     "backHome": "‹ Back to fxvds.com",
     "toc": {
       "imprint": "Imprint",
@@ -761,6 +805,13 @@
           "h": "9. Winter giveaway",
           "p": [
             "If you enter our winter giveaway, we process your email address to run the giveaway, to send you a short confirmation and to contact you if you win (Art. 6 (1) (b) GDPR). Your entry is sent to our mailbox at Zoho (EU). We delete all entries by 31 January 2027, except the winner's details, which we need to provide the prize."
+          ]
+        },
+        {
+          "h": "10. Next draws and offers by email",
+          "p": [
+            "If you sign up for our next draws and offers, we use your email address to enter you in our draws and to send you offers for our servers by email (your consent, Art. 6 (1) (a) GDPR). You are only on the list after you have confirmed it in the email we send you. We keep your email address, your language and the time of your sign-up and confirmation in our mailbox at Zoho (EU).",
+            "You can withdraw your consent anytime, with the link in every email or by writing to info@fxvds.com. Then we take you off the list. After that we keep only the proof of your consent, for up to 3 years (Art. 6 (1) (f) GDPR)."
           ]
         }
       ]

@@ -287,6 +287,50 @@
     "offerText": "Sie können Ihren Server trotzdem kostenlos bekommen: Holen Sie sich Ihren eigenen FXVDS-Code und teilen Sie ihn mit anderen Tradern. Diese bekommen 20 % Rabatt für 3 Monate, und Sie bekommen 1 Gratismonat für jeden neuen Kunden, der mindestens 1 bezahlten Monat bleibt.",
     "button": "Schreiben Sie uns „Partner“ auf Telegram"
   },
+  "next": {
+    "title": "Bei den nächsten Verlosungen dabei sein",
+    "text": "Tragen Sie Ihre E-Mail-Adresse ein, und Sie sind automatisch dabei.",
+    "placeholder": "Ihre E-Mail-Adresse",
+    "consent": "Ja, ich möchte automatisch an den nächsten Verlosungen teilnehmen und Ihre Angebote per E-Mail bekommen. Ich kann mich jederzeit abmelden.",
+    "button": "Anmelden",
+    "sending": "Wird gesendet…",
+    "doneTitle": "Fast fertig!",
+    "done": "Bitte klicken Sie auf den Button in der E-Mail, die wir Ihnen gerade geschickt haben. Dann sind Sie dabei.",
+    "error": "Das hat nicht geklappt. Bitte prüfen Sie Ihre E-Mail-Adresse und versuchen Sie es erneut.",
+    "fine": "E-Mails von FXVDS zu unseren Verlosungen und Servern. Kostenlos, ab 18.",
+    "privacyLink": "Datenschutz",
+    "mailSubject": "Bitte bestätigen: nächste FXVDS-Verlosungen",
+    "mailBody": [
+      "Hallo,",
+      "bitte bestätigen Sie, dass Sie automatisch an unseren nächsten Verlosungen teilnehmen und unsere Angebote per E-Mail bekommen möchten:",
+      "{link}",
+      "Der Link funktioniert 7 Tage. Wenn Sie das nicht waren, ignorieren Sie diese E-Mail einfach. Dann passiert nichts.",
+      "FXVDS"
+    ],
+    "mailButton": "Ja, anmelden",
+    "confirm": {
+      "metaTitle": "Nächste Verlosungen – FXVDS",
+      "wait": "Einen Moment…",
+      "okTitle": "Sie sind dabei!",
+      "ok": "Sie nehmen automatisch an unseren nächsten Verlosungen teil und bekommen unsere Angebote per E-Mail. Sie können sich jederzeit über den Link in jeder E-Mail abmelden.",
+      "oldTitle": "Dieser Link funktioniert nicht mehr.",
+      "old": "Melden Sie sich einfach noch einmal an:",
+      "failTitle": "Das hat nicht geklappt.",
+      "fail": "Bitte versuchen Sie es gleich noch einmal oder schreiben Sie an info@fxvds.com.",
+      "retry": "Noch einmal versuchen",
+      "noscript": "Bitte schalten Sie JavaScript in Ihrem Browser ein oder schreiben Sie an info@fxvds.com."
+    },
+    "stop": {
+      "metaTitle": "Abmelden – FXVDS",
+      "title": "Abmelden",
+      "text": "Sie bekommen dann keine Angebote mehr von uns und nehmen nicht an unseren nächsten Verlosungen teil.",
+      "button": "Abmelden",
+      "sending": "Wird gesendet…",
+      "doneTitle": "Sie sind abgemeldet.",
+      "done": "Wir senden Ihnen keine E-Mails mehr zu Verlosungen und Angeboten. Wenn Sie einen Server bei uns haben, bekommen Sie die E-Mails zu Ihrem Server weiterhin.",
+      "error": "Das hat nicht geklappt. Bitte versuchen Sie es erneut oder schreiben Sie an info@fxvds.com."
+    }
+  },
   "win": {
     "metaTitle": "Trading-Server gewinnen, ein Jahr kostenlos – FXVDS",
     "metaDescription": "Für Nutzer von Mirror Trading Manager: Tragen Sie bis zum {last} Namen und E-Mail-Adresse ein. Am {draw} losen wir einen Gewinner aus.",
@@ -453,7 +497,7 @@
   },
   "legal": {
     "title": "Rechtliches",
-    "updated": "Stand: 25. Dezember 2026",
+    "updated": "Stand: 6. Januar 2027",
     "backHome": "‹ Zurück zu fxvds.com",
     "toc": {
       "imprint": "Impressum",
@@ -761,6 +805,13 @@
           "h": "9. Wintergewinnspiel",
           "p": [
             "Wenn Sie an unserem Wintergewinnspiel teilnehmen, verarbeiten wir Ihre E-Mail-Adresse, um das Gewinnspiel durchzuführen, Ihnen eine kurze Bestätigung zu senden und Sie im Gewinnfall zu benachrichtigen (Art. 6 Abs. 1 lit. b DSGVO). Ihre Teilnahme wird an unser Postfach bei Zoho (EU) gesendet. Alle Teilnahmen löschen wir bis zum 31. Januar 2027, außer den Daten des Gewinners, die wir für den Gewinn brauchen."
+          ]
+        },
+        {
+          "h": "10. Nächste Verlosungen und Angebote per E-Mail",
+          "p": [
+            "Wenn Sie sich für unsere nächsten Verlosungen und Angebote anmelden, nutzen wir Ihre E-Mail-Adresse, um Sie an unseren Verlosungen teilnehmen zu lassen und Ihnen Angebote zu unseren Servern per E-Mail zu senden (Ihre Einwilligung, Art. 6 Abs. 1 lit. a DSGVO). Auf der Liste stehen Sie erst, wenn Sie die Anmeldung in der E-Mail bestätigt haben, die wir Ihnen senden. Wir speichern Ihre E-Mail-Adresse, Ihre Sprache und den Zeitpunkt der Anmeldung und der Bestätigung in unserem Postfach bei Zoho (EU).",
+            "Sie können Ihre Einwilligung jederzeit widerrufen, über den Link in jeder E-Mail oder per Nachricht an info@fxvds.com. Dann nehmen wir Sie von der Liste. Danach bewahren wir nur den Nachweis Ihrer Einwilligung auf, höchstens 3 Jahre (Art. 6 Abs. 1 lit. f DSGVO)."
           ]
         }
       ]

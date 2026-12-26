@@ -3,11 +3,12 @@
 import { useEffect, useState } from 'react';
 import type { Dictionary } from '@/lib/dictionary';
 import { winOpen } from '@/lib/win';
+import NextDraws from '@/components/site/NextDraws';
 
 type State = 'idle' | 'sending' | 'done' | 'error';
 
-/** Name + email for the free yearly server; shows "closed" by itself after the last day. */
-export default function WinForm({ d, lang }: { d: Dictionary['win']; lang: string }) {
+/** Name + email for the free yearly server; shows "closed" and the sign-up for the next draws by itself after the last day. */
+export default function WinForm({ d, next, lang }: { d: Dictionary['win']; next: Dictionary['next']; lang: string }) {
   const [open, setOpen] = useState(true);
   const [state, setState] = useState<State>('idle');
   useEffect(() => setOpen(winOpen()), []);
@@ -31,9 +32,16 @@ export default function WinForm({ d, lang }: { d: Dictionary['win']; lang: strin
   const box = 'mx-auto mt-8 max-w-[440px] rounded-[24px] bg-white p-6 text-left shadow-[0_18px_50px_rgba(11,42,31,.12)] lg:mx-0';
   if (!open || state === 'done') {
     return (
-      <div className={box} role="status">
-        <p className="m-0 text-[22px] font-bold tracking-[-0.02em] text-navy">{open ? d.successTitle : d.closedTitle}</p>
-        <p className="mb-0 mt-2 text-[17px] leading-[1.5] text-[#5B6275]">{open ? d.success : d.closed}</p>
+      <div className={box}>
+        <div role="status">
+          <p className="m-0 text-[22px] font-bold tracking-[-0.02em] text-navy">{open ? d.successTitle : d.closedTitle}</p>
+          <p className="mb-0 mt-2 text-[17px] leading-[1.5] text-[#5B6275]">{open ? d.success : d.closed}</p>
+        </div>
+        {!open && (
+          <div className="mt-6 border-t border-[#E5E5EA] pt-6">
+            <NextDraws d={next} lang={lang} from="win" />
+          </div>
+        )}
       </div>
     );
   }
