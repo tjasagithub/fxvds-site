@@ -52,6 +52,10 @@ export function middleware(request: NextRequest) {
     return NextResponse.redirect(home, 307); // not remembered by the browser
   }
 
+  // Result of the winter giveaway: /winner → home page with a small window (WinnerPopup)
+  const winner = pathname.match(/^(?:\/(en|de))?\/winner\/?$/i);
+  if (winner) return NextResponse.redirect(new URL(`/${winner[1]?.toLowerCase() ?? getLocale(request)}?winner`, request.url), 307);
+
   // Check if there is any supported locale in the pathname
   const pathnameIsMissingLocale = i18n.locales.every(
     locale => !pathname.startsWith(`/${locale}/`) && pathname !== `/${locale}`
