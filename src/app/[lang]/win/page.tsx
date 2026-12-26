@@ -6,6 +6,7 @@ import { fillWin, WIN_CODE } from '@/lib/win';
 import Nav from '@/components/site/Nav';
 import Footer from '@/components/site/Footer';
 import WinForm from '@/components/site/WinForm';
+import Rules from '@/components/site/Rules';
 import { Steps } from '@/components/site/Sections';
 import { KeepDiscountCode } from '@/components/site/DiscountCode';
 
@@ -95,20 +96,8 @@ export default async function WinPage({ params }: { params: Promise<{ lang: stri
           </div>
         </section>
 
-        <section id="rules" className="scroll-mt-20 px-6 pb-20">
-          <div className="mx-auto max-w-[760px] border-t border-[#E5E5EA] pt-10">
-            <h2 className="m-0 text-[24px] font-extrabold tracking-[-0.03em]">{w.rules.title}</h2>
-            {w.rules.blocks.map((b) => (
-              <div key={b.h} className="mt-4">
-                <h3 className="m-0 text-[15px] font-semibold text-ink">{b.h}</h3>
-                {b.p.map((t) => (
-                  <p key={t} className="mb-0 mt-1 text-[15px] leading-[1.6] text-[#424245]">
-                    {t}
-                  </p>
-                ))}
-              </div>
-            ))}
-          </div>
+        <section className="px-6 pb-12">
+          <Rules d={w.rules} />
         </section>
       </main>
       <Footer d={d.footer} lang={lang} seo={d.seo} />
