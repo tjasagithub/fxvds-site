@@ -276,6 +276,17 @@
       "Ihr FXVDS-Team"
     ]
   },
+  "winner": {
+    "metaTitle": "Das Gewinnspiel ist vorbei – FXVDS",
+    "metaDescription": "Das FXVDS-Gewinnspiel ist vorbei. Sehen Sie, wer gewonnen hat.",
+    "eyebrow": "Wintergewinnspiel",
+    "title": "Das Gewinnspiel ist vorbei. Herzlichen Glückwunsch, {name}!",
+    "titleNoName": "Das Gewinnspiel ist vorbei. Herzlichen Glückwunsch an den Gewinner oder die Gewinnerin!",
+    "thanks": "Danke an alle, die mitgemacht haben!",
+    "offerTitle": "Nicht gewonnen?",
+    "offerText": "Sie können Ihren Server trotzdem kostenlos bekommen: Holen Sie sich Ihren eigenen FXVDS-Code und teilen Sie ihn mit anderen Tradern. Diese bekommen 20 % Rabatt für 3 Monate, und Sie bekommen 1 Gratismonat für jeden neuen Kunden, der mindestens 1 bezahlten Monat bleibt.",
+    "button": "Schreiben Sie uns „Partner“ auf Telegram"
+  },
   "win": {
     "metaTitle": "Trading-Server gewinnen, ein Jahr kostenlos – FXVDS",
     "metaDescription": "Für Nutzer von Mirror Trading Manager: Tragen Sie bis zum {last} Namen und E-Mail-Adresse ein. Am {draw} losen wir einen Gewinner aus.",
