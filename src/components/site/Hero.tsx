@@ -36,7 +36,7 @@ export default function Hero({ d, winter }: { d: Dictionary['hero']; winter?: Di
         </div>
         {/* The room is kept free, so nothing jumps when the line appears. */}
         {winter && (
-          <div className="mt-6 min-h-[72px] sm:min-h-[52px]">
+          <div className="mt-6 min-h-[92px] min-[390px]:min-h-[72px] sm:min-h-[76px] lg:min-h-[52px] max-sm:[&:lang(de)]:min-h-[94px]">
             <WinterOffer d={winter} place="hero" />
           </div>
         )}
