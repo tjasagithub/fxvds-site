@@ -332,11 +332,12 @@
         }
       ]
     },
-    "noLicence": "No licence?",
-    "noLicenceLink": "Get 30% off your first 3 months ›",
+    "directLead": "Or",
+    "directLink": "sign up directly and get 30% off your first 3 months ›",
     "tryTitle": "Don't want to wait?",
     "tryText": "30% off your first 3 months, for new clients. The code {code} is already filled in.",
     "tryLink": "See plans ›",
+    "tryNote": "Valid for all Antonnel users, free or paid.",
     "rules": {
       "title": "Rules of the draw",
       "blocks": [

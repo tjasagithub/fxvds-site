@@ -42,7 +42,7 @@ export default async function WinPage({ params }: { params: Promise<{ lang: stri
       <Nav d={d.nav} lang={lang} home={false} suffix="/win" />
       <main id="main">
         <section
-          className="overflow-hidden px-6 pb-16 pt-8 md:pt-16"
+          className="overflow-hidden px-6 pb-16 pt-6 md:pt-16"
           style={{
             background:
               'radial-gradient(55% 45% at 15% 5%,#F3EBD7 0%,rgba(243,235,215,0) 70%),radial-gradient(45% 45% at 90% 10%,#EEF5F0 0%,rgba(238,245,240,0) 70%),radial-gradient(60% 50% at 50% 100%,#E3F0E8 0%,rgba(227,240,232,0) 70%),#fff',
@@ -58,11 +58,11 @@ export default async function WinPage({ params }: { params: Promise<{ lang: stri
                 <span className="f-gold-text block pb-[0.12em]">{w.title2}</span>
               </h1>
               <p className="mx-auto mb-0 mt-4 max-w-[500px] text-[18px] leading-[1.5] text-navy lg:mx-0">{w.text}</p>
-              {/* One small line for people who can't join: without it they would just leave (Tjasa, 26 Dec, 15:30). */}
-              <p className="mb-0 mt-2 text-[15px] leading-[1.5] text-[#5B6275]">
-                {w.noLicence}{' '}
-                <a href={`/${lang}?code=${WIN_CODE}#plans`} className="whitespace-nowrap font-medium text-emerald">
-                  {w.noLicenceLink}
+              {/* One small line with the 30%, her words (Tjasa, 26 Dec, 15:35). Not "No licence?". */}
+              <p className="mb-0 mt-2 text-[15px] leading-[1.5] text-[#5B6275] [text-wrap:balance]">
+                {w.directLead}{' '}
+                <a href={`/${lang}?code=${WIN_CODE}#plans`} className="font-medium text-emerald">
+                  {w.directLink}
                 </a>
               </p>
               <WinForm d={w} lang={lang} />
@@ -100,6 +100,7 @@ export default async function WinPage({ params }: { params: Promise<{ lang: stri
                 {w.tryLink}
               </a>
             </p>
+            <p className="mb-0 mt-2 text-[14px] text-mute">{w.tryNote}</p>
           </div>
         </section>
 

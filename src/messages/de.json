@@ -332,11 +332,12 @@
         }
       ]
     },
-    "noLicence": "Keine Lizenz?",
-    "noLicenceLink": "30 % Rabatt für 3 Monate ›",
+    "directLead": "Oder",
+    "directLink": "direkt starten und 30 % Rabatt in den ersten 3 Monaten bekommen ›",
     "tryTitle": "Sie möchten nicht warten?",
     "tryText": "30 % Rabatt in den ersten 3 Monaten, für neue Kunden. Der Code {code} ist schon eingetragen.",
     "tryLink": "Pakete ansehen ›",
+    "tryNote": "Gilt für alle Nutzer von Antonnel, kostenlos oder bezahlt.",
     "rules": {
       "title": "Teilnahmebedingungen",
       "blocks": [
