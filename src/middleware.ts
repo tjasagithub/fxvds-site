@@ -3,6 +3,7 @@ import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 
 import { i18n } from '@/i18n.config';
+import { codeFromPath } from '@/lib/discount-code';
 
 import { match as matchLocale } from '@formatjs/intl-localematcher';
 import Negotiator from 'negotiator';
@@ -40,6 +41,15 @@ export function middleware(request: NextRequest) {
     pathname.match(/\.(svg|png|jpg|jpeg|gif|webp|ico|json|xml|txt)$/)
   ) {
     return;
+  }
+
+  // Short links with a discount code: /go/marco20 → /en?code=MARCO20 (a wrong code just opens the home page)
+  const code = codeFromPath(pathname);
+  if (code !== undefined) {
+    const inPath = i18n.locales.find((l) => pathname.toLowerCase().startsWith(`/${l}/`));
+    const home = new URL(`/${inPath ?? getLocale(request)}`, request.url);
+    if (code) home.searchParams.set('code', code);
+    return NextResponse.redirect(home, 307); // not remembered by the browser
   }
 
   // Check if there is any supported locale in the pathname

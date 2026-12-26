@@ -84,9 +84,10 @@ export const stripeLinks: Record<'en' | 'de', Record<PlanId, Record<LocationId, 
 };
 
 /** The checkout opens in the language of the page: English or German, never both. */
-export function checkoutUrl(plan: PlanId, location: LocationId, lang: string) {
+export function checkoutUrl(plan: PlanId, location: LocationId, lang: string, code?: string | null) {
   const l = lang === 'de' ? 'de' : 'en';
   const url = new URL(stripeLinks[l][plan][location]);
   url.searchParams.set('locale', l);
+  if (code) url.searchParams.set('prefilled_promo_code', code); // Stripe fills it in
   return url.toString();
 }

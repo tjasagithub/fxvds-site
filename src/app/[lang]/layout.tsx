@@ -3,6 +3,7 @@ import '@fontsource-variable/inter';
 import '../globals.css';
 import { getDictionary } from '@/lib/get-dictionary';
 import { i18n, isLocale } from '@/i18n.config';
+import { KeepDiscountCode } from '@/components/site/DiscountCode';
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://fxvds.com';
 
@@ -43,7 +44,10 @@ export default async function LangLayout({
   const lang = isLocale(raw) ? raw : i18n.defaultLocale;
   return (
     <html lang={lang}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <KeepDiscountCode />
+      </body>
     </html>
   );
 }

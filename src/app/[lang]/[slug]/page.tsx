@@ -5,6 +5,7 @@ import { getDictionary } from '@/lib/get-dictionary';
 import Nav from '@/components/site/Nav';
 import Plans from '@/components/site/Plans';
 import Footer from '@/components/site/Footer';
+import { DiscountCodeBar } from '@/components/site/DiscountCode';
 
 /** Focused landing pages for Google searches (e.g. /de/forex-vps-deutschland). The home page is not affected. */
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://fxvds.com';
@@ -64,6 +65,7 @@ export default async function SeoPage({ params }: { params: Promise<{ lang: stri
 
   return (
     <>
+      <DiscountCodeBar d={d.code} />
       <Nav d={d.nav} lang={lang} home={false} />
       <main id="main">
         <section className="px-6 pb-14 pt-14 text-center md:pt-16">

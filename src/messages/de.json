@@ -239,6 +239,10 @@
     "email": "info@fxvds.com ›",
     "telegram": "Telegram @fxvds_support ›"
   },
+  "code": {
+    "bar": "Ihr Code {code} ist bei der Bestellung schon eingetragen.",
+    "link": "Pakete ansehen ›"
+  },
   "giveaway": {
     "names": {
       "christmas": "Weihnachtsgewinnspiel",

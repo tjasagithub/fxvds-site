@@ -1,0 +1,49 @@
+'use client';
+
+import { useEffect, useState } from 'react';
+import type { Dictionary } from '@/lib/dictionary';
+import { codeFromSearch } from '@/lib/discount-code';
+
+/** The code from the address (?code=MARCO20), or null. */
+export function useDiscountCode() {
+  const [code, setCode] = useState<string | null>(null);
+  useEffect(() => setCode(codeFromSearch(window.location.search)), []);
+  return code;
+}
+
+/** Keeps the code while somebody reads other pages or changes the language: it is added to links inside fxvds.com. */
+export function KeepDiscountCode() {
+  useEffect(() => {
+    const code = codeFromSearch(window.location.search);
+    if (!code) return;
+    const keep = (e: Event) => {
+      const a = (e.target as Element | null)?.closest?.('a[href]') as HTMLAnchorElement | null;
+      if (!a || a.getAttribute('href')?.startsWith('#')) return;
+      const url = new URL(a.href, window.location.href);
+      if (url.origin !== window.location.origin || url.searchParams.has('code')) return;
+      url.searchParams.set('code', code);
+      a.href = url.pathname + url.search + url.hash;
+    };
+    const events = ['pointerdown', 'click'] as const; // click also covers the keyboard
+    events.forEach((n) => document.addEventListener(n, keep, true));
+    return () => events.forEach((n) => document.removeEventListener(n, keep, true));
+  }, []);
+  return null;
+}
+
+/** Thin bar at the top, only for visitors who come through a link with a code. */
+export function DiscountCodeBar({ d }: { d: Dictionary['code'] }) {
+  const code = useDiscountCode();
+  if (!code) return null;
+  const [before, after] = d.bar.split('{code}');
+  return (
+    <div className="bg-emerald px-4 py-[9px] text-center text-[13px] text-white md:text-[14px]" data-code-bar>
+      {before}
+      <strong className="font-bold">{code}</strong>
+      {after}{' '}
+      <a href="#plans" className="whitespace-nowrap font-semibold text-white underline">
+        {d.link}
+      </a>
+    </div>
+  );
+}

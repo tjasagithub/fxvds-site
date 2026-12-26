@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import type { Dictionary } from '@/lib/dictionary';
 import { checkoutUrl, locations, plans, type LocationId } from '@/lib/plans';
 import { friendBoxOpen } from '@/lib/giveaway';
+import { useDiscountCode } from './DiscountCode';
 
 const eur = (n: number, lang: string) => (lang === 'de' ? `${n} €` : `€${n}`);
 const mail = (subject: string) => `mailto:info@fxvds.com?subject=${encodeURIComponent(subject)}`;
@@ -13,6 +14,7 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
   // The bring-a-friend box shows once the winter giveaway is over (6 Jan 2027), so the two offers never show together.
   const [friendOn, setFriendOn] = useState(false);
   useEffect(() => setFriendOn(friendBoxOpen()), []);
+  const code = useDiscountCode(); // from a link like fxvds.com/go/marco20
   const surcharge = locations.find((l) => l.id === loc)?.surcharge ?? 0;
   const locName = d.locations[loc];
 
@@ -80,13 +82,13 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
             <div className="mt-3 text-[21px] font-bold tracking-[-0.02em]">{p.diskGb} GB</div>
             <div className="mt-[2px] text-[14px] text-mute">{d.nvme}</div>
             <a
-              href={checkoutUrl(p.id, loc, lang)}
+              href={checkoutUrl(p.id, loc, lang, code)}
               className="f-btn mt-6 rounded-full bg-emerald px-[22px] py-[10px] text-[15px] font-medium text-white"
               data-plan={p.id}
               data-location={loc}
-              data-href-germany={checkoutUrl(p.id, 'germany', lang)}
-              data-href-new_york={checkoutUrl(p.id, 'new_york', lang)}
-              data-href-london={checkoutUrl(p.id, 'london', lang)}
+              data-href-germany={checkoutUrl(p.id, 'germany', lang, code)}
+              data-href-new_york={checkoutUrl(p.id, 'new_york', lang, code)}
+              data-href-london={checkoutUrl(p.id, 'london', lang, code)}
             >
               {p.noTrial ? d.ctaNoTrial : d.cta}
             </a>
