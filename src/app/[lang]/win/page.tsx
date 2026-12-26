@@ -2,11 +2,12 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { isLocale } from '@/i18n.config';
 import { getDictionary } from '@/lib/get-dictionary';
-import { fillWin } from '@/lib/win';
+import { fillWin, WIN_CODE } from '@/lib/win';
 import Nav from '@/components/site/Nav';
 import Footer from '@/components/site/Footer';
 import WinForm from '@/components/site/WinForm';
 import { Steps } from '@/components/site/Sections';
+import { DiscountCodeBar, KeepDiscountCode } from '@/components/site/DiscountCode';
 
 /** Free yearly server for a trading community. Reached by link only (fxvds.com/win): not in the menu, not on Google. */
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://fxvds.com';
@@ -35,6 +36,8 @@ export default async function WinPage({ params }: { params: Promise<{ lang: stri
   const w = fillWin(d.win, lang);
   return (
     <>
+      <KeepDiscountCode fixed={WIN_CODE} />
+      <DiscountCodeBar d={d.code} fixed={WIN_CODE} href={`/${lang}?code=${WIN_CODE}#plans`} />
       <Nav d={d.nav} lang={lang} home={false} suffix="/win" />
       <main id="main">
         <section
@@ -85,7 +88,7 @@ export default async function WinPage({ params }: { params: Promise<{ lang: stri
             <p className="m-0 text-[24px] font-bold tracking-[-0.02em]">{w.tryTitle}</p>
             <p className="mb-0 mt-2 text-[17px] text-mute">
               {w.tryText}{' '}
-              <a href={`/${lang}#plans`} className="font-medium">
+              <a href={`/${lang}?code=${WIN_CODE}#plans`} className="font-medium">
                 {w.tryLink}
               </a>
             </p>

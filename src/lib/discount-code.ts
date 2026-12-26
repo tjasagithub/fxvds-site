@@ -24,3 +24,12 @@ export function codeFromPath(pathname: string): string | null | undefined {
     return null;
   }
 }
+
+/** What a code gives: percent off for the first months. */
+export type Offer = { percent: number; months: number };
+
+/** Codes the page knows by itself, so their line is there at once. */
+export const KNOWN_CODES: Record<string, Offer> = { ANTONNEL30: { percent: 30, months: 3 } };
+
+/** Coupons in Stripe by id, in case Stripe names only the id: partner codes and Anton's code. */
+export const KNOWN_COUPONS: Record<string, Offer> = { udl4IEz5: { percent: 20, months: 3 }, NoxKBBQ2: { percent: 30, months: 3 } };
