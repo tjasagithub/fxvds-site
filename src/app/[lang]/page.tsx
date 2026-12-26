@@ -25,11 +25,11 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         <Hero d={d.hero} />
         <Dedicated d={d.dedicated} />
         <Features d={d.features} />
-        <Plans d={d.plans} lang={lang} />
+        <Plans d={d.plans} c={d.code} winter={d.winterOffer} lang={lang} />
         <Steps d={d.steps} />
         <Compare d={d.compare} lang={lang} />
         <Security d={d.security} />
-        {GIVEAWAY_ON && <Giveaway d={d.giveaway} lang={lang} />}
+        {GIVEAWAY_ON && <Giveaway d={d.giveaway} offer={d.winterOffer} lang={lang} />}
         <Faq d={d.faq} />
         <Contact d={d.contact} />
       </main>

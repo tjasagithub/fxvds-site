@@ -96,7 +96,7 @@ export default async function SeoPage({ params }: { params: Promise<{ lang: stri
           </div>
         </section>
 
-        <Plans d={d.plans} lang={lang} />
+        <Plans d={d.plans} c={d.code} winter={d.winterOffer} lang={lang} />
 
         <section className="mx-auto max-w-[760px] px-6 pb-20 pt-[72px]">
           <h2 className="mb-6 text-center text-[28px] font-extrabold tracking-[-0.03em] md:text-[34px]">{p.faqTitle}</h2>

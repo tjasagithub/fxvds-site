@@ -4,17 +4,23 @@ import { useEffect, useState } from 'react';
 import type { Dictionary } from '@/lib/dictionary';
 import { checkoutUrl, locations, plans, type LocationId } from '@/lib/plans';
 import { friendBoxOpen } from '@/lib/giveaway';
-import { useDiscountCode } from './DiscountCode';
+import { CodeText, useCodeOffer } from './DiscountCode';
+import { WINTER_CODE } from '@/lib/winter-offer';
+import WinterOffer, { WinterDays } from './WinterOffer';
 
-const eur = (n: number, lang: string) => (lang === 'de' ? `${n} €` : `€${n}`);
+/** €90, €22.50 / 90 €, 22,50 € */
+const eur = (n: number, lang: string) => {
+  const t = Number.isInteger(n) ? String(n) : n.toFixed(2);
+  return lang === 'de' ? `${t.replace('.', ',')} €` : `€${t}`;
+};
 const mail = (subject: string) => `mailto:info@fxvds.com?subject=${encodeURIComponent(subject)}`;
 
-export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: string }) {
+export default function Plans({ d, c, winter, lang }: { d: Dictionary['plans']; c: Dictionary['code']; winter: Dictionary['winterOffer']; lang: string }) {
   const [loc, setLoc] = useState<LocationId>('germany');
   // The bring-a-friend box shows once the winter giveaway is over (6 Jan 2027), so the two offers never show together.
   const [friendOn, setFriendOn] = useState(false);
   useEffect(() => setFriendOn(friendBoxOpen()), []);
-  const code = useDiscountCode(); // from a link like fxvds.com/go/marco20
+  const { code, offer } = useCodeOffer(); // from a link like fxvds.com/go/marco20
   const surcharge = locations.find((l) => l.id === loc)?.surcharge ?? 0;
   const locName = d.locations[loc];
 
@@ -22,6 +28,14 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
     <section id="plans" className="bg-cloud px-6 py-[72px] md:py-[72px]">
       <h2 className="m-0 text-center text-[32px] font-extrabold leading-[1.07] tracking-[-0.04em] md:text-[40px]">{d.title}</h2>
       <p className="mt-4 text-center text-[19px] text-mute">{d.sub}</p>
+      <WinterOffer d={winter} place="plans" />
+      {/* Whoever comes from "Get 30% off ›" lands here: the green bar is far up, so the discount has to be visible here too. */}
+      {code && offer !== undefined && offer !== false && (
+        <p className="mx-auto mb-0 mt-3 max-w-[640px] text-center text-[16px] text-emerald [text-wrap:balance]" data-code-line>
+          <CodeText d={c} code={code} offer={offer} />
+          {code === WINTER_CODE && <WinterDays d={winter} />}
+        </p>
+      )}
 
       <div className="mt-10 flex flex-col items-center gap-3">
         <span id="loc-label" className="text-[17px] font-bold tracking-[-0.01em] text-ink md:text-[19px]">
@@ -66,9 +80,16 @@ export default function Plans({ d, lang }: { d: Dictionary['plans']; lang: strin
             </div>
             <div className="text-[20px] font-bold tracking-[-0.02em]">{p.name}</div>
             <div className="mt-2 text-[30px] font-extrabold tracking-[-0.03em]">
-              <span data-price={p.price}>{eur(p.price + surcharge, lang)}</span>
+              <span data-price={p.price} className={offer ? 'text-emerald' : undefined}>
+                {eur(((p.price + surcharge) * (100 - (offer ? offer.percent : 0))) / 100, lang)}
+              </span>
               <span className="text-[15px] font-medium text-mute">{d.perMonth}</span>
             </div>
+            {offer && (
+              <div className="mb-1 text-[14px] font-medium text-ink" data-then>
+                {d.priceThen.replace('{months}', String(offer.months)).replace('{price}', eur(p.price + surcharge, lang))}
+              </div>
+            )}
             <div className="h-5 text-[14px] text-mute" data-loc-note>
               {(surcharge > 0 ? d.locationNote : d.locationLine).replace('{location}', locName)}
             </div>
