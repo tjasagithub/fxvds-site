@@ -241,6 +241,12 @@
   },
   "code": {
     "bar": "Your code {code} is already filled in at checkout.",
+    "offers": {
+      "ANTONNEL30": [
+        "30% off your first 3 months",
+        "with code {code}, already filled in at checkout."
+      ]
+    },
     "link": "See plans ›"
   },
   "giveaway": {
@@ -330,7 +336,7 @@
       ]
     },
     "tryTitle": "Don't want to wait?",
-    "tryText": "Try FXVDS 2, 4 or 8 free for 7 days.",
+    "tryText": "30% off your first 3 months, for new clients. The code {code} is already filled in.",
     "tryLink": "See plans ›",
     "rules": {
       "title": "Rules of the draw",

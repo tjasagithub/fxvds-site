@@ -241,6 +241,12 @@
   },
   "code": {
     "bar": "Ihr Code {code} ist bei der Bestellung schon eingetragen.",
+    "offers": {
+      "ANTONNEL30": [
+        "30 % Rabatt in den ersten 3 Monaten",
+        "mit dem Code {code}, bei der Bestellung schon eingetragen."
+      ]
+    },
     "link": "Pakete ansehen ›"
   },
   "giveaway": {
@@ -330,7 +336,7 @@
       ]
     },
     "tryTitle": "Sie möchten nicht warten?",
-    "tryText": "Testen Sie FXVDS 2, 4 oder 8 sieben Tage kostenlos.",
+    "tryText": "30 % Rabatt in den ersten 3 Monaten, für neue Kunden. Der Code {code} ist schon eingetragen.",
     "tryLink": "Pakete ansehen ›",
     "rules": {
       "title": "Teilnahmebedingungen",

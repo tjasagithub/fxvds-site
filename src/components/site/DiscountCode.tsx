@@ -11,10 +11,13 @@ export function useDiscountCode() {
   return code;
 }
 
-/** Keeps the code while somebody reads other pages or changes the language: it is added to links inside fxvds.com. */
-export function KeepDiscountCode() {
+/**
+ * Keeps the code while somebody reads other pages or changes the language: it is added to links inside fxvds.com.
+ * `fixed`: a page made for one community carries its code also when it is not in the address (fxvds.com/win).
+ */
+export function KeepDiscountCode({ fixed }: { fixed?: string }) {
   useEffect(() => {
-    const code = codeFromSearch(window.location.search);
+    const code = codeFromSearch(window.location.search) ?? fixed;
     if (!code) return;
     const keep = (e: Event) => {
       const a = (e.target as Element | null)?.closest?.('a[href]') as HTMLAnchorElement | null;
@@ -27,21 +30,24 @@ export function KeepDiscountCode() {
     const events = ['pointerdown', 'click'] as const; // click also covers the keyboard
     events.forEach((n) => document.addEventListener(n, keep, true));
     return () => events.forEach((n) => document.removeEventListener(n, keep, true));
-  }, []);
+  }, [fixed]);
   return null;
 }
 
-/** Thin bar at the top, only for visitors who come through a link with a code. */
-export function DiscountCodeBar({ d }: { d: Dictionary['code'] }) {
-  const code = useDiscountCode();
+/** Thin bar at the top, only for visitors who come through a link with a code, or on a page with its own code (`fixed`). */
+export function DiscountCodeBar({ d, fixed, href = '#plans' }: { d: Dictionary['code']; fixed?: string; href?: string }) {
+  const code = useDiscountCode() ?? fixed;
   if (!code) return null;
-  const [before, after] = d.bar.split('{code}');
+  // Codes whose discount we know say it (d.offers); all others only say that the code is filled in.
+  const [offer, text] = (d.offers as Record<string, string[]>)[code] ?? ['', d.bar];
+  const [before, after] = text.split('{code}');
   return (
     <div className="bg-emerald px-4 py-[9px] text-center text-[13px] text-white md:text-[14px]" data-code-bar>
+      {offer && <strong className="font-bold">{offer} </strong>}
       {before}
       <strong className="font-bold">{code}</strong>
       {after}{' '}
-      <a href="#plans" className="whitespace-nowrap font-semibold text-white underline">
+      <a href={href} className="whitespace-nowrap font-semibold text-white underline">
         {d.link}
       </a>
     </div>
