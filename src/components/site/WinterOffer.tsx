@@ -19,10 +19,31 @@ function useDays() {
 const until = (t: { days: string; tomorrow: string; today: string }, days: number) =>
   days === 0 ? t.today : days === 1 ? t.tomorrow : t.days.replace('{n}', String(days));
 
+/** "Order by 5 January, 10 days left. You can join the giveaway too." The two go together, nobody has to choose. */
+function DaysAndGiveaway({ d, days }: { d: D; days: number }) {
+  // The box is only on the home page. There it just scrolls, from other pages the code in the address comes along.
+  const { pathname, search } = window.location;
+  const href = document.getElementById('giveaway') ? '#giveaway' : `/${pathname.split('/')[1]}${search}#giveaway`;
+  return (
+    <>
+      {until(d.short, days)}{' '}
+      <span className="block lg:inline">
+        <a href={href} className="text-inherit underline underline-offset-2">
+          {d.both}
+        </a>
+      </span>
+    </>
+  );
+}
+
 /** Behind "25% off … already filled in at checkout.": how long it still works. */
 export function WinterDays({ d }: { d: D }) {
   const days = useDays();
-  return days === null ? null : <span className="block text-mute">{until(d.short, days)}</span>;
+  return days === null ? null : (
+    <span className="block text-mute">
+      <DaysAndGiveaway d={d} days={days} />
+    </span>
+  );
 }
 
 /** One calm line: 25% off until the giveaway ends. At the top of the page, above the plans and in the dark giveaway box. Hides itself. */
@@ -39,13 +60,17 @@ export default function WinterOffer({ d, place }: { d: D; place: 'hero' | 'givea
   if (place === 'hero')
     return (
       <p className="m-0 text-[16px] text-[#5B6275] sm:text-[17px]" data-winter-offer>
-        {d.leadPlans} {link('text-emerald')} <span className="block text-[15px] sm:text-[16px]">{until(d.short, days)}</span>
+        {d.leadPlans} {link('text-emerald')} <span className="block text-[14px] min-[380px]:text-[15px] sm:text-[16px]">
+          <DaysAndGiveaway d={d} days={days} />
+        </span>
       </p>
     );
   if (place === 'plans')
     return (
       <p className="mb-0 mt-3 text-center text-[15px] text-mute sm:text-[16px]" data-winter-offer>
-        {d.leadPlans} {link('text-emerald')} <span className="block sm:inline">{until(d.short, days)}</span>
+        {d.leadPlans} {link('text-emerald')} <span className="block">
+          <DaysAndGiveaway d={d} days={days} />
+        </span>
       </p>
     );
   return (

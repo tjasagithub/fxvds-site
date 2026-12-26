@@ -260,7 +260,8 @@
       "tomorrow": "Order by 5 January, it ends tomorrow.",
       "today": "It ends today at midnight (Berlin time)."
     },
-    "win": "If you win, your 6 free months come on top."
+    "win": "If you win, your 6 free months come on top.",
+    "both": "You can join the giveaway too."
   },
   "giveaway": {
     "names": {
