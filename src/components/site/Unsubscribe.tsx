@@ -3,15 +3,15 @@
 import { useEffect, useState } from 'react';
 import type { Dictionary } from '@/lib/dictionary';
 
-/** Unsubscribe from draws and offers. The link in our emails is /unsubscribe#<address in base64url>, so one click is enough. */
+/** Unsubscribe from draws and offers. The link in our emails is /unsubscribe#<address in hex>: already filled in, one click is enough. */
 export default function Unsubscribe({ d, placeholder }: { d: Dictionary['next']['stop']; placeholder: string }) {
   const [email, setEmail] = useState('');
   const [state, setState] = useState<'idle' | 'sending' | 'done' | 'error'>('idle');
   useEffect(() => {
-    try {
-      const v = atob(window.location.hash.slice(1).replace(/-/g, '+').replace(/_/g, '/'));
-      if (/^[^\s@]+@[^\s@]+$/.test(v)) setEmail(v);
-    } catch {}
+    const hex = /^(?:[0-9a-f]{2})+$/.exec(window.location.hash.slice(1))?.[0].match(/../g);
+    if (!hex) return;
+    const v = new TextDecoder().decode(Uint8Array.from(hex, (x) => parseInt(x, 16)));
+    if (/^[^\s@]+@[^\s@]+$/.test(v)) setEmail(v);
   }, []);
 
   async function submit(e: React.FormEvent) {

@@ -5,8 +5,8 @@ import type { Dictionary } from '@/lib/dictionary';
 
 type State = 'idle' | 'sending' | 'done' | 'error';
 
-/** "Join our next draws": email + tick box (never ticked in advance). The sign-up counts after the click in the email. */
-export default function NextDraws({ d, lang, from, heading = true }: { d: Dictionary['next']; lang: string; from: 'winter' | 'win'; heading?: boolean }) {
+/** "Join our next draws": email + tick box (never ticked in advance). The tick counts right away (Tjasa, 26 Dec 2026). */
+export default function NextDraws({ d, lang, from }: { d: Dictionary['next']; lang: string; from: 'winter' | 'win' }) {
   const [state, setState] = useState<State>('idle');
 
   async function submit(e: React.FormEvent<HTMLFormElement>) {
@@ -37,12 +37,8 @@ export default function NextDraws({ d, lang, from, heading = true }: { d: Dictio
   const id = `next-${from}`;
   return (
     <form onSubmit={submit} className="text-left">
-      {heading && (
-        <>
-          <h2 className="m-0 text-[24px] font-extrabold tracking-[-0.03em] text-navy md:text-[28px]">{d.title}</h2>
-          <p className="mb-0 mt-2 text-[17px] leading-[1.5] text-navy">{d.text}</p>
-        </>
-      )}
+      <h2 className="m-0 text-[24px] font-extrabold tracking-[-0.03em] text-navy md:text-[28px]">{d.title}</h2>
+      <p className="mb-0 mt-2 text-[17px] leading-[1.5] text-navy">{d.text}</p>
       <label htmlFor={`${id}-email`} className="mb-1 mt-5 block text-[14px] font-semibold text-navy">
         {d.placeholder}
       </label>

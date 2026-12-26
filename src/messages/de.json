@@ -294,32 +294,20 @@
     "consent": "Ja, ich möchte automatisch an den nächsten Verlosungen teilnehmen und Ihre Angebote per E-Mail bekommen. Ich kann mich jederzeit abmelden.",
     "button": "Anmelden",
     "sending": "Wird gesendet…",
-    "doneTitle": "Fast fertig!",
-    "done": "Bitte klicken Sie auf den Button in der E-Mail, die wir Ihnen gerade geschickt haben. Dann sind Sie dabei.",
+    "doneTitle": "Sie sind dabei!",
+    "done": "Sie nehmen automatisch an unseren nächsten Verlosungen teil und bekommen unsere Angebote per E-Mail. Sie können sich jederzeit abmelden.",
     "error": "Das hat nicht geklappt. Bitte prüfen Sie Ihre E-Mail-Adresse und versuchen Sie es erneut.",
     "fine": "E-Mails von FXVDS zu unseren Verlosungen und Servern. Kostenlos, ab 18.",
     "privacyLink": "Datenschutz",
-    "mailSubject": "Bitte bestätigen: nächste FXVDS-Verlosungen",
+    "mailSubject": "Sie sind dabei: nächste FXVDS-Verlosungen",
     "mailBody": [
       "Hallo,",
-      "bitte bestätigen Sie, dass Sie automatisch an unseren nächsten Verlosungen teilnehmen und unsere Angebote per E-Mail bekommen möchten:",
+      "danke für Ihre Anmeldung! Sie nehmen automatisch an unseren nächsten Verlosungen teil und bekommen unsere Angebote per E-Mail.",
+      "Wenn Sie das nicht waren oder es sich anders überlegen, können Sie sich hier abmelden:",
       "{link}",
-      "Der Link funktioniert 7 Tage. Wenn Sie das nicht waren, ignorieren Sie diese E-Mail einfach. Dann passiert nichts.",
       "FXVDS"
     ],
-    "mailButton": "Ja, anmelden",
-    "confirm": {
-      "metaTitle": "Nächste Verlosungen – FXVDS",
-      "wait": "Einen Moment…",
-      "okTitle": "Sie sind dabei!",
-      "ok": "Sie nehmen automatisch an unseren nächsten Verlosungen teil und bekommen unsere Angebote per E-Mail. Sie können sich jederzeit über den Link in jeder E-Mail abmelden.",
-      "oldTitle": "Dieser Link funktioniert nicht mehr.",
-      "old": "Melden Sie sich einfach noch einmal an:",
-      "failTitle": "Das hat nicht geklappt.",
-      "fail": "Bitte versuchen Sie es gleich noch einmal oder schreiben Sie an info@fxvds.com.",
-      "retry": "Noch einmal versuchen",
-      "noscript": "Bitte schalten Sie JavaScript in Ihrem Browser ein oder schreiben Sie an info@fxvds.com."
-    },
+    "mailButton": "Abmelden",
     "stop": {
       "metaTitle": "Abmelden – FXVDS",
       "title": "Abmelden",
@@ -810,7 +798,7 @@
         {
           "h": "10. Nächste Verlosungen und Angebote per E-Mail",
           "p": [
-            "Wenn Sie sich für unsere nächsten Verlosungen und Angebote anmelden, nutzen wir Ihre E-Mail-Adresse, um Sie an unseren Verlosungen teilnehmen zu lassen und Ihnen Angebote zu unseren Servern per E-Mail zu senden (Ihre Einwilligung, Art. 6 Abs. 1 lit. a DSGVO). Auf der Liste stehen Sie erst, wenn Sie die Anmeldung in der E-Mail bestätigt haben, die wir Ihnen senden. Wir speichern Ihre E-Mail-Adresse, Ihre Sprache und den Zeitpunkt der Anmeldung und der Bestätigung in unserem Postfach bei Zoho (EU).",
+            "Wenn Sie sich für unsere nächsten Verlosungen und Angebote anmelden, nutzen wir Ihre E-Mail-Adresse, um Sie an unseren Verlosungen teilnehmen zu lassen und Ihnen Angebote zu unseren Servern per E-Mail zu senden (Ihre Einwilligung, Art. 6 Abs. 1 lit. a DSGVO). Zu Ihrer Anmeldung senden wir Ihnen eine kurze E-Mail. Wir speichern Ihre E-Mail-Adresse, Ihre Sprache und den Zeitpunkt der Anmeldung in unserem Postfach bei Zoho (EU).",
             "Sie können Ihre Einwilligung jederzeit widerrufen, über den Link in jeder E-Mail oder per Nachricht an info@fxvds.com. Dann nehmen wir Sie von der Liste. Danach bewahren wir nur den Nachweis Ihrer Einwilligung auf, höchstens 3 Jahre (Art. 6 Abs. 1 lit. f DSGVO)."
           ]
         }
