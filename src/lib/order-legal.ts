@@ -2,7 +2,7 @@ import deTexts from '@/messages/de.json';
 import enTexts from '@/messages/en.json';
 
 /**
- * The right of withdrawal and the terms at the end of the order email, taken from the legal page, so they are always the same.
+ * The terms and the right of withdrawal at the end of the order email, taken from the legal page, so they are always the same.
  * German law wants them in the email itself: a link to the website is not enough (§ 312f (2) BGB).
  */
 type Block = { h?: string; p?: string[] };
@@ -12,8 +12,8 @@ const esc = (s: string) => s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt
 function parts(lang: 'en' | 'de') {
   const L = (lang === 'de' ? deTexts : enTexts).legal;
   return {
-    title: lang === 'de' ? 'Für Ihre Unterlagen: Widerrufsrecht und AGB' : 'For your records: right of withdrawal and terms',
-    sections: [L.withdrawal, L.terms] as { title: string; blocks: Block[] }[],
+    title: lang === 'de' ? 'Für Ihre Unterlagen: AGB und Widerrufsrecht' : 'For your records: terms and right of withdrawal',
+    sections: [L.terms, L.withdrawal] as { title: string; blocks: Block[] }[],
   };
 }
 
