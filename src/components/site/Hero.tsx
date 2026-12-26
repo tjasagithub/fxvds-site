@@ -1,9 +1,10 @@
 import type { Dictionary } from '@/lib/dictionary';
 import Candles from './Candles';
+import WinterOffer from './WinterOffer';
 
 const ring = 'conic-gradient(from 0deg,#0E6B4F,#2BA37A,#E3C77D,#B8954A,#0E6B4F)';
 
-export default function Hero({ d }: { d: Dictionary['hero'] }) {
+export default function Hero({ d, winter }: { d: Dictionary['hero']; winter?: Dictionary['winterOffer'] }) {
   return (
     <section
       className="relative overflow-hidden px-6 pt-14 text-center md:pt-16"
@@ -33,8 +34,14 @@ export default function Hero({ d }: { d: Dictionary['hero'] }) {
             {d.plans}
           </a>
         </div>
+        {/* The room is kept free, so nothing jumps when the line appears. */}
+        {winter && (
+          <div className="mt-6 min-h-[72px] sm:min-h-[52px]">
+            <WinterOffer d={winter} place="hero" />
+          </div>
+        )}
 
-        <div className="mt-10 flex flex-col items-center md:mt-12">
+        <div className={`flex flex-col items-center ${winter ? 'mt-6 md:mt-7' : 'mt-10 md:mt-12'}`}>
           <a
             href="#fxvds-8"
             aria-label={d.chipLink.replace(' ›', '')}

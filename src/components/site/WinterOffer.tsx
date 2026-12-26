@@ -25,8 +25,8 @@ export function WinterDays({ d }: { d: D }) {
   return days === null ? null : <span className="block text-mute">{until(d.short, days)}</span>;
 }
 
-/** One calm line: 25% off until the giveaway ends. In the dark giveaway box and above the plans. Hides itself. */
-export default function WinterOffer({ d, place }: { d: D; place: 'giveaway' | 'plans' }) {
+/** One calm line: 25% off until the giveaway ends. At the top of the page, above the plans and in the dark giveaway box. Hides itself. */
+export default function WinterOffer({ d, place }: { d: D; place: 'hero' | 'giveaway' | 'plans' }) {
   const days = useDays();
   const [free, setFree] = useState(false); // nobody with a code sees it: Anton's users have 30%
   useEffect(() => setFree(!codeFromSearch(window.location.search)), []);
@@ -36,6 +36,12 @@ export default function WinterOffer({ d, place }: { d: D; place: 'giveaway' | 'p
       {d.link}
     </a>
   );
+  if (place === 'hero')
+    return (
+      <p className="m-0 text-[16px] text-[#5B6275] sm:text-[17px]" data-winter-offer>
+        {d.leadPlans} {link('text-emerald')} <span className="block text-[15px] sm:text-[16px]">{until(d.short, days)}</span>
+      </p>
+    );
   if (place === 'plans')
     return (
       <p className="mb-0 mt-3 text-center text-[15px] text-mute sm:text-[16px]" data-winter-offer>
