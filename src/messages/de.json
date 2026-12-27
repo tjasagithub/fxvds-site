@@ -477,7 +477,7 @@
   },
   "legal": {
     "title": "Rechtliches",
-    "updated": "Stand: 26. Dezember 2026",
+    "updated": "Stand: 27. Dezember 2026",
     "backHome": "‹ Zurück zu fxvds.com",
     "toc": {
       "imprint": "Impressum",
@@ -754,7 +754,7 @@
         {
           "h": "4. Bereitstellung Ihres Servers",
           "p": [
-            "Um Ihren Server einzurichten und zu betreiben, verarbeiten wir Ihren Namen, Ihre E-Mail-Adresse, die Zugangsdaten Ihres Servers und die IP-Adressen, die für VPN- und Remotedesktop-Verbindungen genutzt werden (Art. 6 Abs. 1 lit. b DSGVO). Was Sie auf Ihrem Server speichern, gehört Ihnen. Wir sehen es uns nicht an, außer auf Ihren Wunsch oder wenn es nötig ist, um eine Störung zu beheben oder Missbrauch zu stoppen.",
+            "Um Ihren Server einzurichten und zu betreiben, verarbeiten wir Ihren Namen, Ihre E-Mail-Adresse, die Zugangsdaten Ihres Servers und die IP-Adressen, die für VPN- und Remotedesktop-Verbindungen genutzt werden (Art. 6 Abs. 1 lit. b DSGVO). Was Sie auf Ihrem Server speichern, gehört Ihnen. Wir melden uns auf Ihrem Server nur zur Wartung, zur Behebung einer Störung, zum Stoppen von Missbrauch oder auf Ihren Wunsch an. Ihre Handelskonten öffnen wir nie, und Ihre Dateien sehen wir uns nur auf Ihren Wunsch an oder wenn es nötig ist, um eine Störung zu beheben oder Missbrauch zu stoppen.",
             "Ihren Server verwalten Sie in unserem Kundenpanel (panel.fxvds.com). Dafür speichern wir Ihr Passwort (nur in unlesbarer Form), Ihre Sprache, Ihre letzte Anmeldung und bei jedem Start oder Neustart die Uhrzeit und Ihre IP-Adresse (Art. 6 Abs. 1 lit. b und f DSGVO). Das Panel läuft auf einem Server in Deutschland. Es setzt nur Cookies, die für Anmeldung, Sicherheit und Sprache nötig sind."
           ]
         },
