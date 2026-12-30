@@ -222,6 +222,10 @@
         "a": "Nach 7 Tagen läuft das Paket monatlich zu seinem Preis weiter, sofern Sie nicht vorher kündigen. Sie können jederzeit kündigen. FXVDS 16 hat keinen kostenlosen Test und ist ab dem ersten Tag kostenpflichtig."
       },
       {
+        "q": "Welche Karten kann ich nutzen?",
+        "a": "Debit- und Kreditkarten. Prepaid-Karten werden nicht akzeptiert."
+      },
+      {
         "q": "Was passiert mit meinem Server, wenn mein Abo endet?",
         "a": "Wenn Ihr Abo endet, schalten wir Ihren Server aus und behalten ihn noch 14 Tage. Etwa 3 Tage vor Ablauf dieser Zeit erinnern wir Sie per E-Mail. Danach löschen wir den Server. Eine Sicherungskopie behalten wir noch 2 Monate, falls Sie zurückkommen, und löschen sie dann endgültig. Auf Ihren Wunsch löschen wir alles früher."
       },
@@ -623,6 +627,7 @@
           "h": "6. Preise und Zahlung",
           "p": [
             "Es gelten die beim Bestellen angezeigten Preise; es handelt sich um Endpreise. Die Entgelte werden monatlich im Voraus über Stripe mit der von Ihnen gewählten Zahlungsart eingezogen.",
+            "Prepaid-Karten akzeptieren wir nicht. Bei einer Bestellung mit einer solchen Karte können wir die Bestellung ablehnen oder beenden, auch einen kostenlosen Test. Bereits gezahlte Beträge erstatten wir.",
             "Ihr Preis erhöht sich nicht, solange Ihr Abo ohne Unterbrechung läuft.",
             "Schlägt eine Zahlung fehl, erhalten Sie eine E-Mail mit einem Link zum Bezahlen. Ihr Server läuft noch 2 weitere Tage weiter (bis zum Ende des zweiten Tages, deutsche Zeit); ist der offene Betrag bis dahin nicht bezahlt, pausieren wir Ihren Server, bis die Zahlung eingegangen ist; danach startet er automatisch wieder. Ihre Daten bleiben während der Pause auf dem Server."
           ]

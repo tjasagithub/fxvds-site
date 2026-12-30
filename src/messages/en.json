@@ -222,6 +222,10 @@
         "a": "After 7 days the plan continues monthly at its price, unless you cancel before. You can cancel anytime. FXVDS 16 has no free trial, it is paid from the first day."
       },
       {
+        "q": "Which cards can I use?",
+        "a": "Debit and credit cards. Prepaid cards are not accepted."
+      },
+      {
         "q": "What happens to my server when my subscription ends?",
         "a": "When your subscription ends, we switch your server off and keep it for 14 more days. About 3 days before this time is over, we remind you by email. Then we delete the server. We keep a backup copy for 2 more months in case you come back, and then delete it for good. If you ask us, we delete everything earlier."
       },
@@ -623,6 +627,7 @@
           "h": "6. Prices and payment",
           "p": [
             "The prices shown at checkout apply; they are final prices. Fees are charged monthly in advance through Stripe with the payment method you choose.",
+            "We do not accept prepaid cards. If you order with one, we can decline or end the order, including a free trial. We refund anything already paid.",
             "Your price does not increase for as long as your subscription runs without interruption.",
             "If a payment fails, you get an email with a link to pay. Your server keeps running for 2 more days (until the end of the second day, Berlin time); if the amount is still outstanding by then, we pause your server until it is paid, after which it starts again automatically. Your data stays on the server during the pause."
           ]
