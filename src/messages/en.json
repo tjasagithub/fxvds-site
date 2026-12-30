@@ -88,6 +88,19 @@
     "ram": "RAM",
     "nvme": "NVMe",
     "cta": "Subscribe",
+    "soldOut": {
+      "title": "Sold out in {location} right now",
+      "text": "Leave your email and we'll tell you as soon as a new server is ready.",
+      "placeholder": "Your email",
+      "button": "Tell me when it's ready",
+      "sending": "Sending…",
+      "done": "Thank you! We'll write to you as soon as a new server is ready.",
+      "error": "That didn't work. Please check your email address and try again.",
+      "fine": "We use it only for this.",
+      "privacyLink": "Privacy",
+      "other": "Need one today? This plan is available in",
+      "and": "and"
+    },
     "includedTitle": "Included with every server",
     "included": [
       "100% reserved vCPU and RAM",
@@ -767,7 +780,8 @@
           "h": "5. Contact by email or Telegram",
           "p": [
             "If you write to us, we process your message and contact details to answer you (Art. 6 (1) (b) or (f) GDPR). Telegram is operated by Telegram Messenger Inc.; its own privacy policy applies to messages sent there.",
-            "If you use the form “Cancel contract” or “Withdraw from contract” on our website, we process your name, your email address and what you enter about your contract, to handle your request and to confirm its receipt by email (Art. 6 (1) (b) and (c) GDPR)."
+            "If you use the form “Cancel contract” or “Withdraw from contract” on our website, we process your name, your email address and what you enter about your contract, to handle your request and to confirm its receipt by email (Art. 6 (1) (b) and (c) GDPR).",
+            "If you ask us on our website to tell you when a sold-out server is available again, we use your email address only for this message (Art. 6 (1) (b) GDPR) and delete it afterwards."
           ]
         },
         {

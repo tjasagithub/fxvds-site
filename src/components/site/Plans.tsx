@@ -2,11 +2,13 @@
 
 import { useEffect, useState } from 'react';
 import type { Dictionary } from '@/lib/dictionary';
-import { checkoutUrl, locations, plans, type LocationId } from '@/lib/plans';
+import { checkoutUrl, locations, plans, type LocationId, type PlanId } from '@/lib/plans';
 import { friendBoxOpen } from '@/lib/giveaway';
 import { CodeText, useCodeOffer } from './DiscountCode';
 import { WINTER_CODE } from '@/lib/winter-offer';
 import WinterOffer, { WinterDays } from './WinterOffer';
+import SoldOutBox from './SoldOutBox';
+import { useSoldOut } from '@/lib/sold-out';
 
 /** €90, €22.50 / 90 €, 22,50 € */
 const eur = (n: number, lang: string) => {
@@ -21,6 +23,8 @@ export default function Plans({ d, c, winter, lang }: { d: Dictionary['plans']; 
   const [friendOn, setFriendOn] = useState(false);
   useEffect(() => setFriendOn(friendBoxOpen()), []);
   const { code, offer } = useCodeOffer(); // from a link like fxvds.com/go/marco20
+  const soldOut = useSoldOut();
+  const isSoldOut = (p: PlanId, l: LocationId) => !!soldOut[l]?.includes(p);
   const surcharge = locations.find((l) => l.id === loc)?.surcharge ?? 0;
   const locName = d.locations[loc];
 
@@ -102,17 +106,30 @@ export default function Plans({ d, c, winter, lang }: { d: Dictionary['plans']; 
             <div className="mt-[2px] text-[14px] text-mute">{d.ram}</div>
             <div className="mt-3 text-[21px] font-bold tracking-[-0.02em]">{p.diskGb} GB</div>
             <div className="mt-[2px] text-[14px] text-mute">{d.nvme}</div>
-            <a
-              href={checkoutUrl(p.id, loc, lang, code)}
-              className="f-btn mt-6 rounded-full bg-emerald px-[22px] py-[10px] text-[15px] font-medium text-white"
-              data-plan={p.id}
-              data-location={loc}
-              data-href-germany={checkoutUrl(p.id, 'germany', lang, code)}
-              data-href-new_york={checkoutUrl(p.id, 'new_york', lang, code)}
-              data-href-london={checkoutUrl(p.id, 'london', lang, code)}
-            >
-              {d.cta}
-            </a>
+            {isSoldOut(p.id, loc) ? (
+              <SoldOutBox
+                key={loc}
+                d={d.soldOut}
+                names={d.locations}
+                plan={p.id}
+                loc={loc}
+                free={locations.map((l) => l.id).filter((l) => !isSoldOut(p.id, l))}
+                onChoose={setLoc}
+                lang={lang}
+              />
+            ) : (
+              <a
+                href={checkoutUrl(p.id, loc, lang, code)}
+                className="f-btn mt-6 rounded-full bg-emerald px-[22px] py-[10px] text-[15px] font-medium text-white"
+                data-plan={p.id}
+                data-location={loc}
+                data-href-germany={checkoutUrl(p.id, 'germany', lang, code)}
+                data-href-new_york={checkoutUrl(p.id, 'new_york', lang, code)}
+                data-href-london={checkoutUrl(p.id, 'london', lang, code)}
+              >
+                {d.cta}
+              </a>
+            )}
           </div>
         ))}
       </div>
