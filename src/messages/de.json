@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "FXVDS – Dedizierte High-Performance Forex-Server",
-    "description": "Mehr als ein Forex VPS: Ihr eigener VDS für MT4, MT5, cTrader & mehr. 100 % reservierte vCPU und RAM. Deutschland, New York, London. Ab 30 €/Monat, 7 Tage gratis."
+    "description": "Mehr als ein Forex VPS: Ihr eigener VDS für MT4, MT5, cTrader & mehr. 100 % reservierte vCPU und RAM. Deutschland, New York, London. Ab 30 €/Monat, Geld zurück im ersten Monat."
   },
   "nav": {
     "login": "Login",
@@ -10,7 +10,7 @@
     "security": "Sicherheit",
     "faq": "FAQ",
     "support": "Support",
-    "cta": "Kostenlos testen",
+    "cta": "Jetzt starten",
     "skip": "Zum Inhalt springen"
   },
   "hero": {
@@ -18,8 +18,8 @@
     "title1": "Volle Leistung.",
     "title2": "Nur für Sie.",
     "lead": "Jeder Kern und jedes Gigabyte ist für Sie reserviert.",
-    "sub": "Ab 30 € im Monat. 7 Tage kostenlos.",
-    "cta": "Kostenlos testen",
+    "sub": "Ab 30 € im Monat. Im ersten Monat nicht zufrieden? Geld zurück.",
+    "cta": "Jetzt starten",
     "plans": "Pakete ansehen ›",
     "chipTop": "DEDIZIERT",
     "chipName": "FXVDS 8",
@@ -70,7 +70,7 @@
   },
   "plans": {
     "title": "Welcher Server passt zu Ihnen?",
-    "sub": "Unsicher bei der Größe? Testen Sie FXVDS 2, 4 oder 8 sieben Tage kostenlos.",
+    "sub": "Im ersten Monat nicht zufrieden? Geld zurück, ohne Angabe von Gründen.",
     "locationLabel": "1. Standort wählen",
     "locations": {
       "germany": "Deutschland",
@@ -87,9 +87,7 @@
     "dedicated": "dediziert · 3,6 GHz",
     "ram": "RAM",
     "nvme": "NVMe",
-    "cta": "Kostenlos testen",
-    "ctaNoTrial": "Jetzt abonnieren",
-    "noTrialNote": "Für diese Größe gibt es keinen kostenlosen Test. Testen Sie zuerst einen kleineren Server kostenlos und wechseln Sie nach der ersten Zahlung, oder abonnieren Sie direkt.",
+    "cta": "Jetzt abonnieren",
     "includedTitle": "Bei jedem Server inklusive",
     "included": [
       "100 % reservierte vCPU und RAM",
@@ -99,7 +97,7 @@
       "Firewall vor jedem Server",
       "Feste IP-Adresse",
       "Windows Server 2022 oder 2025 mit MT4/MT5-Autostart",
-      "Jederzeit kündbar. FXVDS 2, 4 und 8: 7 Tage kostenlos"
+      "Jederzeit kündbar. Geld zurück im ersten Monat"
     ],
     "customTitle": "Individuell.",
     "customText": "Mehr als 16 vCPU oder 32 GB, mehr Speicher oder eine andere Windows-Version? Wir bauen ihn für Sie.",
@@ -121,7 +119,7 @@
       {
         "n": "1",
         "t": "Paket wählen.",
-        "d": "Wählen Sie Paket und Standort. FXVDS 2, 4 und 8 starten mit 7 kostenlosen Tagen."
+        "d": "Wählen Sie Paket und Standort. Im ersten Monat nicht zufrieden? Geld zurück."
       },
       {
         "n": "2",
@@ -143,7 +141,6 @@
       "cpu": "CPU-Threads (vCPU)",
       "ram": "RAM",
       "shared": "CPU mit anderen Kunden geteilt?",
-      "trial": "Kostenloser Test",
       "price": "Preis pro Monat"
     },
     "us": {
@@ -153,7 +150,6 @@
       "cpu": "8 · 100 % Ihre",
       "ram": "16 GB",
       "shared": "Nein",
-      "trial": "7 Tage",
       "price": "120 €"
     },
     "other": {
@@ -163,7 +159,6 @@
       "cpu": "8 · 100 % Ihre",
       "ram": "16 GB",
       "shared": "Nein",
-      "trial": "Meist keiner",
       "price": "ab 220 $"
     },
     "line": "Premium-Hardware, sorgfältig betrieben, zu einem fairen Preis.",
@@ -199,7 +194,7 @@
       },
       {
         "q": "Welche Servergröße brauche ich?",
-        "a": "Das hängt von Ihren EAs und der Zahl Ihrer Terminals ab. Am einfachsten finden Sie es heraus, indem Sie FXVDS 2, 4 oder 8 sieben Tage kostenlos testen. Später mehr Leistung nötig? Nach Ihrer ersten Zahlung können Sie jederzeit upgraden."
+        "a": "Das hängt von Ihren EAs und der Zahl Ihrer Terminals ab. Starten Sie mit der Größe, die Ihnen passend erscheint. Später mehr Leistung nötig? Sie können jederzeit upgraden."
       },
       {
         "q": "Welchen Standort soll ich wählen?",
@@ -218,8 +213,12 @@
         "a": "Starten Sie Ihr persönliches VPN und öffnen Sie dann Remotedesktop. Das funktioniert unter Windows, Mac, iPhone und Android. Lieber direkt per Remotedesktop ohne VPN? Buchen Sie Direktes RDP für +10 € dazu."
       },
       {
-        "q": "Was passiert nach dem kostenlosen Test?",
-        "a": "Nach 7 Tagen läuft das Paket monatlich zu seinem Preis weiter, sofern Sie nicht vorher kündigen. Sie können jederzeit kündigen. FXVDS 16 hat keinen kostenlosen Test und ist ab dem ersten Tag kostenpflichtig."
+        "q": "Was, wenn ich mit meinem Server nicht zufrieden bin?",
+        "a": "Dann bekommen Sie Ihr Geld zurück, ohne Angabe von Gründen. Schreiben Sie uns einfach im ersten Monat, vor der zweiten Zahlung, und wir erstatten alles, was Sie bezahlt haben. Für Neukunden, einmal pro Person."
+      },
+      {
+        "q": "Kann ich vorher kostenlos testen?",
+        "a": "Schreiben Sie uns auf Telegram (@fxvds_support) oder per E-Mail (info@fxvds.com), was Sie brauchen. Wir schauen, ob wir einen kostenlosen Test für Sie einrichten können."
       },
       {
         "q": "Welche Karten kann ich nutzen?",
@@ -454,11 +453,11 @@
     "germany": {
       "slug": "forex-vps-deutschland",
       "metaTitle": "Forex VPS Deutschland – MT4- & MT5-Server ab 30 €/Monat | FXVDS",
-      "metaDescription": "Forex VPS im deutschen Rechenzentrum für MT4, MT5 und Expert Advisors. vCPU und RAM nur für Sie, deutsches Unternehmen, 7 Tage kostenlos. Ab 30 € im Monat.",
+      "metaDescription": "Forex VPS im deutschen Rechenzentrum für MT4, MT5 und Expert Advisors. vCPU und RAM nur für Sie, deutsches Unternehmen, Geld zurück im ersten Monat. Ab 30 € im Monat.",
       "eyebrow": "Forex VPS Deutschland",
       "title": "Ihr Forex VPS in Deutschland.",
       "lead": "Betreiben Sie MT4, MT5 und Ihre Expert Advisors rund um die Uhr auf einem Windows-Server in einem deutschen Rechenzentrum – mit vCPU und RAM nur für Sie.",
-      "cta": "Kostenlos testen",
+      "cta": "Jetzt starten",
       "plansLink": "Pakete ansehen",
       "pointsTitle": "Warum ein Server in Deutschland?",
       "points": [
@@ -490,8 +489,8 @@
           "a": "MT4 und MT5 mit jedem Broker und jedem Expert Advisor, dazu Copy-Trading-Tools wie Mirror Trading Manager. Windows Server 2022 oder 2025 wählen Sie beim Bestellen."
         },
         {
-          "q": "Kann ich vorher testen?",
-          "a": "Ja. FXVDS 2, 4 und 8 sind 7 Tage kostenlos, und Sie können jederzeit vor Ende des Tests kündigen. Für FXVDS 16 gibt es keinen kostenlosen Test."
+          "q": "Was, wenn ich mit meinem Server nicht zufrieden bin?",
+          "a": "Dann bekommen Sie im ersten Monat Ihr Geld zurück, ohne Angabe von Gründen. Möchten Sie vorher kostenlos testen? Schreiben Sie uns."
         },
         {
           "q": "Was kostet es?",
@@ -618,9 +617,10 @@
           ]
         },
         {
-          "h": "5. Kostenloser Test",
+          "h": "5. Geld zurück im ersten Monat",
           "p": [
-            "Neukunden können die Pakete FXVDS 2, FXVDS 4 und FXVDS 8 kostenlos testen. Für das Paket FXVDS 16 gibt es keinen kostenlosen Test; es ist ab dem Tag der Bestellung kostenpflichtig. Der Testzeitraum dauert mindestens 7 Tage; das genaue Ende wird beim Bestellen angezeigt. Kündigen Sie nicht vor Ende des Testzeitraums, läuft das Abo als kostenpflichtiges Monatsabo zum Preis des gewählten Pakets weiter."
+            "Wenn Sie als Neukunde mit Ihrem Server nicht zufrieden sind, bekommen Sie Ihr Geld zurück. Schreiben Sie uns (info@fxvds.com oder Telegram @fxvds_support) im ersten Abrechnungsmonat, vor der zweiten Zahlung. Einen Grund müssen Sie nicht angeben. Wir beenden dann Ihr Abo, schalten Ihren Server aus und erstatten innerhalb von 14 Tagen alles, was Sie für den ersten Monat bezahlt haben, einschließlich Zusatzoptionen. Das gilt einmal pro Person und nicht, wenn der Server entgegen Ziffer 8 genutzt wurde (zum Beispiel für Spam oder Angriffe). Ihr gesetzliches Widerrufsrecht bleibt davon unberührt.",
+            "Auf Anfrage können wir Ihnen einen kostenlosen Test anbieten. Vereinbaren wir einen Test, wird sein Ende beim Bestellen angezeigt. Kündigen Sie nicht vor Ende des Tests, läuft das Abo als kostenpflichtiges Monatsabo zum Preis des gewählten Pakets weiter."
           ]
         },
         {
@@ -635,7 +635,7 @@
         {
           "h": "7. Laufzeit, Kündigung, Paketwechsel",
           "p": [
-            "Das Abo läuft monatlich. Sie können jederzeit zum Ende des laufenden Abrechnungsmonats kündigen: über die Schaltfläche „Verträge hier kündigen“ auf unserer Website, in Ihrem Kundenportal oder per E-Mail an info@fxvds.com. Für den Rest eines angefangenen Monats gibt es keine Erstattung.",
+            "Das Abo läuft monatlich. Sie können jederzeit zum Ende des laufenden Abrechnungsmonats kündigen: über die Schaltfläche „Verträge hier kündigen“ auf unserer Website, in Ihrem Kundenportal oder per E-Mail an info@fxvds.com. Für den Rest eines angefangenen Monats gibt es keine Erstattung, außer nach Ziffer 5 und beim Widerruf.",
             "Nach Ihrer ersten Zahlung können Sie jederzeit auf ein größeres Paket wechseln, in Ihrem Kundenpanel oder indem Sie uns schreiben. Ein Wechsel auf ein kleineres Paket ist auf Anfrage möglich.",
             "Das Recht beider Seiten zur fristlosen Kündigung aus wichtigem Grund bleibt unberührt."
           ]

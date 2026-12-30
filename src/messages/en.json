@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "FXVDS – Dedicated high-performance Forex Servers",
-    "description": "More than a Forex VPS: your own VDS for MT4, MT5, cTrader and more. 100% reserved vCPU and RAM. Germany, New York, London. From €30 a month, 7 days free."
+    "description": "More than a Forex VPS: your own VDS for MT4, MT5, cTrader and more. 100% reserved vCPU and RAM. Germany, New York, London. From €30 a month, money back in your first month."
   },
   "nav": {
     "login": "Log in",
@@ -10,7 +10,7 @@
     "security": "Security",
     "faq": "FAQ",
     "support": "Support",
-    "cta": "Start free trial",
+    "cta": "Get started",
     "skip": "Skip to content"
   },
   "hero": {
@@ -18,8 +18,8 @@
     "title1": "Full power.",
     "title2": "All yours.",
     "lead": "Every core and every gigabyte is reserved for you.",
-    "sub": "From €30 a month. 7 days free.",
-    "cta": "Start free trial",
+    "sub": "From €30 a month. Not happy in your first month? Get your money back.",
+    "cta": "Get started",
     "plans": "See plans ›",
     "chipTop": "DEDICATED",
     "chipName": "FXVDS 8",
@@ -70,7 +70,7 @@
   },
   "plans": {
     "title": "Which server is right for you?",
-    "sub": "Not sure which size? Try FXVDS 2, 4 or 8 free for 7 days.",
+    "sub": "Not happy in your first month? Get your money back. No questions asked.",
     "locationLabel": "1. Choose your location",
     "locations": {
       "germany": "Germany",
@@ -87,9 +87,7 @@
     "dedicated": "dedicated · 3.6 GHz",
     "ram": "RAM",
     "nvme": "NVMe",
-    "cta": "Start free trial",
-    "ctaNoTrial": "Subscribe",
-    "noTrialNote": "No free trial for this size. Try a smaller server free first and upgrade after your first payment, or subscribe directly.",
+    "cta": "Subscribe",
     "includedTitle": "Included with every server",
     "included": [
       "100% reserved vCPU and RAM",
@@ -99,7 +97,7 @@
       "Firewall in front of every server",
       "Fixed IP address",
       "Windows Server 2022 or 2025 with MT4/MT5 auto-start",
-      "Cancel anytime. FXVDS 2, 4 and 8: 7 days free"
+      "Cancel anytime. Money back in your first month"
     ],
     "customTitle": "Custom.",
     "customText": "Need more than 16 vCPU or 32 GB, more storage or another Windows version? We build it for you.",
@@ -121,7 +119,7 @@
       {
         "n": "1",
         "t": "Pick a plan.",
-        "d": "Choose a plan and a location. FXVDS 2, 4 and 8 start with 7 days free."
+        "d": "Choose a plan and a location. Not happy in your first month? Get your money back."
       },
       {
         "n": "2",
@@ -143,7 +141,6 @@
       "cpu": "CPU threads (vCPU)",
       "ram": "RAM",
       "shared": "CPU shared with other customers?",
-      "trial": "Free trial",
       "price": "Price per month"
     },
     "us": {
@@ -153,7 +150,6 @@
       "cpu": "8 · 100% yours",
       "ram": "16 GB",
       "shared": "No",
-      "trial": "7 days",
       "price": "€120"
     },
     "other": {
@@ -163,7 +159,6 @@
       "cpu": "8 · 100% yours",
       "ram": "16 GB",
       "shared": "No",
-      "trial": "Usually none",
       "price": "from $220"
     },
     "line": "Premium hardware, run with care, at a fair price.",
@@ -199,7 +194,7 @@
       },
       {
         "q": "Which server size do I need?",
-        "a": "It depends on your EAs and how many terminals you run. The easiest way to find out: try FXVDS 2, 4 or 8 free for 7 days. Need more power later? After your first payment you can upgrade anytime."
+        "a": "It depends on your EAs and how many terminals you run. Start with the size you think fits. Need more power later? You can upgrade anytime."
       },
       {
         "q": "Which location should I choose?",
@@ -218,8 +213,12 @@
         "a": "Start your personal VPN, then open Remote Desktop. It works from Windows, Mac, iPhone and Android. Prefer direct Remote Desktop without VPN? Add Direct RDP for +€10."
       },
       {
-        "q": "What happens after the free trial?",
-        "a": "After 7 days the plan continues monthly at its price, unless you cancel before. You can cancel anytime. FXVDS 16 has no free trial, it is paid from the first day."
+        "q": "What if I'm not happy with my server?",
+        "a": "Then you get your money back, no questions asked. Just write to us in your first month, before the second payment, and we refund everything you paid. For new clients, once per person."
+      },
+      {
+        "q": "Can I test it for free first?",
+        "a": "Write to us on Telegram (@fxvds_support) or by email (info@fxvds.com) and tell us what you need. We'll see if we can set up a free test for you."
       },
       {
         "q": "Which cards can I use?",
@@ -454,11 +453,11 @@
     "germany": {
       "slug": "forex-vps-germany",
       "metaTitle": "Forex VPS Germany – MT4 & MT5 server from €30/month | FXVDS",
-      "metaDescription": "Forex VPS in a German data centre for MT4, MT5 and Expert Advisors. vCPU and RAM reserved for you, German company, 7 days free. From €30 a month.",
+      "metaDescription": "Forex VPS in a German data centre for MT4, MT5 and Expert Advisors. vCPU and RAM reserved for you, German company, money back in your first month. From €30 a month.",
       "eyebrow": "Forex VPS Germany",
       "title": "Your forex VPS in Germany.",
       "lead": "Run MT4, MT5 and your Expert Advisors 24/7 on a Windows server in a German data centre, with vCPU and RAM reserved for you alone.",
-      "cta": "Start free trial",
+      "cta": "Get started",
       "plansLink": "See plans",
       "pointsTitle": "Why a server in Germany?",
       "points": [
@@ -490,8 +489,8 @@
           "a": "MT4 and MT5 with any broker and any Expert Advisor, plus copy trading tools such as Mirror Trading Manager. You choose Windows Server 2022 or 2025 at checkout."
         },
         {
-          "q": "Can I try it first?",
-          "a": "Yes. FXVDS 2, 4 and 8 are free for 7 days, and you can cancel anytime before the trial ends. FXVDS 16 has no free trial."
+          "q": "What if I'm not happy with my server?",
+          "a": "Then you get your money back in your first month, no questions asked. Would you like to test it for free first? Write to us."
         },
         {
           "q": "How much does it cost?",
@@ -618,9 +617,10 @@
           ]
         },
         {
-          "h": "5. Free trial",
+          "h": "5. Money back in your first month",
           "p": [
-            "New customers can test the plans FXVDS 2, FXVDS 4 and FXVDS 8 free of charge. The plan FXVDS 16 has no free trial; it is charged from the day of the order. The trial lasts at least 7 days; the exact end is shown at checkout. If you do not cancel before the trial ends, the subscription continues as a paid monthly subscription at the price of the chosen plan."
+            "If you are a new customer and not happy with your server, you get your money back. Write to us (info@fxvds.com or Telegram @fxvds_support) in your first billing month, before the second payment. You do not have to give a reason. We then end your subscription, switch your server off and refund everything you paid for the first month, including add-ons, within 14 days. This applies once per person, and not if the server was used against section 8 (for example for spam or attacks). Your legal right of withdrawal is not affected.",
+            "We can offer you a free test on request. If we agree on a test, its end is shown at checkout. If you do not cancel before the test ends, the subscription continues as a paid monthly subscription at the price of the chosen plan."
           ]
         },
         {
@@ -635,7 +635,7 @@
         {
           "h": "7. Term, cancellation, plan changes",
           "p": [
-            "The subscription runs month by month. You can cancel at any time with effect at the end of the current billing month: with the \"Cancel contract\" button on our website, in your billing portal or by email to info@fxvds.com. There is no refund for the rest of a month that has started.",
+            "The subscription runs month by month. You can cancel at any time with effect at the end of the current billing month: with the \"Cancel contract\" button on our website, in your billing portal or by email to info@fxvds.com. There is no refund for the rest of a month that has started, except under section 5 and the right of withdrawal.",
             "After your first payment you can upgrade to a bigger plan at any time, in your control panel or by writing to us. A move to a smaller plan is possible on request.",
             "Both sides may terminate for good cause without notice."
           ]
