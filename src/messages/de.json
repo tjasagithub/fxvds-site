@@ -88,6 +88,19 @@
     "ram": "RAM",
     "nvme": "NVMe",
     "cta": "Jetzt abonnieren",
+    "soldOut": {
+      "title": "In {location} zurzeit ausverkauft",
+      "text": "Tragen Sie Ihre E-Mail-Adresse ein, und wir sagen Ihnen Bescheid, sobald ein neuer Server bereit ist.",
+      "placeholder": "Ihre E-Mail-Adresse",
+      "button": "Bescheid geben",
+      "sending": "Wird gesendet…",
+      "done": "Danke! Wir schreiben Ihnen, sobald ein neuer Server bereit ist.",
+      "error": "Das hat nicht geklappt. Bitte prüfen Sie Ihre E-Mail-Adresse und versuchen Sie es erneut.",
+      "fine": "Wir nutzen sie nur dafür.",
+      "privacyLink": "Datenschutz",
+      "other": "Brauchen Sie heute einen? Dieses Paket gibt es in",
+      "and": "und"
+    },
     "includedTitle": "Bei jedem Server inklusive",
     "included": [
       "100 % reservierte vCPU und RAM",
@@ -799,7 +812,8 @@
           "h": "5. Kontakt per E-Mail oder Telegram",
           "p": [
             "Wenn Sie uns schreiben, verarbeiten wir Ihre Nachricht und Kontaktdaten, um Ihnen zu antworten (Art. 6 Abs. 1 lit. b oder f DSGVO). Telegram wird von Telegram Messenger Inc. betrieben; für Nachrichten dort gilt dessen eigene Datenschutzerklärung.",
-            "Wenn Sie auf unserer Website das Formular „Verträge hier kündigen“ oder „Vertrag widerrufen“ nutzen, verarbeiten wir Ihren Namen, Ihre E-Mail-Adresse und Ihre Angaben zum Vertrag, um Ihr Anliegen zu bearbeiten und Ihnen den Eingang per E-Mail zu bestätigen (Art. 6 Abs. 1 lit. b und c DSGVO)."
+            "Wenn Sie auf unserer Website das Formular „Verträge hier kündigen“ oder „Vertrag widerrufen“ nutzen, verarbeiten wir Ihren Namen, Ihre E-Mail-Adresse und Ihre Angaben zum Vertrag, um Ihr Anliegen zu bearbeiten und Ihnen den Eingang per E-Mail zu bestätigen (Art. 6 Abs. 1 lit. b und c DSGVO).",
+            "Wenn Sie uns auf unserer Website bitten, Ihnen Bescheid zu geben, sobald ein ausverkaufter Server wieder verfügbar ist, nutzen wir Ihre E-Mail-Adresse nur für diese Nachricht (Art. 6 Abs. 1 lit. b DSGVO) und löschen sie danach."
           ]
         },
         {
