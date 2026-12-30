@@ -86,7 +86,6 @@ function CompareCard({ c, rows, dark }: { c: Col; rows: Dictionary['compare']['r
         {row(rows.cpu, c.cpu)}
         {row(rows.ram, c.ram)}
         {row(rows.shared, c.shared)}
-        {row(rows.trial, c.trial)}
         <div className={`mt-[18px] border-t ${line} pt-[18px]`}>
           <div className={`text-[13px] ${label}`}>{rows.price}</div>
           <div className={`mt-1 text-[36px] font-extrabold tracking-[-0.03em] ${dark ? '' : 'text-mute'}`}>{c.price}</div>
