@@ -167,7 +167,7 @@ export function renderOwnerNote(order: Order) {
     `Windows: ${order.windows}`,
     `Client: ${order.customerName || '-'} <${order.email}>${order.country ? ` (${order.country})` : ''}`,
     `Special request: ${order.request || '-'}`,
-    `Referral code: ${order.referral || '-'}`,
+    `Who brought them here: ${order.referral || '-'}`,
     `Promo code: ${order.promo || '-'}`,
     `Trial ends: ${order.trialEnd || '-'}`,
     order.subscriptionId ? `${dash}/subscriptions/${order.subscriptionId}` : `${dash}/checkout/sessions/${order.sessionId}`,

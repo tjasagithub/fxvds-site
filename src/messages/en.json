@@ -242,10 +242,6 @@
         "a": "When your subscription ends, we switch your server off and keep it for 14 more days. About 3 days before this time is over, we remind you by email. Then we delete the server. We keep a backup copy for 2 more months in case you come back, and then delete it for good. If you ask us, we delete everything earlier."
       },
       {
-        "q": "Do you have a referral offer?",
-        "a": "Yes. Already a client? Bring a friend and let our support know – you both get 1 month free."
-      },
-      {
         "q": "What happens if a payment fails?",
         "a": "You get an email with a Pay button. Your server keeps running for 2 more days; if it's still unpaid by then, we pause it until you pay – then it starts again by itself."
       }
