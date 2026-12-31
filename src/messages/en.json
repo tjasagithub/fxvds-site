@@ -126,6 +126,22 @@
     "cheaperLink": "Write to us for an offer ›",
     "cheaperSubject": "Price offer"
   },
+  "quotes": {
+    "title": "What our clients say.",
+    "items": [
+      {
+        "text": "“I never knew dedicated resources made such a difference. No other Forex VPS I've used comes close.”",
+        "name": "Gabriel",
+        "role": "Forex Trader"
+      },
+      {
+        "text": "“I'm running hundreds of followers on my trade manager on this server. It's fast, no freezes, no slowdowns.”",
+        "name": "Sanyaj",
+        "role": "Forex Account Manager"
+      }
+    ],
+    "fine": "Quotes from FXVDS clients, published with their permission."
+  },
   "steps": {
     "title": "Up and running in three steps.",
     "items": [

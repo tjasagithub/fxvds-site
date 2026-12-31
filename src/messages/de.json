@@ -126,6 +126,22 @@
     "cheaperLink": "Schreiben Sie uns für ein Angebot ›",
     "cheaperSubject": "Preisangebot"
   },
+  "quotes": {
+    "title": "Das sagen unsere Kunden.",
+    "items": [
+      {
+        "text": "„Ich wusste nicht, dass reservierte Leistung so einen Unterschied macht. Kein anderer Forex VPS, den ich genutzt habe, kommt da heran.“",
+        "name": "Gabriel",
+        "role": "Forex-Trader"
+      },
+      {
+        "text": "„Auf diesem Server laufen Hunderte Follower über meinen Trade Manager. Er ist schnell, nichts friert ein, nichts wird langsam.“",
+        "name": "Sanyaj",
+        "role": "Forex Account Manager"
+      }
+    ],
+    "fine": "Zitate von FXVDS-Kunden, mit ihrer Erlaubnis veröffentlicht. Aus dem Englischen übersetzt."
+  },
   "steps": {
     "title": "In drei Schritten startklar.",
     "items": [

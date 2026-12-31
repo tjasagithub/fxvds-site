@@ -41,6 +41,27 @@ export function Features({ d }: { d: Dictionary['features'] }) {
   );
 }
 
+/** Real quotes from clients, only with their permission (sent by Tjasa, 31 Dec 2026). Never invented ones. */
+export function Quotes({ d }: { d: Dictionary['quotes'] }) {
+  return (
+    <section id="clients" className="px-6 pb-[72px] text-center">
+      <h2 className={h2}>{d.title}</h2>
+      <div className={`mx-auto mt-10 grid max-w-[1000px] grid-cols-1 gap-5 text-left md:mt-12 ${d.items.length === 3 ? 'md:grid-cols-3' : 'md:grid-cols-2'}`}>
+        {d.items.map((q) => (
+          <figure key={q.name} className="m-0 flex flex-col justify-between gap-6 rounded-[24px] bg-cloud p-7 md:p-8">
+            <blockquote className="m-0 text-[19px] font-medium leading-[1.45] tracking-[-0.01em] text-ink">{q.text}</blockquote>
+            <figcaption className="text-[15px]">
+              <span className="font-semibold text-ink">{q.name}</span>
+              <span className="text-mute"> · {q.role}</span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+      <p className="mx-auto mb-0 mt-5 max-w-[1000px] text-[13px] leading-[1.5] text-mute">{d.fine}</p>
+    </section>
+  );
+}
+
 export function Steps({ d }: { d: Dictionary['steps'] }) {
   return (
     <section className="px-6 py-[72px] text-center md:py-[72px]">
