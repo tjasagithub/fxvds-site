@@ -242,10 +242,6 @@
         "a": "Wenn Ihr Abo endet, schalten wir Ihren Server aus und behalten ihn noch 14 Tage. Etwa 3 Tage vor Ablauf dieser Zeit erinnern wir Sie per E-Mail. Danach löschen wir den Server. Eine Sicherungskopie behalten wir noch 2 Monate, falls Sie zurückkommen, und löschen sie dann endgültig. Auf Ihren Wunsch löschen wir alles früher."
       },
       {
-        "q": "Gibt es ein Empfehlungsangebot?",
-        "a": "Ja. Sie sind schon Kunde? Empfehlen Sie uns einem Freund und sagen Sie unserem Support Bescheid – Sie beide bekommen 1 Monat gratis."
-      },
-      {
         "q": "Was passiert, wenn eine Zahlung fehlschlägt?",
         "a": "Sie erhalten eine E-Mail mit einem Zahlen-Button. Ihr Server läuft noch 2 weitere Tage weiter; ist die Zahlung bis dahin nicht eingegangen, pausieren wir ihn, bis Sie bezahlt haben – danach startet er von selbst wieder."
       }
